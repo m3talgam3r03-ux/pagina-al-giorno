@@ -1,0 +1,37 @@
+{
+  "area": {"id": "business", "nome": "Business e soldi"},
+  "skills": [{"id": "marketing", "nome": "Marketing", "descrizione": "Farti scegliere: posizionamento, crescita e verifiche"}],
+  "pagine": [
+    {
+      "id": "business-marketing-3",
+      "skill": "marketing",
+      "livello": 3,
+      "titolo": "Prove A/B di cui ti puoi fidare",
+      "libro": {"titolo": "Trustworthy Online Controlled Experiments", "autore": "Ron Kohavi, Diane Tang e Ya Xu", "anno": 2020},
+      "paragrafi": [
+        "Nel 2012 una proposta per allungare i titoli degli annunci su Bing, il motore di ricerca di Microsoft, rimase mesi in attesa perché sembrava poco importante. Quando fu finalmente provata, i ricavi salirono del 12 per cento, oltre cento milioni di dollari l'anno solo negli Stati Uniti. Kohavi, Tang e Xu aprono il libro con questo caso per mostrare una cosa: siamo pessimi nel giudicare il valore delle idee. Aggiungono che colpi del genere sono rarissimi, anche per chi fa migliaia di prove l'anno.",
+        "Un esperimento controllato divide a caso le persone tra la versione attuale e quella nuova, nello stesso periodo. Il caso è essenziale: se mostri la pagina nuova a dicembre e confronti con novembre, non sai se è merito della pagina o di Natale. Solo l'assegnazione casuale permette di attribuire la differenza alla modifica.",
+        "Prima di partire decidi il criterio di valutazione complessivo: la misura che dirà se la variante è migliore. Deve potersi osservare durante la prova ma essere collegata a ciò che conta nel lungo periodo. I ricavi da soli non bastano, perché si possono gonfiare riempiendo tutto di pubblicità e peggiorando l'esperienza. Affiancagli quindi misure di protezione che non devono peggiorare: resi, disiscrizioni, tempi di caricamento, reclami.",
+        "Poi controlla che la prova sia sana. Se avevi previsto metà e metà ma i due gruppi risultano sbilanciati oltre ciò che il caso spiega, c'è un guasto nell'assegnazione o nel tracciamento: si chiama discrepanza nel rapporto del campione, e il risultato non va usato. Vale anche la legge di Twyman, a cui il libro dedica un capitolo: un numero sorprendente è spesso sbagliato. Davanti a un miglioramento enorme, cerca l'errore prima di festeggiare e, se puoi, ripeti la prova.",
+        "Infine, serve volume. Gli autori raccomandano migliaia di unità, per esempio utenti: più sono, più piccole sono le differenze che puoi rilevare. Con pochi visitatori puoi cercare solo effetti grandi, quindi prova cambiamenti sostanziali come l'offerta, il prezzo presentato o il modulo, non la sfumatura di un pulsante. Fissa durata e dimensione prima di guardare i dati: fermarsi appena il grafico ti dà ragione aumenta i falsi successi."
+      ],
+      "azione": "Scrivi la scheda di una prova: ipotesi, unica modifica, misura principale, due misure di protezione, dimensione e data di fine.",
+      "approfondimento": {
+        "paragrafi": [
+          "Esempio. Un negozio online vuole mostrare le spese di spedizione già nella scheda prodotto. Misura principale: margine per visitatore, non semplici clic su acquista. Protezioni: tasso di resi e richieste di assistenza. Controllo di salute: con una divisione al 50 per cento, 600 persone contro 400 è uno squilibrio che il caso praticamente non produce, quindi si ferma tutto e si cerca il guasto.",
+          "Per stimare quanti visitatori servono usa un calcolatore di potenza statistica, indicando il tasso di conversione attuale e il miglioramento minimo che ti cambierebbe una decisione. Se il risultato richiede due anni di traffico, non è una prova da fare: meglio interviste e osservazione.",
+          "Esercizio di 7 giorni. Giorno 1: scegli la misura principale. Giorno 2: verifica che venga registrata correttamente. Giorno 3: calcola il campione. Giorno 4: fai una prova A/A, due versioni identiche, per scoprire errori. Giorni 5-6: prepara la variante. Giorno 7: avvia e annota la data di fine, senza decidere in anticipo quale versione vincerà. Alla chiusura registra anche le prove fallite, con ipotesi e numeri: evitano di riproporre tra sei mesi la stessa idea e insegnano quanto spesso l'intuito sbaglia."
+        ],
+        "domande": [
+          "Quale decisione cambierai a seconda del risultato?",
+          "La tua misura può salire mentre il cliente sta peggio?"
+        ],
+        "limiti": "Il metodo viene da piattaforme con traffico enorme: una piccola attività spesso non ha i numeri per distinguere effetti realistici. Le prove brevi non catturano marca, fiducia e conseguenze a lungo termine. Non tutto si può randomizzare. La verifica qui fatta riguarda il capitolo introduttivo e fonti sul controllo del campione, non l'intero libro."
+      },
+      "fonti": [
+        {"titolo": "Cambridge University Press, estratto del primo capitolo", "url": "https://assets.cambridge.org/97811087/24265/excerpt/9781108724265_excerpt.pdf"},
+        {"titolo": "Wikipedia, Sample ratio mismatch", "url": "https://en.wikipedia.org/wiki/Sample_ratio_mismatch"}
+      ]
+    }
+  ]
+}

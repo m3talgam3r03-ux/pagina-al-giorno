@@ -1,0 +1,40 @@
+{"schemi": [
+  {
+    "id": "crescita-comunicazione-1",
+    "mappa": {"centro": "Ascolta l'altro", "rami": [
+      {"nome": "Esserci", "punti": ["Metti via il telefono", "Torna alle sue parole"]},
+      {"nome": "Domande aperte", "punti": ["Inizia con cosa e come", "Segui quello che dice"]},
+      {"nome": "Lascia spazio", "punti": ["Non raccontare il tuo caso", "Chiedi di cosa ha bisogno"]},
+      {"nome": "Scambio pulito", "punti": ["Non salire in cattedra", "Sii breve"]}
+    ]}
+  },
+  {
+    "id": "crescita-comunicazione-2",
+    "mappa": {"centro": "Quale conversazione?", "rami": [
+      {"nome": "Pratica", "punti": ["Si decide qualcosa", "Che fare, quando, come"]},
+      {"nome": "Emotiva", "punti": ["Si dice come si sta", "Si cerca di essere capiti"]},
+      {"nome": "Sociale", "punti": ["Come ti vedi", "Come ti vedono gli altri"]},
+      {"nome": "Cosa fare", "punti": ["Rispondi sullo stesso piano", "Se non è chiaro, chiedi"]}
+    ]},
+    "grafico": {"tipo": "passi", "titolo": "Quando l'argomento scotta", "voci": [
+      {"etichetta": "Fai una domanda"},
+      {"etichetta": "Ripeti con parole tue"},
+      {"etichetta": "Chiedi se hai capito bene"},
+      {"etichetta": "Se no, ricomincia"}
+    ], "dal_testo": "Primo, fai una domanda. Secondo, ripeti con parole tue ciò che hai capito. Terzo, chiedi se hai capito bene, e se la risposta è no ricomincia."}
+  },
+  {
+    "id": "crescita-comunicazione-3",
+    "mappa": {"centro": "Parlare di problemi", "rami": [
+      {"nome": "I fatti", "punti": ["Non indovinare le intenzioni", "Cosa ha fatto ognuno?"]},
+      {"nome": "Le emozioni", "punti": ["Dille con precisione", "Parla di te, non giudicare"]},
+      {"nome": "Chi sei", "punti": ["Non è tutto o niente", "Puoi sbagliare ed essere bravo"]}
+    ]},
+    "grafico": {"tipo": "passi", "titolo": "Come iniziare il discorso", "voci": [
+      {"etichetta": "Descrivi i fatti senza accuse"},
+      {"etichetta": "Ascolta con curiosità"},
+      {"etichetta": "Ripeti cosa hai capito"},
+      {"etichetta": "Racconta la tua versione"}
+    ], "dal_testo": "Descrivi la situazione come farebbe un osservatore neutrale: vediamo in modo diverso come gestire le scadenze, vorrei capire come la vivi e dirti come la vivo io. Poi ascolta con curiosità, riformula, e porta la tua storia."}
+  }
+]}

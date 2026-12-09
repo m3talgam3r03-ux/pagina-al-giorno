@@ -1,0 +1,36 @@
+{
+  "area": {"id": "crescita", "nome": "Crescita personale"},
+  "skills": [{"id": "abitudini", "nome": "Abitudini", "descrizione": "Costruire comportamenti che partono senza doverti convincere ogni volta"}],
+  "pagine": [
+    {
+      "id": "crescita-abitudini-1",
+      "skill": "abitudini",
+      "livello": 1,
+      "titolo": "Parti così in piccolo che non puoi dire di no",
+      "libro": {"titolo": "Tiny Habits", "autore": "BJ Fogg", "anno": 2019},
+      "paragrafi": [
+        "Quando un'abitudine nuova salta, di solito dai la colpa alla tua volontà. BJ Fogg, ricercatore di Stanford, propone di guardare altrove. Secondo il suo modello un comportamento avviene quando nello stesso momento ci sono tre cose: la motivazione, la capacità di farlo e un segnale che ti dice di farlo adesso. Se ne manca una, non succede. La domanda utile quindi non è perché sei pigro, ma quale dei tre pezzi mancava.",
+        "La motivazione è il pezzo meno affidabile: è alta la sera in cui decidi di cambiare vita e bassa un martedì di pioggia. Per questo Fogg lavora soprattutto sulla capacità, cioè sul rendere il gesto facile. Se un'azione richiede pochissimo tempo e pochissimo sforzo, ti serve poca spinta per compierla. Puoi ridurla in due modi. Il primo è fare solo il passo iniziale: indossare le scarpe da corsa. Il secondo è farne una versione minuscola: una flessione, una riga di diario, un dente passato con il filo.",
+        "Poi serve il segnale. Invece di affidarti alla memoria o a una notifica, aggancia il gesto nuovo a uno che fai già ogni giorno. La formula è semplice: dopo che ho fatto una certa cosa, farò quella nuova. Dopo che ho acceso la macchina del caffè, scrivo la prima priorità della giornata. L'aggancio funziona meglio se è un istante preciso. La mattina è vago, mentre appoggiare la tazza sul tavolo è un momento che riconosci.",
+        "Il terzo elemento è quello che quasi tutti saltano: subito dopo il gesto, concediti un attimo di soddisfazione. Un pugno chiuso, un sì detto a bassa voce, un sorriso. Può sembrare sciocco, ma l'idea di Fogg è che a fissare un comportamento sia soprattutto la sensazione positiva che lo accompagna, e che tu possa produrla di proposito invece di aspettare i risultati tra tre mesi.",
+        "Infine, lascia che l'abitudine cresca da sola. La soglia resta minuscola: nei giorni buoni fai dieci flessioni, nei giorni storti ne fai una e hai comunque rispettato il patto. Se invece non parte neppure così, non accusarti. Controlla il segnale, poi la difficoltà, e modifica la ricetta come faresti con una procedura che si inceppa. È un esperimento, non un esame di carattere."
+      ],
+      "azione": "Scrivi una sola ricetta nella forma «dopo che..., farò...», con un gesto che richiede meno di 30 secondi, ed eseguila oggi festeggiando subito dopo.",
+      "approfondimento": {
+        "paragrafi": [
+          "Per capire dove si inceppa un gesto, Fogg scompone la capacità in cinque anelli: tempo, denaro, sforzo fisico, sforzo mentale e compatibilità con la tua routine. Basta un anello debole per fermare tutto. Esempio: vuoi leggere la sera ma non lo fai. Il tempo c'è e il libro anche, però sei mentalmente stanco e il telefono occupa il posto del libro. Le mosse sono due: ridurre l'obiettivo a una pagina e lasciare il libro aperto sul cuscino al mattino.",
+          "Prima di scegliere l'abitudine, fai un elenco di molti comportamenti che porterebbero al risultato che vuoi. Poi ordinali su due assi: quanto incidono e quanto riesci davvero a farli. Parti da quelli alti in entrambi, non da quello più eroico.",
+          "Esercizio di 7 giorni. Giorno 1: elenca almeno dieci comportamenti possibili e scegline uno. Giorno 2: scrivi aggancio, gesto minimo e festeggiamento. Giorni 3-6: esegui e segna soltanto sì o no. Quando è no, annota quale anello ha ceduto e cambia una cosa sola. Giorno 7: guarda i segni. Se hai almeno cinque sì, tieni la ricetta; altrimenti rimpicciolisci il gesto o cambia aggancio."
+        ],
+        "domande": [
+          "Quale abitudine hai abbandonato perché l'avevi pensata per i tuoi giorni migliori?",
+          "Quale gesto quotidiano è così stabile da poter fare da aggancio?"
+        ],
+        "limiti": "Il metodo nasce in larga parte dai programmi di coaching dell'autore. Nelle fonti consultate per questa pagina non ci sono prove controllate indipendenti che il festeggiamento in sé fissi le abitudini. Partire piccoli aiuta a iniziare, ma non garantisce di arrivare a un allenamento o a uno studio di dimensioni sufficienti: a un certo punto va aumentato il carico. Non è pensato per dipendenze o disturbi, che richiedono un professionista."
+      },
+      "fonti": [
+        {"titolo": "Shortform, riassunto di Tiny Habits (anteprima)", "url": "https://www.shortform.com/summary/tiny-habits-summary-bj-fogg"}
+      ]
+    }
+  ]
+}

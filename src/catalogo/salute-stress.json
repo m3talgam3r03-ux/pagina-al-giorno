@@ -1,0 +1,342 @@
+{
+ "area": "salute",
+ "skill": "stress",
+ "libri": [
+  {
+   "titolo": "Why Zebras Don't Get Ulcers",
+   "autore": "Robert M. Sapolsky",
+   "anno": 1994,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "La fisiologia dello stress spiegata con rigore e ironia."
+  },
+  {
+   "titolo": "Full Catastrophe Living",
+   "autore": "Jon Kabat-Zinn",
+   "anno": 1990,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Il programma di riduzione dello stress basato sulla mindfulness."
+  },
+  {
+   "titolo": "The Stress of Life",
+   "autore": "Hans Selye",
+   "anno": 1956,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "La teoria originaria dello stress e dell'adattamento."
+  },
+  {
+   "titolo": "The Relaxation Response",
+   "autore": "Herbert Benson",
+   "anno": 1975,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Lo studio della risposta fisiologica di rilassamento."
+  },
+  {
+   "titolo": "Burnout",
+   "autore": "Emily Nagoski",
+   "anno": 2019,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Il ciclo dello stress e le pressioni sulle donne."
+  },
+  {
+   "titolo": "The Upside of Stress",
+   "autore": "Kelly McGonigal",
+   "anno": 2015,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Come le convinzioni sullo stress influenzano il modo di affrontarlo."
+  },
+  {
+   "titolo": "The End of Stress as We Know It",
+   "autore": "Bruce McEwen",
+   "anno": 2002,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Il concetto di carico allostatico spiegato dal suo ideatore."
+  },
+  {
+   "titolo": "Chatter",
+   "autore": "Ethan Kross",
+   "anno": 2021,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Come funziona il dialogo interiore e come prenderne distanza."
+  },
+  {
+   "titolo": "Feeling Good",
+   "autore": "David D. Burns",
+   "anno": 1980,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Riconoscere distorsioni del pensiero con la terapia cognitiva."
+  },
+  {
+   "titolo": "Mindfulness",
+   "autore": "Mark Williams",
+   "anno": 2011,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Un percorso di otto settimane di pratiche di consapevolezza."
+  },
+  {
+   "titolo": "The Happiness Trap",
+   "autore": "Russ Harris",
+   "anno": 2007,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Le basi della terapia di accettazione e impegno."
+  },
+  {
+   "titolo": "Self-Compassion",
+   "autore": "Kristin Neff",
+   "anno": 2011,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Cosa significa trattarsi con gentilezza nei momenti difficili."
+  },
+  {
+   "titolo": "Wherever You Go, There You Are",
+   "autore": "Jon Kabat-Zinn",
+   "anno": 1994,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Brevi riflessioni sulla meditazione nella vita quotidiana."
+  },
+  {
+   "titolo": "Stress, Appraisal, and Coping",
+   "autore": "Richard S. Lazarus",
+   "anno": 1984,
+   "livello": 3,
+   "famoso": true,
+   "cosa_impari": "Il modello transazionale di valutazione e coping."
+  },
+  {
+   "titolo": "The Worry Cure",
+   "autore": "Robert L. Leahy",
+   "anno": 2005,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Strategie cognitive per capire e gestire il rimuginio."
+  },
+  {
+   "titolo": "Get Out of Your Mind and Into Your Life",
+   "autore": "Steven C. Hayes",
+   "anno": 2005,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Esercizi di accettazione e impegno verso i propri valori."
+  },
+  {
+   "titolo": "Unwinding Anxiety",
+   "autore": "Judson Brewer",
+   "anno": 2021,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Come l'ansia può diventare un'abitudine appresa."
+  },
+  {
+   "titolo": "Four Thousand Weeks",
+   "autore": "Oliver Burkeman",
+   "anno": 2021,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Ripensare il rapporto con il tempo e la produttività."
+  },
+  {
+   "titolo": "Good Anxiety",
+   "autore": "Wendy Suzuki",
+   "anno": 2021,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Una neuroscienziata rilegge funzioni e usi dell'ansia."
+  },
+  {
+   "titolo": "Peak Mind",
+   "autore": "Amishi Jha",
+   "anno": 2021,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Ricerche su attenzione, pressione e allenamento mentale."
+  },
+  {
+   "titolo": "Mind Over Mood",
+   "autore": "Dennis Greenberger",
+   "anno": 1995,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Un quaderno di esercizi di terapia cognitiva."
+  },
+  {
+   "titolo": "The Burnout Challenge",
+   "autore": "Christina Maslach",
+   "anno": 2022,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Il burnout come problema di rapporto tra persone e lavoro."
+  },
+  {
+   "titolo": "The Truth About Burnout",
+   "autore": "Christina Maslach",
+   "anno": 1997,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Le cause organizzative dell'esaurimento professionale."
+  },
+  {
+   "titolo": "The Stress Prescription",
+   "autore": "Elissa Epel",
+   "anno": 2022,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Brevi pratiche tratte dalla ricerca sullo stress."
+  },
+  {
+   "titolo": "Healthy Work",
+   "autore": "Robert Karasek",
+   "anno": 1990,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Il modello domanda-controllo dello stress lavorativo."
+  },
+  {
+   "titolo": "The Managed Heart",
+   "autore": "Arlie Russell Hochschild",
+   "anno": 1983,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Il concetto di lavoro emotivo e i suoi costi."
+  },
+  {
+   "titolo": "Dying for a Paycheck",
+   "autore": "Jeffrey Pfeffer",
+   "anno": 2018,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Come le pratiche aziendali incidono sul benessere dei lavoratori."
+  },
+  {
+   "titolo": "The Status Syndrome",
+   "autore": "Michael Marmot",
+   "anno": 2004,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Il legame tra posizione sociale, controllo e salute."
+  },
+  {
+   "titolo": "The Age of Stress",
+   "autore": "Mark Jackson",
+   "anno": 2013,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Storia scientifica e culturale del concetto di stress."
+  },
+  {
+   "titolo": "Opening Up",
+   "autore": "James W. Pennebaker",
+   "anno": 1990,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Ricerche sulla scrittura espressiva delle proprie esperienze."
+  },
+  {
+   "titolo": "The End of Trauma",
+   "autore": "George A. Bonanno",
+   "anno": 2021,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Cosa dicono gli studi sulla resilienza dopo eventi difficili."
+  },
+  {
+   "titolo": "Resilience",
+   "autore": "Steven M. Southwick",
+   "anno": 2012,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Fattori ricorrenti in chi affronta grandi avversità."
+  },
+  {
+   "titolo": "The End of Burnout",
+   "autore": "Jonathan Malesic",
+   "anno": 2022,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Una riflessione su lavoro, identità ed esaurimento."
+  },
+  {
+   "titolo": "Müdigkeitsgesellschaft",
+   "autore": "Byung-Chul Han",
+   "anno": 2010,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Una lettura filosofica della stanchezza nella società della prestazione."
+  },
+  {
+   "titolo": "Exhaustion",
+   "autore": "Anna Katharina Schaffner",
+   "anno": 2016,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Come l'esaurimento è stato interpretato nei secoli."
+  },
+  {
+   "titolo": "The Wisdom of the Body",
+   "autore": "Walter B. Cannon",
+   "anno": 1932,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Il concetto di omeostasi da cui parte la ricerca moderna."
+  },
+  {
+   "titolo": "Das autogene Training",
+   "autore": "Johannes Heinrich Schultz",
+   "anno": 1932,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Il testo originale del metodo di autodistensione."
+  },
+  {
+   "titolo": "The Relaxation and Stress Reduction Workbook",
+   "autore": "Martha Davis",
+   "anno": 1980,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Una raccolta pratica di tecniche di rilassamento."
+  },
+  {
+   "titolo": "Widen the Window",
+   "autore": "Elizabeth A. Stanley",
+   "anno": 2019,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Come stress e trauma influenzano la capacità di reagire."
+  },
+  {
+   "titolo": "Choke",
+   "autore": "Sian Beilock",
+   "anno": 2010,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Perché sotto pressione le prestazioni possono crollare."
+  },
+  {
+   "titolo": "Méditer, jour après jour",
+   "autore": "Christophe André",
+   "anno": 2011,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Lezioni di consapevolezza di uno psichiatra francese."
+  },
+  {
+   "titolo": "Stress, emozioni, malattia",
+   "autore": "Paolo Pancheri",
+   "anno": 1980,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Un'introduzione italiana alla medicina psicosomatica e allo stress."
+  }
+ ]
+}

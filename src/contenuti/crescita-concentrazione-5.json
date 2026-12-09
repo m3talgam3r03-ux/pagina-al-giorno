@@ -1,0 +1,38 @@
+{
+  "area": {"id": "crescita", "nome": "Crescita personale"},
+  "skills": [{"id": "concentrazione", "nome": "Concentrazione", "descrizione": "Proteggere l'attenzione e finire un lavoro che richiede testa"}],
+  "pagine": [
+    {
+      "id": "crescita-concentrazione-5",
+      "skill": "concentrazione",
+      "livello": 3,
+      "titolo": "Salti da un compito all'altro come chi cerca cibo",
+      "libro": {"titolo": "The Distracted Mind", "autore": "Adam Gazzaley e Larry D. Rosen", "anno": 2016},
+      "paragrafi": [
+        "Gazzaley, neuroscienziato, e Rosen, psicologo, partono da uno squilibrio. Gli esseri umani sanno porsi obiettivi complessi e lontani, ma gli strumenti che servono a raggiungerli sono limitati: puoi prestare attenzione a poche cose, tenerne poche a mente e reggere per un tempo finito un compito monotono. Tutto ciò che si mette di traverso è interferenza. A volte è un disturbo che cerchi di ignorare, come una voce alle spalle. Altre volte sei tu che scegli di fare una seconda cosa, come rispondere a un messaggio mentre scrivi. In quel caso la chiami multitasking, ma quando i compiti chiedono entrambi attenzione stai passando avanti e indietro, e il passaggio costa.",
+        "Per spiegare perché lo fai lo stesso, gli autori prendono in prestito un modello nato per gli animali che cercano cibo. Un animale resta in un cespuglio finché rende; quando le bacche calano, si sposta. Il momento di andare dipende da quanto resta lì e da quanto è lungo il tragitto verso il cespuglio successivo. Più il tragitto è breve, prima conviene partire.",
+        "Ora sostituisci i cespugli con un documento, la posta, una chat, un video. Il tragitto è diventato quasi nullo: un dito. In più due stati interni ti fanno partire in anticipo. Il primo è la noia: se sei abituato a una novità continua, un compito lento sembra esaurito molto prima di esserlo. Il secondo è l'ansia di perderti qualcosa o di far aspettare qualcuno.",
+        "La mappa è utile perché indica dove intervenire. Puoi allungare il tragitto: telefono in un'altra stanza, schede chiuse, un solo programma aperto. Puoi abbassare l'ansia: avvisi le persone di quando risponderai, così il silenzio è un accordo e non una mancanza. Puoi trattare la noia: pause previste, un compito spezzato in parti con un risultato visibile. E puoi smettere di sopravvalutarti, guardando quanto ti costa davvero ogni salto.",
+        "Gli autori aggiungono un secondo fronte, quello di rinforzare il controllo stesso. Tra le strade che esaminano, l'esercizio fisico è quella che considerano più sostenuta dalle prove, con la meditazione e alcuni allenamenti digitali come piste da valutare con più prudenza."
+      ],
+      "azione": "Per il prossimo lavoro che richiede testa, porta il telefono in un'altra stanza, chiudi le schede inutili e di' a chi ti cerca di solito a che ora risponderai.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il modello rovescia una domanda. Invece di chiederti perché hai poca volontà, chiediti cosa rende conveniente andartene proprio adesso. Le risposte possibili sono quattro: l'altra fonte è troppo vicina, il compito ti annoia, qualcosa ti mette ansia, oppure sei convinto che il salto non ti costi nulla.",
+          "Esempio: studi con il portatile e controlli la chat del gruppo. Chiuderla non basta se temi di perdere una decisione sul fine settimana. Meglio scrivere che rileggerai alle undici, uscire dalla chat e mettere il telefono lontano. Hai agito su ansia e distanza insieme.",
+          "Esercizio di 7 giorni. Giorno 1: durante un'ora di lavoro segna ogni salto con una lettera, N per noia, A per ansia, V per vicinanza. Giorno 2: guarda quale lettera prevale. Giorni 3-6: applica un solo rimedio a quella causa e prova blocchi di venti minuti con una pausa decisa prima, allungandoli solo se reggono. Giorno 7: ripeti il conteggio del primo giorno, con un compito simile, e confronta. Annota anche se il lavoro prodotto è migliore, non solo se hai saltato meno."
+        ],
+        "domande": [
+          "Quale fonte raggiungi senza nemmeno accorgerti di averlo deciso?",
+          "Chi si aspetta da te risposte immediate, e glielo hai mai chiesto?"
+        ],
+        "limiti": "Il paragone con la ricerca di cibo è un modello esplicativo, non una descrizione dimostrata di ogni tuo salto. Un recensore su Times Higher Education ha obiettato che la distraibilità c'era anche prima degli smartphone, che le persone si adattano e che i dispositivi possono anche potenziare il pensiero. L'utilità dei giochi di allenamento mentale fuori dal compito allenato è discussa. Se le difficoltà di attenzione compromettono studio, lavoro o sicurezza, parlane con un medico."
+      },
+      "fonti": [
+        {"titolo": "Max Frenzel, appunti su The Distracted Mind", "url": "https://www.maxfrenzel.com/books/the-distracted-mind-adam-gazzaley-and-larry-d-rosen"},
+        {"titolo": "Shortform, sintesi di The Distracted Mind", "url": "https://www.shortform.com/pdf/the-distracted-mind-pdf-adam-gazzaley-and-larry-rosen"},
+        {"titolo": "Times Higher Education, recensione del libro", "url": "https://www.timeshighereducation.com/books/review-the-distracted-mind-adam-gazzaley-larry-rosen-mit-press"}
+      ]
+    }
+  ]
+}

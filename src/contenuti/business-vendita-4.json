@@ -1,0 +1,52 @@
+{
+  "area": {
+    "id": "business",
+    "nome": "Business e soldi"
+  },
+  "skills": [
+    {
+      "id": "vendita",
+      "nome": "Vendita",
+      "descrizione": "Capire cosa serve al cliente e aiutarlo a decidere"
+    }
+  ],
+  "pagine": [
+    {
+      "id": "business-vendita-4",
+      "skill": "vendita",
+      "livello": 2,
+      "titolo": "Porta al cliente qualcosa che non sapeva",
+      "libro": {
+        "titolo": "The Challenger Sale",
+        "autore": "Matthew Dixon e Brent Adamson",
+        "anno": 2011
+      },
+      "paragrafi": [
+        "Molti venditori pensano che il segreto sia farsi voler bene: essere disponibili, dire di sì, non creare attriti. Matthew Dixon e Brent Adamson, allora al Corporate Executive Board, hanno messo alla prova questa convinzione con un'indagine su circa seimila venditori che lavorano con aziende. Hanno individuato cinque profili: chi lavora più degli altri, il solitario che fa di testa sua, il costruttore di relazioni, il risolutore di problemi e lo sfidante.",
+        "Tra i venditori con i risultati migliori, circa il 40 per cento rientrava nel profilo dello sfidante, e nelle vendite complesse la quota saliva ancora. Il costruttore di relazioni, quello che molte aziende cercano di assumere, risultava il meno efficace. Non significa che la cortesia faccia danni: significa che da sola non basta a far cambiare idea a qualcuno.",
+        "Lo sfidante fa tre cose. La prima è insegnare: porta un'osservazione sul lavoro del cliente che lui non aveva ancora considerato, per esempio un costo che sta pagando senza vederlo. La seconda è adattare: la stessa osservazione va tradotta in ciò che interessa a chi hai davanti, perché il titolare guarda il margine, il responsabile operativo i tempi, chi usa lo strumento la fatica quotidiana. La terza è tenere la guida: parlare di soldi senza imbarazzo, chiedere un passo successivo preciso, non cedere sul prezzo al primo segnale di resistenza.",
+        "Il punto delicato è la tensione. Quando dici a un cliente che il suo modo di fare gli costa caro, crei un momento scomodo. Il venditore accomodante cerca di spegnerlo subito; lo sfidante lo lascia lavorare, restando rispettoso e portando prove. Tenere la guida non vuol dire essere aggressivo: vuol dire avere un'opinione e saperla difendere.",
+        "Insegnare, però, richiede studio. Non puoi sorprendere un cliente ripetendo che il tuo servizio è di qualità. Devi conoscere il suo settore abbastanza da vedere un errore ricorrente, e l'osservazione deve portare verso un problema che tu sai risolvere meglio di altri. Altrimenti hai fatto una bella lezione e il cliente comprerà altrove. Se alla fine della conversazione il cliente non ha una cosa nuova da raccontare ai colleghi, probabilmente non lo hai ancora aiutato a vedere il problema con occhi diversi, e allora conviene rivedere l'osservazione prima di cambiare il tono."
+      ],
+      "azione": "Scrivi in tre righe un costo o un rischio che i tuoi clienti di solito non vedono, con la prova che useresti per mostrarlo.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il meccanismo. Se la conversazione parte dal tuo prodotto, il cliente lo confronta con gli altri e finisce sul prezzo. Se parte da un suo problema che non aveva messo a fuoco, prima rivede le priorità e solo dopo valuta i fornitori. Un ordine utile è questo: osservazione sorprendente, dati o esempi che la sostengono, conseguenze per la sua attività, modo di intervenire, e solo alla fine il tuo ruolo.",
+          "Esempio. Un'impresa di pulizie incontra il titolare di un ambulatorio. Invece di elencare i servizi, chiede chi controlla le superfici toccate dai pazienti durante la giornata, spiega perché il passaggio serale non le copre e propone una scheda di controllo. Poi mostra come potrebbe gestirla.",
+          "Esercizio di 7 giorni. Giorno 1: elenca cinque errori che vedi spesso nei clienti. Giorno 2: scegli quello che sai documentare e risolvere. Giorno 3: scrivi la versione per il titolare e quella per chi usa il servizio. Giorni 4-6: usala in tre conversazioni, poi taci e ascolta la reazione. Giorno 7: annota quale frase ha fatto nascere domande e togli quelle che non ne hanno fatte."
+        ],
+        "domande": [
+          "Nell'ultimo incontro il cliente ha imparato qualcosa, oppure ha solo ascoltato un'offerta?",
+          "Quando senti tensione, la usi per chiarire o la copri con uno sconto?"
+        ],
+        "limiti": "L'indagine è stata condotta da una società che poi ha venduto formazione sul metodo e i dati completi non sono pubblici. È un confronto tra venditori, non un esperimento: non prova che adottare quello stile causi i risultati. Riguarda le vendite tra aziende; nel commercio al dettaglio, nei servizi alla persona o dove conta un rapporto di lungo periodo il peso delle relazioni può essere diverso. Un'osservazione sbagliata, detta con sicurezza, fa perdere credibilità."
+      },
+      "fonti": [
+        {
+          "titolo": "Salesforce, The Challenger Sales Model",
+          "url": "https://www.salesforce.com/ca/blog/challenger-sales-model/"
+        }
+      ]
+    }
+  ]
+}

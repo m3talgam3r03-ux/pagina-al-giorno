@@ -1,0 +1,46 @@
+{"schemi": [
+ {
+  "id": "salute-longevita-1",
+  "mappa": {"centro": "Muoviti di più", "rami": [
+   {"nome": "Come riuscirci", "punti": ["Rendilo necessario o piacevole", "Meglio in compagnia"]},
+   {"nome": "Inizia piano", "punti": ["Dieci minuti di camminata", "Esercizi semplici di forza"]},
+   {"nome": "Prima il medico", "punti": ["Cuore, polmoni o articolazioni malati", "In gravidanza", "Fermo da molto, con disturbi"]},
+   {"nome": "Fermati subito", "punti": ["Dolore al petto o svenimento", "Fiato strano: cerca assistenza"]}
+  ]},
+  "grafico": {"tipo": "barre", "titolo": "Minimo a settimana, più la forza", "unita": "minuti", "voci": [
+   {"etichetta": "Moderata (oppure)", "valore": 150},
+   {"etichetta": "Attività intensa", "valore": 75}
+  ], "dal_testo": "almeno 150 minuti a settimana di attività aerobica moderata, per esempio camminata veloce, oppure 75 di attività intensa, più esercizi di forza per i principali gruppi muscolari almeno due giorni"}
+ },
+ {
+  "id": "salute-longevita-2",
+  "mappa": {"centro": "Cura i legami", "rami": [
+   {"nome": "Perché", "punti": ["Legati a salute e benessere", "La causa non è certa"]},
+   {"nome": "Gesti", "punti": ["Scrivi a chi ti manca", "Fissa appuntamenti che si ripetono", "Metti via il telefono"]},
+   {"nome": "Legami che feriscono", "punti": ["Non impegnarti di più", "Cerca protezione e aiuto"]},
+   {"nome": "Medico o psicologo", "punti": ["Solo e giù da tempo", "Niente più interesse", "Ansia nel vedere chiunque"]}
+  ]},
+  "grafico": {"tipo": "passi", "titolo": "Dalla mappa ai gesti", "voci": [
+   {"etichetta": "Scrivi dieci persone che contano"},
+   {"etichetta": "Trova il legame che trascuri"},
+   {"etichetta": "Scrivi a chi ti manca"},
+   {"etichetta": "Fissa appuntamenti che si ripetono"}
+  ], "dal_testo": "Comincia con una mappa. Scrivi le dieci persone che contano."}
+ },
+ {
+  "id": "salute-longevita-3",
+  "mappa": {"centro": "Pensa alla vecchiaia", "rami": [
+   {"nome": "Obiettivo", "punti": ["Anni vissuti in buona salute", "Dieci cose da saper fare"]},
+   {"nome": "Allenati", "punti": ["Parti dal punto più debole", "Aumenta piano"]},
+   {"nome": "Con il medico", "punti": ["Chiedi quali controlli servono", "Sintomi o malattie: fatti valutare", "Se fumi, fatti aiutare"]},
+   {"nome": "Attenzione", "punti": ["Più esami non è meglio", "Niente obiettivi o farmaci da solo"]}
+  ]},
+  "grafico": {"tipo": "passi", "titolo": "Parti dal risultato", "voci": [
+   {"etichetta": "Scrivi dieci cose da fare"},
+   {"etichetta": "Collega ognuna a una capacità"},
+   {"etichetta": "Scegli la più debole"},
+   {"etichetta": "Con sintomi o malattie: valutazione"},
+   {"etichetta": "Allenala ogni settimana, piano"}
+  ], "dal_testo": "Poi traduci ogni voce in una capacità: forza, equilibrio e stabilità, resistenza aerobica di base, capacità di sostenere sforzi intensi."}
+ }
+]}

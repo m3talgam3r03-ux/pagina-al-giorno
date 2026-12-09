@@ -1,0 +1,15 @@
+{"schemi": [{
+  "id": "salute-sonno-4",
+  "mappa": {"centro": "Sonno senza dogmi", "rami": [
+    {"nome": "Ore", "punti": ["Otto è una media", "Guarda come stai di giorno"]},
+    {"nome": "Risvegli", "punti": ["Brevi risvegli sono normali", "Luci basse, niente orologio"]},
+    {"nome": "Luce", "punti": ["Al mattino anticipa l'orologio", "La sera lo ritarda"]},
+    {"nome": "Senti il medico", "punti": ["Se resti stanco di giorno", "Se russi con pause"]}
+  ]},
+  "grafico": {"tipo": "passi", "titolo": "Se ti svegli di notte", "voci": [
+    {"etichetta": "Resta calmo"},
+    {"etichetta": "Tieni le luci basse"},
+    {"etichetta": "Fai qualcosa di tranquillo"},
+    {"etichetta": "Aspetta che il sonno torni"}
+  ], "dal_testo": "Resta calmo, tieni le luci basse e, se serve, fai qualcosa di tranquillo, come leggere o ascoltare musica a basso volume."}
+}]}

@@ -1,0 +1,12 @@
+{"schemi": [{
+  "id": "business-negoziazione-5",
+  "mappa": {
+    "centro": "Gestire le tensioni",
+    "rami": [
+      {"nome": "Torta", "punti": ["Rivelare crea scambi", "Rivelare espone al rischio", "Scopri le carte gradualmente"]},
+      {"nome": "Ascolto e forza", "punti": ["Mostra che hai capito", "Sostieni i tuoi interessi"]},
+      {"nome": "Intermediari", "punti": ["Incentivi diversi dal cliente", "Chiarisci paga e decisioni"]},
+      {"nome": "Atteggiamento", "punti": ["Cerca scambi utili", "Riduci i costi del litigio"]}
+    ]
+  }
+}]}

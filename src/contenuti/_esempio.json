@@ -1,0 +1,17 @@
+{
+  "area": {"id": "crescita", "nome": "Crescita personale"},
+  "skills": [{"id": "abitudini", "nome": "Abitudini", "descrizione": "Costruire comportamenti che restano"}],
+  "pagine": [
+    {
+      "id": "esempio-1",
+      "skill": "abitudini",
+      "livello": 1,
+      "titolo": "Pagina di prova",
+      "libro": {"titolo": "Libro di prova", "autore": "Autore", "anno": 2000},
+      "paragrafi": ["Testo di prova per costruire l'app. Viene ignorato appena esistono contenuti veri.", "Secondo paragrafo di prova, per verificare il salvataggio di un singolo paragrafo."],
+      "azione": "Azione di prova",
+      "approfondimento": {"paragrafi": ["Approfondimento di prova."], "domande": ["Domanda di prova?"], "limiti": "Limiti di prova."},
+      "fonti": [{"titolo": "Open Library", "url": "https://openlibrary.org"}]
+    }
+  ]
+}

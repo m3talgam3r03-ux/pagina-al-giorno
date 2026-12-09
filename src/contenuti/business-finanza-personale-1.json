@@ -1,0 +1,38 @@
+{
+  "area": {"id": "business", "nome": "Business e soldi"},
+  "skills": [{"id": "finanza-personale", "nome": "Finanza personale", "descrizione": "Gestire entrate, risparmi e rischio con metodo"}],
+  "pagine": [
+    {
+      "id": "business-finanza-personale-1",
+      "skill": "finanza-personale",
+      "livello": 1,
+      "titolo": "Le regole di base che stanno su un cartoncino",
+      "libro": {"titolo": "The Index Card", "autore": "Helaine Olen e Harold Pollack", "anno": 2016},
+      "paragrafi": [
+        "Harold Pollack, professore all'Università di Chicago, disse in un'intervista che i consigli finanziari utili stanno in un cartoncino. Gli chiesero di vederlo, lui lo scrisse in due minuti e la foto circolò molto. Con la giornalista Helaine Olen ne ha poi fatto un libro. La tesi: gli errori più costosi non nascono dal non conoscere strumenti raffinati, ma dal trascurare poche cose semplici.",
+        "La prima è risparmiare una parte stabile del reddito, tra il 10 e il 20 per cento, tagliando ciò a cui tieni poco, non ciò che ami. Se oggi sei a zero, comincia da una percentuale piccola con un trasferimento automatico il giorno dello stipendio: quello che non vedi sul conto corrente non devi difenderlo ogni giorno.",
+        "La seconda riguarda i debiti. Paga per intero la carta di credito ogni mese. Se hai già saldi che generano interessi, versa il minimo su tutti e concentra il resto su quello con il tasso più alto. Eliminare un debito al 18 per cento equivale a evitare un costo certo che quasi nessun investimento può promettere di superare.",
+        "La terza è usare i vantaggi fiscali e i contributi aggiuntivi disponibili. Gli autori scrivono per gli Stati Uniti e parlano dei loro piani pensionistici; in Italia l'equivalente da controllare è il fondo pensione, in particolare se il tuo contratto prevede un contributo del datore di lavoro. Quando investi, evita di comprare e vendere singoli titoli: pochi battono il mercato con costanza. Preferisci fondi indicizzati o ETF molto diversificati, a costo basso, e tienili. Le commissioni si pagano ogni anno, anche quando i risultati sono negativi.",
+        "La quarta è proteggerti. Compra casa solo quando sei pronto, perché un mutuo lungo è difficile da correggere. Assicura i danni che ti metterebbero in ginocchio, accettando una franchigia più alta per quelli che puoi pagare da solo. Se ti fai consigliare, pretendi chi è obbligato a mettere il tuo interesse davanti al proprio e chiedi per iscritto come viene pagato.",
+        "L'ultima regola è la più noiosa: applicare le altre con costanza. Nessuna di queste scelte richiede di prevedere il futuro. Richiede di deciderle una volta, renderle automatiche e controllarle di tanto in tanto."
+      ],
+      "azione": "Elenca i tuoi debiti con il tasso di ciascuno e controlla quanto hai messo da parte negli ultimi tre mesi.",
+      "approfondimento": {
+        "paragrafi": [
+          "Esempio. Entrate nette di 1.600 euro, saldo di una carta di 1.200 euro con interessi, un fondo in banca con costi annui alti. L'ordine ragionevole: bonifico automatico, anche di 100 euro; una piccola scorta per gli imprevisti, per non tornare alla carta al primo guasto (è un consiglio di prudenza diffuso, non una delle voci riportate sopra); poi estinguere il saldo; infine leggere il documento dei costi del fondo e confrontarlo con alternative.",
+          "Una differenza di un punto e mezzo di commissioni sembra piccola, ma su vent'anni sottrae una fetta rilevante del capitale finale, perché si perde anche il rendimento sulle somme pagate.",
+          "Esercizio di 7 giorni. Giorno 1: raccogli estratti conto. Giorno 2: dividi le uscite in necessarie, desiderate e dimenticate. Giorno 3: disdici una spesa dimenticata. Giorno 4: imposta il bonifico automatico. Giorno 5: ordina i debiti per tasso. Giorno 6: controlla contributi del datore di lavoro e polizze. Giorno 7: scrivi il tuo cartoncino con cinque regole e una data di revisione. Tienilo dove prendi le decisioni di spesa e rileggilo prima di firmare un finanziamento, cambiare banca o accettare un prodotto che non sai spiegare."
+        ],
+        "domande": [
+          "Quale spesa ricorrente non ricompreresti se te la proponessero oggi?",
+          "Sai quanto paghi ogni anno di commissioni, in euro?"
+        ],
+        "limiti": "Sono indicazioni generali per il contesto statunitense, non consulenza sulla tua situazione. Con redditi molto bassi o irregolari il 10-20 per cento può essere impossibile. Fisco e previdenza italiani sono diversi e il fondo pensione ha vincoli di prelievo. Investire comporta il rischio di perdere denaro: per scelte rilevanti senti un consulente abilitato."
+      },
+      "fonti": [
+        {"titolo": "PBS NewsHour, intervista agli autori", "url": "https://www.pbs.org/newshour/show/all-the-financial-advice-youll-ever-need-fits-on-a-single-index-card"},
+        {"titolo": "Wikipedia, The Index Card", "url": "https://en.wikipedia.org/wiki/The_Index_Card"}
+      ]
+    }
+  ]
+}

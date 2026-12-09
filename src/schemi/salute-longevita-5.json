@@ -1,0 +1,9 @@
+{"schemi": [{
+  "id": "salute-longevita-5",
+  "mappa": {"centro": "Perché invecchiamo", "rami": [
+    {"nome": "Evoluzione", "punti": ["Conta passare i geni", "Il declino tardivo pesa poco"]},
+    {"nome": "Danni nelle cellule", "punti": ["DNA e proteine si logorano", "Telomeri e mitocondri cedono"]},
+    {"nome": "Cure in studio", "punti": ["Meno calorie, rapamicina", "Rischi e prove incomplete"]},
+    {"nome": "Cosa fai tu", "punti": ["Cibo, movimento, sonno", "Relazioni; diffida delle promesse"]}
+  ]}
+}]}

@@ -1,0 +1,38 @@
+{
+  "area": {"id": "salute", "nome": "Salute"},
+  "skills": [{"id": "sonno", "nome": "Sonno", "descrizione": "Dormire abbastanza, a orari sensati, e sapere quando farsi aiutare."}],
+  "pagine": [
+    {
+      "id": "salute-sonno-1",
+      "skill": "sonno",
+      "livello": 1,
+      "titolo": "Il debito di sonno: misuralo prima di correggerlo",
+      "libro": {"titolo": "The Promise of Sleep", "autore": "William C. Dement", "anno": 1999},
+      "paragrafi": [
+        "William Dement, uno dei fondatori della medicina del sonno, propone un'immagine utile: ogni notte più corta di quanto ti serve lascia un debito. Quel debito si somma, notte dopo notte, e non sparisce solo perché stasera torni a dormire normalmente. Cinque giorni con un'ora e mezza in meno pesano insieme, anche se ognuno, preso da solo, ti sembra sopportabile. Il conto totale supera le sette ore: quasi una notte intera.",
+        "Il problema è che sei un cattivo giudice di te stesso. Ti abitui a sentirti un po' spento e lo scambi per il tuo carattere: lento al mattino, poco paziente, bisognoso di caffè. Il debito si nota nell'attenzione, nei tempi di reazione, nella memoria e nell'umore. Diventa pericoloso quando guidi, e basta poco alcol perché la sonnolenza nascosta venga fuori tutta insieme.",
+        "La prima competenza, quindi, è misurare. Per due settimane tieni un diario: a che ora spegni la luce, a che ora ti addormenti più o meno, quante volte ti svegli, a che ora ti alzi, se fai pisolini. Aggiungi tre voti di sonnolenza da 1 a 5: metà mattina, primo pomeriggio, sera. Non serve un orologio smart: serve costanza. Alla fine confronta le notti dei giorni di lavoro con quelle libere. Se nei giorni liberi dormi molto di più, durante la settimana stai probabilmente accumulando debito.",
+        "Quanto ti serve? Dement ragiona su circa otto ore. Le indicazioni dei CDC statunitensi parlano di almeno sette ore per gli adulti fino a 60 anni, con variazioni dopo. Usa sette come pavimento, non come obiettivo universale: il tuo fabbisogno lo capisci da come stai di giorno quando dormi con regolarità.",
+        "Poi ripaga. Non con una maratona la domenica, ma anticipando l'andata a letto di 20 o 30 minuti per diverse sere, lasciando fissa la sveglia. Aiutano alcune abitudini semplici: luce del sole al mattino, luci basse nell'ultima ora, niente caffeina dopo metà pomeriggio, camera fresca e silenziosa.",
+        "Un avviso. Se dormi abbastanza e sei comunque stanco, se russi forte, se qualcuno nota pause nel respiro o ti addormenti senza volerlo, parlane con il medico: può esserci un disturbo come l'apnea notturna, e nessuna buona abitudine la risolve da sola."
+      ],
+      "azione": "Stasera prepara il diario del sonno (un foglio con 14 righe) e metti una sveglia serale un'ora prima di andare a letto: è il segnale per abbassare le luci.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il meccanismo, in parole semplici: più a lungo resti sveglio, più cresce la spinta a dormire; il sonno la scarica. Se la notte è troppo corta, ne resta una parte, e il giorno dopo parti già in salita. In parallelo il tuo orologio interno produce ondate di vigilanza che possono mascherare il debito, per esempio la sera, quando all'improvviso ti senti sveglissimo.",
+          "Esempio. Marta punta la sveglia alle 6.30 e dal lunedì al venerdì spegne a mezzanotte e mezza: circa sei ore. Il sabato dorme fino alle 10.30. Non è pigrizia: è il conto della settimana. Anticipa a mezzanotte per tre sere, poi alle 23.30, e controlla se i voti di sonnolenza del pomeriggio scendono.",
+          "Esercizio di 7 giorni. Giorno 1: diario e voti. Giorno 2: fissa una sveglia che puoi rispettare anche nel weekend. Giorno 3: anticipa il letto di 20 minuti. Giorno 4: esci alla luce entro un'ora dal risveglio. Giorno 5: ultimo caffè prima delle 15. Giorno 6: luci basse e telefono via 30 minuti prima. Giorno 7: rileggi il diario e scegli le due mosse che hanno cambiato di più la tua giornata."
+        ],
+        "domande": [
+          "Quale impegno della sera paghi più spesso con il sonno, e ne vale il prezzo?",
+          "In quali momenti la sonnolenza può mettere a rischio te o altri?"
+        ],
+        "limiti": "Il debito di sonno è un modello utile, non una contabilità esatta: non si recupera ora per ora e il fabbisogno varia tra le persone. Un recensore nota che il libro descrive molti studi senza dare i riferimenti. Il libro è del 1999: alcune parti, specie sui farmaci, sono datate. La presentazione editoriale mette il sonno sopra dieta, esercizio ed ereditarietà per la longevità: è un'affermazione troppo forte: non prenderla alla lettera."
+      },
+      "fonti": [
+        {"titolo": "Recensione di The Promise of Sleep, Journal of Neurotherapy", "url": "https://isnr-jnt.org/article/view/17146/11068"},
+        {"titolo": "CDC: About Sleep", "url": "https://www.cdc.gov/sleep/about/index.html"}
+      ]
+    }
+  ]
+}

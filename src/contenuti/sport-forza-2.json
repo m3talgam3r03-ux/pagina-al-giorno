@@ -1,0 +1,38 @@
+{
+  "area": {"id": "sport", "nome": "Sport"},
+  "skills": [{"id": "forza", "nome": "Forza", "descrizione": "Diventare più forte con progressione, volume e programmazione."}],
+  "pagine": [
+    {
+      "id": "sport-forza-2",
+      "skill": "forza",
+      "livello": 2,
+      "titolo": "Regola volume e fatica contando le ripetizioni che ti restano",
+      "libro": {"titolo": "The Muscle and Strength Pyramid: Training", "autore": "Eric Helms, Andy Morgan e Andrea Valdez", "anno": 2015},
+      "paragrafi": [
+        "Quando aggiungere peso a ogni seduta non funziona più, la tentazione è cercare il dettaglio segreto: il tempo di esecuzione, l'esercizio esotico, la tecnica di intensità. Il libro di Helms, Morgan e Valdez propone di ragionare per gerarchie, come una piramide. Alla base c'è l'aderenza, cioè un programma che riesci davvero a seguire per mesi e che non detesti. Sopra vengono volume e intensità, poi la progressione, e solo dopo la scelta degli esercizi, le pause e la velocità del movimento.",
+        "Il volume è la quantità di lavoro, che puoi contare in serie impegnative a settimana. Come riferimento pratico per aumentare la massa, gli autori indicano circa dieci-venti serie per gruppo muscolare a settimana. Se l'obiettivo è la forza su un'alzata, conta di più usare carichi alti su quel gesto, tipicamente sopra l'ottanta per cento del massimo, con un numero di serie più contenuto.",
+        "Per misurare lo sforzo usano le ripetizioni in riserva, in inglese RIR: quante altre ne avresti fatte con buona tecnica prima di cedere. Chiudere una serie con due in riserva significa che ne avevi ancora due. È utile perché la tua giornata cambia: con lo stesso carico, dopo una notte storta, la fatica reale è diversa, e il RIR te lo fa vedere.",
+        "Per progredire puoi usare la doppia progressione. Scegli un intervallo, per esempio da sei a otto ripetizioni, e un obiettivo di riserva. Tieni lo stesso carico finché nella prima serie arrivi a otto rispettando la riserva prevista. Solo allora aumenti il peso, torni verso sei e ricominci. Prima migliori le ripetizioni, poi il carico. Se la prima serie esce molto dall'intervallo, correggi il peso subito.",
+        "La frequenza, cioè quante volte alleni un muscolo o un gesto, serve soprattutto a distribuire il lavoro. Dodici serie divise in due giorni sono di solito più gestibili e di qualità migliore che tutte insieme, perché le ultime di una seduta interminabile valgono poco. E giudica l'andamento su più settimane: una seduta fiacca non significa che il programma non va, tre settimane in calo meritano invece un'occhiata a recupero e volume totale. In pratica, prima di aggiungere serie chiediti se stai eseguendo bene quelle che hai già, con la fatica giusta e con regolarità."
+      ],
+      "azione": "Nella prossima seduta scrivi accanto a ogni serie quante ripetizioni ti restavano, da 0 a 4 o più.",
+      "approfondimento": {
+        "paragrafi": [
+          "La stima non è precisa. Una meta-analisi del 2022 (Halperin e colleghi, 414 partecipanti) ha trovato che in media le persone prevedono circa una ripetizione in meno di quelle che riuscirebbero a fare, con grandi differenze tra studi. La previsione migliora un poco vicino al cedimento e con carichi che consentono al massimo una dozzina di ripetizioni.",
+          "Esempio. Panca con 60 chili, intervallo sei-otto, due in riserva. Prima settimana: sei ripetizioni. Seconda: sette. Terza: otto con ancora due di margine. Quarta: passi a 62,5 e probabilmente torni a sei. Il progresso è visibile anche se il peso è rimasto fermo per tre settimane.",
+          "Esercizio di 7 giorni: conta le serie impegnative di ogni gruppo muscolare in tutta la settimana. Individua il gruppo più trascurato e quello più caricato. Poi, in un solo esercizio sicuro, come una macchina o un manubrio che puoi appoggiare, porta l'ultima serie vicino al cedimento e confronta il risultato con la riserva che avevi dichiarato prima. Quello scarto è il tuo errore di stima: tienine conto nelle sedute successive. Alla fine della settimana scegli una sola modifica, per esempio due serie in più al gruppo trascurato oppure due in meno a quello che non recuperi, e lasciala in prova per almeno tre settimane."
+        ],
+        "domande": [
+          "Quale piano seguiresti ancora fra sei mesi, anche in un periodo pieno di impegni?",
+          "Le tue serie facili sono volute o è il modo in cui eviti la fatica?"
+        ],
+        "limiti": "La piramide è un ordine di priorità ragionato, non una legge verificata nel suo insieme. Gli intervalli di serie sono medie ricavate da studi spesso brevi e la risposta individuale varia molto. Il RIR è soggettivo e tende a sottostimare le ripetizioni disponibili. La guida è aggiornata per edizioni, quindi alcune indicazioni cambiano. Non cercare il cedimento negli esercizi pericolosi senza sicurezze o assistenza. Con dolori persistenti, malattie cardiovascolari o altre condizioni note, chiedi prima a un medico."
+      },
+      "fonti": [
+        {"titolo": "RippedBody: How to build training programs", "url": "https://rippedbody.com/how-to-build-training-programs/"},
+        {"titolo": "RippedBody: Progression", "url": "https://rippedbody.com/progression/"},
+        {"titolo": "Halperin et al., Accuracy in predicting repetitions to task failure", "url": "https://cris.iucc.ac.il/en/publications/accuracy-in-predicting-repetitions-to-task-failure-in-resistance-/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "area": {"id": "sport", "nome": "Sport"},
+  "skills": [{"id": "resistenza", "nome": "Resistenza", "descrizione": "Durare di più dosando intensità, ritmi e percezione dello sforzo."}],
+  "pagine": [
+    {
+      "id": "sport-resistenza-3",
+      "skill": "resistenza",
+      "livello": 3,
+      "titolo": "Allena il modo in cui leggi la fatica",
+      "libro": {"titolo": "Endure", "autore": "Alex Hutchinson", "anno": 2018},
+      "paragrafi": [
+        "Perché rallenti negli ultimi chilometri e poi trovi ancora uno scatto in vista del traguardo? Se il limite fosse solo il serbatoio vuoto, quello scatto sarebbe difficile da spiegare. Hutchinson, giornalista scientifico ed ex mezzofondista, esamina ossigeno, muscoli, calore, sete, carburante e dolore, e arriva a una conclusione prudente: i limiti del corpo sono reali, ma il modo in cui il cervello interpreta i segnali influenza quando decidi di mollare.",
+        "Nel libro si confrontano diverse spiegazioni. La visione classica guarda a cuore, polmoni e muscoli. La teoria del governatore centrale, legata a Tim Noakes, ipotizza che il cervello riduca in anticipo il lavoro muscolare per proteggerti. Il modello di Samuele Marcora mette al centro la percezione dello sforzo: ti fermi o rallenti quando la fatica sentita supera ciò che sei disposto a tollerare o ti sembra possibile.",
+        "Per chi si allena, l'idea utile è che lo sforzo percepito si può influenzare. Conoscere la distanza che manca, avere riferimenti sul percorso, sentirsi fiduciosi e parlare a se stessi in modo utile può cambiare quanto pesa un certo ritmo. Non ti regala forma fisica che non hai: ti aiuta a usare meglio quella che hai costruito.",
+        "La prima abilità è distinguere sensazione e decisione. A metà di una seduta dura arriva il pensiero che non ce la fai. Trattalo come un'informazione, non come un ordine: controlla respiro, passo e tecnica, poi decidi di continuare per un tratto breve e definito, per esempio fino al prossimo lampione. La seconda è preparare due o tre frasi tue, brevi e credibili, da usare nei momenti previsti: ho già fatto questo tratto, sciogli le spalle, solo il prossimo minuto.",
+        "La terza è la distribuzione dello sforzo. Parti con un passo che sai di poter reggere, controlla a punti stabiliti e conserva la possibilità di crescere nel finale. Con la pratica impari che cosa significa un sei, un otto o un nove su dieci per te, in condizioni diverse. Resta una distinzione non negoziabile: il fiato corto e le gambe pesanti si possono gestire, mentre dolore al petto, confusione, svenimento imminente, dolore acuto o segni di colpo di calore richiedono di fermarti subito e chiedere aiuto. La testa può spostare il limite, non eliminarlo."
+      ],
+      "azione": "Scrivi due frasi brevi da usare nel tratto più duro della prossima seduta e decidi in quale punto preciso le dirai.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il meccanismo proposto è un bilancio continuo tra quanto lo sforzo sembra costare, quanto manca e quanto ti importa arrivare. Per questo lo stesso ritmo può sembrare leggero in gruppo e pesante da solo, o diventare più sopportabile quando vedi la fine.",
+          "Esempio. Devi fare cinque tratti da quattro minuti. Alla terza ripetizione pensi di smettere. Invece di decidere sul totale, controlli i segnali di allarme, abbassi le spalle, ripeti la tua frase e ti impegni per un solo minuto. Poi rivaluti. A fine seduta annoti dove è comparso il pensiero e che cosa ha funzionato.",
+          "Esercizio di 7 giorni: in tre allenamenti assegna un voto allo sforzo da 1 a 10 ogni dieci minuti, prima di guardare orologio o frequenza cardiaca. Poi confronta voto e dati. In uno dei tre usa le frasi preparate, scritte in seconda o prima persona secondo ciò che ti suona naturale. Il settimo giorno elimina quella che non ti convince e tieni la migliore. Non aspettarti un salto di prestazione in una settimana: l'obiettivo è riconoscere prima il momento critico, avere una risposta già scelta e arrivare in fondo con una distribuzione dello sforzo più regolare."
+        ],
+        "domande": [
+          "In quale momento di solito smetti: quando il corpo cede o quando cambia il dialogo nella tua testa?",
+          "Quali segnali, per te, dicono di fermarti senza discutere?"
+        ],
+        "limiti": "Nessun modello è accettato da tutti. Il governatore centrale è molto contestato: esistono atleti collassati, il che suggerisce che l'eventuale freno si possa superare o non funzioni così. Anche l'idea che la fatica mentale peggiori nettamente la prestazione è in dubbio: una meta-analisi di Holgado e colleghi ha trovato che, correggendo per la distorsione di pubblicazione, l'effetto diventa piccolissimo e non significativo. Il libro riporta ricerche spesso con pochi partecipanti. Con malattie cardiache o altre condizioni note, concorda l'intensità con un medico."
+      },
+      "fonti": [
+        {"titolo": "Shortform: Endure, sintesi", "url": "https://www.shortform.com/pdf/endure-pdf-alex-hutchinson"},
+        {"titolo": "Holgado et al., Mental fatigue: bias-sensitive meta-analysis", "url": "https://journalofcognition.org/articles/10.5334/joc.126"},
+        {"titolo": "Wikipedia: Central governor", "url": "https://en.wikipedia.org/wiki/Central_governor"}
+      ]
+    }
+  ]
+}

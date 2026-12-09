@@ -1,0 +1,37 @@
+{
+  "area": {"id": "sport", "nome": "Sport"},
+  "skills": [{"id": "resistenza", "nome": "Resistenza", "descrizione": "Durare di più dosando intensità, ritmi e percezione dello sforzo."}],
+  "pagine": [
+    {
+      "id": "sport-resistenza-1",
+      "skill": "resistenza",
+      "livello": 1,
+      "titolo": "Corri piano la maggior parte delle volte",
+      "libro": {"titolo": "80/20 Running", "autore": "Matt Fitzgerald", "anno": 2014},
+      "paragrafi": [
+        "Molti corridori amatoriali escono sempre nello stesso modo: abbastanza forte da tornare stanchi, non abbastanza da allenare davvero la velocità. È una zona di mezzo comoda per l'orgoglio e cattiva per i progressi. Fitzgerald propone una ripartizione netta: circa l'ottanta per cento del tempo di corsa a bassa intensità e circa il venti per cento a intensità media o alta.",
+        "L'idea di fondo è che le uscite facili costano poco in termini di fatica. Così puoi correre di più, arrivare fresco alle sedute impegnative e farle bene. Se invece ogni uscita è moderatamente dura, la fatica si trascina da un giorno all'altro: le giornate lente diventano pesanti e quelle veloci diventano mediocri. Il libro raccoglie le ricerche su come si allenano gli atleti di resistenza e propone programmi dai cinque chilometri alla maratona.",
+        "Ma che cosa vuol dire piano? Il riferimento fisiologico è la soglia ventilatoria, il punto in cui il respiro cambia passo e diventa nettamente più profondo. Senza laboratorio puoi usare la prova della parola: se riesci a dire frasi intere senza spezzarle per prendere fiato, sei probabilmente nella zona facile. Se rispondi a monosillabi, sei salito. All'inizio può voler dire rallentare molto, o alternare corsa e cammino in salita. Va bene così.",
+        "Conta il tempo, non il numero di uscite. Se corri tre ore a settimana, circa due ore e venticinque minuti saranno facili e poco più di mezz'ora impegnativa, magari in una sola seduta con riscaldamento, alcuni tratti veloci separati da recuperi e defaticamento. Riscaldamento, recuperi e defaticamento rientrano nella parte facile.",
+        "La parte difficile è psicologica. Un ritmo lento sembra non allenare, e accanto a te c'è sempre qualcuno che va più forte. Decidi prima di uscire che tipo di seduta è e giudicala su quello: un'uscita facile riuscita è un'uscita da cui torni con la sensazione che avresti potuto continuare. Dopo qualche settimana puoi controllare se allo stesso sforzo vai un poco più veloce, confrontando lo stesso percorso in condizioni simili. Caldo, vento, sonno e salite spostano il ritmo parecchio, quindi non trarre conclusioni da un giorno solo e lascia che sia l'andamento di un mese a parlare."
+      ],
+      "azione": "Nella prossima uscita corri solo a un ritmo in cui riesci a pronunciare una frase intera, e cammina quando non ci riesci.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il meccanismo riguarda il rapporto tra stimolo e costo. Il volume facile sviluppa il motore aerobico con uno stress contenuto; poco lavoro intenso aggiunge lo stimolo che il lento non dà. La zona di mezzo non è proibita, ma se occupa quasi tutto toglie spazio a entrambi.",
+          "Esempio per tre uscite: martedì 40 minuti facili; giovedì 15 di riscaldamento, sei tratti da due minuti sostenuti con due minuti blandi, poi 10 di defaticamento; domenica 70 minuti facili. In totale sono circa due ore e tre quarti, e il lavoro duro è solo una piccola parte.",
+          "Esercizio di 7 giorni: segna per ogni uscita i minuti in cui riuscivi a parlare e quelli in cui non riuscivi. A fine settimana calcola la percentuale. Non correggere durante la prima rilevazione: ti serve vedere come ti alleni davvero. Poi scegli una sola uscita della settimana dopo da rendere nettamente più lenta. Per riuscirci cambia le condizioni, non solo le intenzioni: scegli un percorso senza salite ripide, lascia perdere le classifiche dell'app, esci con qualcuno che vuole chiacchierare o guarda l'orologio soltanto per la durata. Poi confronta quanto ti senti pronto il giorno dopo."
+        ],
+        "domande": [
+          "Stai cercando di allenarti o di dimostrare qualcosa durante le uscite facili?",
+          "Quale compagnia, percorso o orologio ti spinge fuori ritmo?"
+        ],
+        "limiti": "Il rapporto 80/20 è una buona regola pratica, non un numero magico. Una meta-analisi del 2024 (17 studi, 437 atleti) sull'allenamento polarizzato, parente ma non identico, trova un piccolo vantaggio sul massimo consumo di ossigeno, soprattutto in interventi sotto le 12 settimane, e nessun vantaggio chiaro su prove a tempo e altri indicatori. Gli studi sono piccoli e spesso su atleti allenati. Chi ha poche ore potrebbe rispondere in modo diverso. Se hai malattie di cuore, fattori di rischio, o provi dolore al petto, svenimenti o affanno insolito, consulta un medico."
+      },
+      "fonti": [
+        {"titolo": "Penguin Random House: 80/20 Running", "url": "https://www.penguinrandomhouse.com/books/316683/8020-running-by-matt-fitzgerald/9780451470881/"},
+        {"titolo": "Polarized versus other intensity distributions: systematic review with meta-analysis", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11329428"}
+      ]
+    }
+  ]
+}

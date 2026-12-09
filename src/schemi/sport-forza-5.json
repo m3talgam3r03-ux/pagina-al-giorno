@@ -1,0 +1,12 @@
+{"schemi": [{
+  "id": "sport-forza-5",
+  "mappa": {
+    "centro": "Stimolo e fatica",
+    "rami": [
+      {"nome": "Tre sforzi", "punti": ["Massimale: carico quasi al limite", "Ripetuto: tante ripetizioni dure", "Dinamico: spingi il più veloce"]},
+      {"nome": "Due fattori", "punti": ["Guadagno piccolo che dura", "Fatica grande che passa"]},
+      {"nome": "Assuefazione", "punti": ["Stesso stimolo, meno risposta", "Cambia poco e con criterio"]},
+      {"nome": "Prudenza", "punti": ["Modello utile ma semplificato", "Carichi alti solo con tecnica"]}
+    ]
+  }
+}]}

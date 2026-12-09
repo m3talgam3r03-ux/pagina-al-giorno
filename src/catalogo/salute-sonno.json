@@ -1,0 +1,342 @@
+{
+ "area": "salute",
+ "skill": "sonno",
+ "libri": [
+  {
+   "titolo": "Why We Sleep",
+   "autore": "Matthew Walker",
+   "anno": 2017,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Panoramica divulgativa su funzioni del sonno, sogni e ritmi circadiani."
+  },
+  {
+   "titolo": "The Promise of Sleep",
+   "autore": "William C. Dement",
+   "anno": 1999,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "La nascita della medicina del sonno raccontata da un suo pioniere."
+  },
+  {
+   "titolo": "Dreamland",
+   "autore": "David K. Randall",
+   "anno": 2012,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Un viaggio giornalistico tra ricerche e stranezze del dormire."
+  },
+  {
+   "titolo": "Internal Time",
+   "autore": "Till Roenneberg",
+   "anno": 2012,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Cosa sono cronotipi e jet lag sociale."
+  },
+  {
+   "titolo": "The Circadian Code",
+   "autore": "Satchin Panda",
+   "anno": 2018,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Come luce, pasti e orari interagiscono con l'orologio biologico."
+  },
+  {
+   "titolo": "Say Good Night to Insomnia",
+   "autore": "Gregg D. Jacobs",
+   "anno": 1998,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Le tecniche cognitivo-comportamentali usate contro l'insonnia."
+  },
+  {
+   "titolo": "The Sleep Revolution",
+   "autore": "Arianna Huffington",
+   "anno": 2016,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Come la cultura del lavoro ha svalutato il riposo."
+  },
+  {
+   "titolo": "Sleep",
+   "autore": "Nick Littlehales",
+   "anno": 2016,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "L'approccio a cicli di un consulente del sonno per sportivi."
+  },
+  {
+   "titolo": "Solve Your Child's Sleep Problems",
+   "autore": "Richard Ferber",
+   "anno": 1985,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Come si formano abitudini e problemi di sonno nei bambini."
+  },
+  {
+   "titolo": "Healthy Sleep Habits, Happy Child",
+   "autore": "Marc Weissbluth",
+   "anno": 1987,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Lo sviluppo del sonno infantile secondo un pediatra."
+  },
+  {
+   "titolo": "The Nocturnal Brain",
+   "autore": "Guy Leschziner",
+   "anno": 2019,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Casi clinici di disturbi del sonno raccontati da un neurologo."
+  },
+  {
+   "titolo": "Life Time",
+   "autore": "Russell Foster",
+   "anno": 2022,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "La scienza dei ritmi circadiani applicata alla vita quotidiana."
+  },
+  {
+   "titolo": "The Sleep Solution",
+   "autore": "W. Chris Winter",
+   "anno": 2017,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Falsi miti sul sonno spiegati da un neurologo."
+  },
+  {
+   "titolo": "The Twenty-four Hour Mind",
+   "autore": "Rosalind D. Cartwright",
+   "anno": 2010,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Il ruolo di sonno e sogni nella vita emotiva."
+  },
+  {
+   "titolo": "Counting Sheep",
+   "autore": "Paul Martin",
+   "anno": 2002,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Scienza, storia e cultura del dormire e del sognare."
+  },
+  {
+   "titolo": "Hello Sleep",
+   "autore": "Jade Wu",
+   "anno": 2023,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Come ripensare l'insonnia con strumenti cognitivo-comportamentali."
+  },
+  {
+   "titolo": "No More Sleepless Nights",
+   "autore": "Peter Hauri",
+   "anno": 1990,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Un classico manuale per analizzare le proprie abitudini di sonno."
+  },
+  {
+   "titolo": "When Brains Dream",
+   "autore": "Antonio Zadra",
+   "anno": 2021,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Le ipotesi scientifiche attuali sul perché sogniamo."
+  },
+  {
+   "titolo": "Overcoming Insomnia and Sleep Problems",
+   "autore": "Colin A. Espie",
+   "anno": 2006,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Un percorso di auto-aiuto basato sulla terapia cognitivo-comportamentale."
+  },
+  {
+   "titolo": "The Family That Couldn't Sleep",
+   "autore": "D. T. Max",
+   "anno": 2006,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "La storia dell'insonnia familiare fatale e delle malattie da prioni."
+  },
+  {
+   "titolo": "The Dreaming Brain",
+   "autore": "J. Allan Hobson",
+   "anno": 1988,
+   "livello": 3,
+   "famoso": true,
+   "cosa_impari": "La teoria neurofisiologica dei sogni di un celebre ricercatore."
+  },
+  {
+   "titolo": "The Secret World of Sleep",
+   "autore": "Penelope A. Lewis",
+   "anno": 2013,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Il rapporto tra sonno, memoria e apprendimento."
+  },
+  {
+   "titolo": "Sleepfaring",
+   "autore": "Jim Horne",
+   "anno": 2006,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Una lettura critica delle idee comuni sul bisogno di sonno."
+  },
+  {
+   "titolo": "The Sleep Instinct",
+   "autore": "Ray Meddis",
+   "anno": 1977,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Una teoria evoluzionistica controcorrente sulla funzione del sonno."
+  },
+  {
+   "titolo": "Some Must Watch While Some Must Sleep",
+   "autore": "William C. Dement",
+   "anno": 1972,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Le prime scoperte sul sonno REM, narrate da vicino."
+  },
+  {
+   "titolo": "Sleep and Wakefulness",
+   "autore": "Nathaniel Kleitman",
+   "anno": 1939,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Il trattato che ha fondato la ricerca moderna sul sonno."
+  },
+  {
+   "titolo": "The Enchanted World of Sleep",
+   "autore": "Peretz Lavie",
+   "anno": 1996,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Cosa ha scoperto il laboratorio su sonno e sogni."
+  },
+  {
+   "titolo": "At Day's Close",
+   "autore": "A. Roger Ekirch",
+   "anno": 2005,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Come si viveva e dormiva di notte prima dell'illuminazione moderna."
+  },
+  {
+   "titolo": "Wild Nights",
+   "autore": "Benjamin Reiss",
+   "anno": 2017,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Come le regole moderne sul sonno sono nate storicamente."
+  },
+  {
+   "titolo": "Mapping the Darkness",
+   "autore": "Kenneth Miller",
+   "anno": 2023,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Le vite degli scienziati che hanno studiato il sonno."
+  },
+  {
+   "titolo": "The Mystery of Sleep",
+   "autore": "Meir Kryger",
+   "anno": 2017,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Guida di un clinico al sonno e ai suoi disturbi."
+  },
+  {
+   "titolo": "Circadian Rhythms",
+   "autore": "Russell Foster",
+   "anno": 2017,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Introduzione breve ai meccanismi degli orologi biologici."
+  },
+  {
+   "titolo": "Insomniac",
+   "autore": "Gayle Greene",
+   "anno": 2008,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "L'insonnia vista da chi la vive e la indaga."
+  },
+  {
+   "titolo": "Nodding Off",
+   "autore": "Alice Gregory",
+   "anno": 2018,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Come cambia il sonno dall'infanzia alla vecchiaia."
+  },
+  {
+   "titolo": "Sleepyhead",
+   "autore": "Henry Nicholls",
+   "anno": 2018,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Narcolessia e altri disturbi raccontati da chi ne soffre."
+  },
+  {
+   "titolo": "I tre fratelli che non dormivano mai",
+   "autore": "Giuseppe Plazzi",
+   "anno": 2019,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Storie cliniche di disturbi del sonno da un neurologo italiano."
+  },
+  {
+   "titolo": "Warum wir schlafen",
+   "autore": "Albrecht Vorster",
+   "anno": 2019,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Divulgazione tedesca su cosa accade al corpo mentre dormiamo."
+  },
+  {
+   "titolo": "Das Geheimnis des Schlafs",
+   "autore": "Alexander Borbély",
+   "anno": 1984,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "I meccanismi che regolano sonno e veglia."
+  },
+  {
+   "titolo": "Le Sommeil et le rêve",
+   "autore": "Michel Jouvet",
+   "anno": 1992,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "La ricerca francese sul sonno paradosso e sui sogni."
+  },
+  {
+   "titolo": "How to Sleep",
+   "autore": "Rafael Pelayo",
+   "anno": 2020,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Indicazioni di un medico del sonno su problemi comuni."
+  },
+  {
+   "titolo": "Quiet Your Mind and Get to Sleep",
+   "autore": "Colleen E. Carney",
+   "anno": 2009,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Esercizi per insonnia associata ad ansia, umore basso o dolore."
+  },
+  {
+   "titolo": "Principles and Practice of Sleep Medicine",
+   "autore": "Meir Kryger",
+   "anno": 1989,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Il grande testo di riferimento per la medicina del sonno."
+  }
+ ]
+}

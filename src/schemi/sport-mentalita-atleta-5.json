@@ -1,0 +1,23 @@
+{"schemi": [{
+  "id": "sport-mentalita-atleta-5",
+  "mappa": {
+    "centro": "Pratica con uno scopo",
+    "rami": [
+      {"nome": "Tre pratiche", "punti": ["Ingenua: ripeti e speri", "Con scopo: obiettivo e riscontro", "Deliberata: aggiunge una guida"]},
+      {"nome": "Rappresentazioni mentali", "punti": ["Modelli interni dell'esperto", "Vedi meglio i tuoi errori"]},
+      {"nome": "In pratica", "punti": ["Un dettaglio per blocco", "Riscontro da video o allenatore"]},
+      {"nome": "Limiti", "punti": ["Tesi discusse dai ricercatori", "Serve un campo con metodi"]}
+    ]
+  },
+  "grafico": {
+    "tipo": "passi",
+    "titolo": "Un blocco di pratica",
+    "voci": [
+      {"etichetta": "Scegli un dettaglio"},
+      {"etichetta": "Lavoraci con attenzione piena"},
+      {"etichetta": "Ottieni un riscontro"},
+      {"etichetta": "Rivedi il piano"}
+    ],
+    "dal_testo": "decidere prima di ogni blocco quale dettaglio vuoi cambiare, farlo con attenzione piena per un tempo limitato, ottenere un riscontro da un allenatore, da un video o da un dato semplice, e rivedere il piano"
+  }
+}]}

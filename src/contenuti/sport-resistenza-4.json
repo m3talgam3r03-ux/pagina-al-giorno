@@ -1,0 +1,38 @@
+{
+  "area": {"id": "sport", "nome": "Sport"},
+  "skills": [{"id": "resistenza", "nome": "Resistenza", "descrizione": "Durare di più allenando il motore con pazienza."}],
+  "pagine": [
+    {
+      "id": "sport-resistenza-4",
+      "skill": "resistenza",
+      "livello": 2,
+      "titolo": "Il piano si corregge strada facendo",
+      "libro": {"titolo": "Run Faster from the 5K to the Marathon", "autore": "Brad Hudson e Matt Fitzgerald", "anno": 2008},
+      "paragrafi": [
+        "Una tabella scaricata sa quale giorno è, non come stai. Hudson, allenatore di corridori, e Fitzgerald propongono di diventare allenatore di te stesso, con un metodo che chiamano corsa adattiva: parti da una valutazione onesta di dove sei, scrivi un piano e poi lo modifichi in base a come il corpo risponde. Il piano resta, ma è una bozza.",
+        "La valutazione viene prima delle uscite. Quanto corri davvero da qualche mese? Quali infortuni hai avuto? Reggi meglio il ritmo veloce o la distanza? Quanto tempo hai? Due persone con lo stesso obiettivo possono avere bisogno di settimane molto diverse, perché partono da punti deboli diversi.",
+        "Poi viene la struttura. La preparazione si divide in tre periodi: introduzione, fase fondamentale e rifinitura. Si va dal generale allo specifico: prima costruisci una forma solida, poi avvicini gli allenamenti al ritmo e alla distanza di gara. Gli stimoli diversi non sono chiusi in compartimenti, ma convivono per quasi tutto il percorso, con pesi che cambiano.",
+        "La settimana tipo è netta: due lavori impegnativi e una corsa lunga, circondati da uscite facili o riposo, su un volume costante e moderatamente alto per le tue possibilità. Le salite hanno un posto speciale, compresi brevissimi scatti su pendenza ripida, di circa dieci secondi, usati come lavoro di forza. Sono intensi: vanno introdotti pochi alla volta, solo se già corri con regolarità.",
+        "La parte adattiva comincia quando qualcosa non va. Se arrivi al giorno impegnativo con le gambe pesanti, puoi spostarlo, accorciarlo o sostituirlo con una corsa tranquilla. Se invece un lavoro riesce con margine, non raddoppiare: fai un piccolo passo la volta successiva. La domanda utile non è se hai rispettato la tabella, ma se la seduta di oggi ha ancora lo scopo per cui l'avevi scritta.",
+        "Per decidere bene ti servono pochi appunti ripetuti: che cosa dovevi fare, che cosa hai fatto, quanto è costato in una scala da uno a dieci e come stavano le gambe il giorno dopo. Dopo qualche settimana vedi schemi che nessuna tabella generica può conoscere, per esempio quanti giorni ti occorrono dopo un lungo."
+      ],
+      "azione": "Scrivi le prossime sette giornate e segna per ogni lavoro impegnativo lo scopo e una versione ridotta da usare se le gambe sono pesanti.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il meccanismo è un ciclo di controllo: stimolo, risposta, correzione. Una scheda fissa salta il secondo passaggio. Il rischio opposto è cambiare ogni cosa secondo l'umore, perciò conviene decidere in anticipo quali segnali autorizzano una modifica e quale modifica fare.",
+          "Esempio. Avevi in programma cinque ripetute sostenute il giovedì. Hai dormito poco e già nel riscaldamento il passo facile ti pesa. Ne fai tre al ritmo previsto, oppure cambi con una corsa leggera, e non recuperi le ripetute mancate il venerdì, che resterebbe troppo vicino al lungo.",
+          "Esercizio di 7 giorni: prima di ogni uscita dai un voto alle gambe da 1 a 5. Con 1 o 2 applichi la versione ridotta, senza discutere. Con 3 o più esegui il piano. Dopo la corsa annota lo sforzo percepito. A fine settimana controlla se i voti bassi seguivano sempre lo stesso tipo di giornata e sposta una sola cosa nella settimana successiva. Dolore localizzato che cambia il modo di appoggiare, dolore al petto, svenimenti o fiato corto insolito non sono segnali da gestire con la tabella: fermati e senti un medico."
+        ],
+        "domande": [
+          "Quale seduta fai solo perché è scritta, senza ricordarne lo scopo?",
+          "Che segnale hai ignorato prima dell'ultimo stop?"
+        ],
+        "limiti": "Allenarsi da soli richiede di saper giudicare la propria fatica, e chi inizia o è molto ambizioso tende a farlo male, di solito per eccesso. Il metodo deriva dall'esperienza di un allenatore, anche con atleti di alto livello, e non va inteso come un protocollo dimostrato superiore. Due lavori duri più un lungo possono essere troppo per un principiante o per chi rientra da un infortunio. Le informazioni qui vengono dalla scheda dell'editore e da una recensione, non sostituiscono il libro."
+      },
+      "fonti": [
+        {"titolo": "Penguin Random House: Run Faster from the 5K to the Marathon", "url": "https://www.penguinrandomhouse.com/books/83833/run-faster-from-the-5k-to-the-marathon-by-brad-hudson-and-matt-fitzgerald/9780767928229/"},
+        {"titolo": "Trail Podder: recensione, Adapt to running faster", "url": "https://trailpodder.blogspot.com/2008/11/adapt-to-running-faster.html"}
+      ]
+    }
+  ]
+}

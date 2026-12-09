@@ -1,0 +1,45 @@
+{"schemi": [
+ {
+  "id": "salute-alimentazione-1",
+  "mappa": {"centro": "Mangia cibo vero", "rami": [
+   {"nome": "Cosa", "punti": ["Cibi che riconosci", "Soprattutto verdura e legumi"]},
+   {"nome": "Come", "punti": ["Non troppo", "Seduto, senza schermi"]},
+   {"nome": "Spesa", "punti": ["Fai una lista", "Cambia una cosa alla volta"]},
+   {"nome": "Medico o dietista", "punti": ["Se incinta, diabete o reni", "Se hai avuto disturbi alimentari", "Decidete insieme cosa cambiare"]}
+  ]},
+  "grafico": {"tipo": "passi", "titolo": "Prepara la spesa", "voci": [
+   {"etichetta": "Lista: verdura, frutta, legume, cereale"},
+   {"etichetta": "Aggiungi le tue proteine"},
+   {"etichetta": "Scegli tre cene semplici"}
+  ], "dal_testo": "Fai una lista con quattro gruppi: due o tre verdure di stagione, frutta, un legume, un cereale integrale. Aggiungi le fonti di proteine che usi di solito. Poi scegli tre cene semplici che sai già preparare."}
+ },
+ {
+  "id": "salute-alimentazione-2",
+  "mappa": {"centro": "Cibi ultraprocessati", "rami": [
+   {"nome": "Riconoscili", "punti": ["Leggi la lista degli ingredienti", "Cose che in cucina non usi"]},
+   {"nome": "Cosa sappiamo", "punti": ["In una prova: più calorie", "Poche persone, poco tempo"]},
+   {"nome": "Cambia", "punti": ["Un prodotto alla volta", "Niente sensi di colpa"]},
+   {"nome": "Medico", "punti": ["Se le etichette diventano ossessione", "Se salti pasti per paura"]}
+  ]},
+  "grafico": {"tipo": "passi", "titolo": "Sette giorni, un cambio", "voci": [
+   {"etichetta": "Segna gli ultraprocessati che mangi"},
+   {"etichetta": "Scegli il più frequente"},
+   {"etichetta": "Usa un sostituto"},
+   {"etichetta": "Se è scomodo, cambialo"}
+  ], "dal_testo": "Giorni 1 e 2: segna ogni prodotto ultraprocessato, senza cambiare nulla. Giorno 3: scegli il più frequente. Giorni 4-7: usa il sostituto, tenendolo in vista e nella quantità giusta."}
+ },
+ {
+  "id": "salute-alimentazione-3",
+  "mappa": {"centro": "Scambia i cibi", "rami": [
+   {"nome": "Idea", "punti": ["Conta cosa togli", "Conta cosa metti al posto"]},
+   {"nome": "Scambi", "punti": ["Integrale al posto di raffinato", "Legumi al posto di carni lavorate", "Olio al posto del burro"]},
+   {"nome": "Da dove", "punti": ["Dai cibi più frequenti", "Due cambi per cominciare"]},
+   {"nome": "Medico o dietista", "punti": ["Reni, diabete o colesterolo alto", "Terapie in corso", "Decidi con loro gli scambi"]}
+  ]},
+  "grafico": {"tipo": "ciambella", "titolo": "Il piatto di Harvard (non calorie)", "unita": "%", "voci": [
+   {"etichetta": "Verdura e frutta", "valore": 50},
+   {"etichetta": "Cereali integrali", "valore": 25},
+   {"etichetta": "Proteine", "valore": 25}
+  ], "dal_testo": "metà verdura e frutta, con prevalenza della verdura; un quarto cereali integrali; un quarto fonti di proteine"}
+ }
+]}

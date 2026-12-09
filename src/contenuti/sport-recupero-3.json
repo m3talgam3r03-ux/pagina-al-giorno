@@ -1,0 +1,37 @@
+{
+  "area": {"id": "sport", "nome": "Sport"},
+  "skills": [{"id": "recupero", "nome": "Recupero", "descrizione": "Riposare in modo che l'allenamento diventi adattamento."}],
+  "pagine": [
+    {
+      "id": "sport-recupero-3",
+      "skill": "recupero",
+      "livello": 3,
+      "titolo": "Scegli il recupero secondo l'obiettivo del periodo",
+      "libro": {"titolo": "Recovery for Performance in Sport", "autore": "Christophe Hausswirth e Iñigo Mujika (a cura di)", "anno": 2013},
+      "paragrafi": [
+        "A livello avanzato la domanda non è quale sia il metodo di recupero migliore, ma migliore per che cosa e in quale momento. Il volume curato da Hausswirth e Mujika, nato nell'ambito dell'istituto francese dello sport INSEP, va in questa direzione: parte dai meccanismi della fatica, dedica una parte alla programmazione e gestione del recupero, un'altra alle singole strategie e un'ultima alle situazioni particolari.",
+        "Il primo passaggio è riconoscere che le fatiche non sono tutte uguali. Dopo una lunga corsa il problema può essere soprattutto ripristinare le riserve di energia e i liquidi; dopo molti salti o frenate, il danno muscolare; dopo un torneo o un viaggio, il sonno e la stanchezza mentale. Tra le strategie trattate ci sono sonno, alimentazione, idratazione, immersione in acqua, compressione, massaggio ed elettrostimolazione. Prima nomina il limite, poi scegli lo strumento.",
+        "Il secondo passaggio è la distinzione tra recuperare in fretta e adattarsi a lungo. In gara, con due prove ravvicinate, ti interessa essere il più pronto possibile alla seconda. In un blocco di costruzione vuoi invece che l'allenamento lasci il segno, e attenuare troppo la risposta del corpo può non convenire. Il caso più studiato è il bagno freddo dopo i pesi: in uno studio di Roberts e colleghi del 2015, successivo al libro, chi si immergeva dopo ogni seduta per dodici settimane guadagnava meno massa e forza di chi faceva un recupero attivo.",
+        "Ne deriva una regola di lavoro. Nei periodi di costruzione punta sulle basi, cioè sonno, cibo sufficiente, distribuzione dei carichi, e usa con parsimonia gli interventi che spengono le sensazioni dopo la forza. Nei periodi di gara, quando conta il risultato di domani, puoi privilegiare ciò che ti fa sentire e rendere meglio subito, a patto di averlo già provato.",
+        "Il terzo passaggio è il controllo. Scegli pochi indicatori coerenti con il tuo sport: un test breve e ripetibile, come un salto o un tratto a ritmo fisso, il voto di fatica, il sonno e il dolore muscolare. Confrontali con i tuoi valori abituali, non con quelli di altri. Un calo che persiste nonostante lo scarico è il campanello di un recupero che non basta, e non va risolto aggiungendo un altro dispositivo ma rivedendo carico, vita fuori dallo sport e, se serve, salute."
+      ],
+      "azione": "Scrivi se sei in un periodo di costruzione o di gara, qual è la fatica che ti limita di più e una sola strategia coerente con le due risposte.",
+      "approfondimento": {
+        "paragrafi": [
+          "La logica del bagno freddo mostra il punto: il disagio dopo l'esercizio accompagna anche segnali che avviano l'adattamento. Nello studio di Roberts, in parallelo, alcune risposte cellulari legate alla crescita muscolare risultavano attenuate dopo l'immersione. Il collegamento tra quei segnali e i risultati finali resta però inferito.",
+          "Esempio per chi gioca e fa pesi: in preparazione, dopo la palestra, cena e sonno senza immersione fredda. In un torneo con partite in giorni consecutivi, una strategia già sperimentata per sentirsi pronti può avere la precedenza, perché l'obiettivo è la partita di domani.",
+          "Esercizio di 7 giorni: scegli un test breve e innocuo, per esempio tre salti in lungo da fermo dopo lo stesso riscaldamento, e ripetilo nei giorni di allenamento alla stessa ora. Ogni mattina annota sonno, dolore e fatica. Non cambiare tutto insieme. Alla fine della settimana descrivi la tua variabilità normale: ti servirà per capire quando un calo è davvero insolito. Solo dalla settimana successiva introduci, se vuoi, una strategia di recupero alla volta e confronta i valori con quelli di partenza, ricordando che senza un gruppo di controllo l'aspettativa può influenzare sia i voti sia il salto."
+        ],
+        "domande": [
+          "Oggi ti serve rendere domani o diventare più forte fra tre mesi?",
+          "Quale indicatore ti farebbe ridurre il carico senza discutere?"
+        ],
+        "limiti": "Il libro è del 2013 e alcune conclusioni sulle strategie vanno aggiornate. Lo studio sul freddo è piccolo (21 uomini nella parte di allenamento) con un solo protocollo, e le ricerche successive danno risultati meno netti, per esempio secondo il tipo di immersione: non vale automaticamente per donne, atleti esperti o sport di resistenza. L'immersione fredda può essere rischiosa con problemi di cuore, pressione o circolazione: chiedi prima a un medico, così come per fatica o cali persistenti."
+      },
+      "fonti": [
+        {"titolo": "Perlego: Recovery for Performance in Sport", "url": "https://www.perlego.com/book/4370396/recovery-for-performance-in-sport-pdf"},
+        {"titolo": "Roberts et al. 2015, cold water immersion and strength training", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4594298"}
+      ]
+    }
+  ]
+}

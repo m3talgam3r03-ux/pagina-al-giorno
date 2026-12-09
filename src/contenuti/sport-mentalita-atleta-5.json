@@ -1,0 +1,37 @@
+{
+  "area": {"id": "sport", "nome": "Sport"},
+  "skills": [{"id": "mentalita-atleta", "nome": "Mentalità da atleta", "descrizione": "Allenare attenzione e fiducia come ogni altra abilità."}],
+  "pagine": [
+    {
+      "id": "sport-mentalita-atleta-5",
+      "skill": "mentalita-atleta",
+      "livello": 3,
+      "titolo": "Allenarsi oltre il comodo, con una guida",
+      "libro": {"titolo": "Peak", "autore": "Anders Ericsson e Robert Pool", "anno": 2016},
+      "paragrafi": [
+        "Ericsson ha passato la carriera a studiare come si diventa molto bravi, e nel libro ripete un'idea poco popolare: le ore contano, ma conta come le passi. Ripetere un gesto sperando di migliorare è per lui pratica ingenua, e un gesto difettoso, ripetuto molte volte, si fissa invece di sparire.",
+        "Sopra c'è la pratica con uno scopo. Ha un obiettivo piccolo e preciso, richiede piena attenzione, ti porta appena oltre ciò che sai già fare e prevede un riscontro, con la possibilità di correggere. Non basta impegnarsi o uscire dalla zona comoda: se non sai che cosa stai migliorando né se ci stai riuscendo, stai solo faticando.",
+        "La pratica deliberata aggiunge condizioni. Serve un campo in cui esistono metodi di allenamento consolidati, come musica, scacchi o sport individuali. Serve un insegnante o un allenatore che conosca la strada, almeno all'inizio, e che sappia scomporre l'abilità in parti da lavorare una alla volta. Serve poi costruire su ciò che già possiedi, salendo di livello con guide via via più esperte.",
+        "Il concetto più interessante sono le rappresentazioni mentali: i modelli interni che gli esperti usano per riconoscere situazioni, anticipare cosa succederà e valutare i propri gesti mentre li fanno. Per Ericsson la pratica funziona proprio perché affina questi modelli. Con modelli migliori vedi meglio i tuoi errori, e con errori visti meglio il lavoro successivo diventa più preciso: è un circolo che si alimenta.",
+        "Nella pratica, per un atleta significa decidere prima di ogni blocco quale dettaglio vuoi cambiare, farlo con attenzione piena per un tempo limitato, ottenere un riscontro da un allenatore, da un video o da un dato semplice, e rivedere il piano. Va dosato: un lavoro che chiede tanta concentrazione stanca, e un'ora fatta bene vale più di tre fatte a metà."
+      ],
+      "azione": "Scegli un solo dettaglio tecnico da migliorare, scrivi come saprai se è migliorato, filma o fai guardare dieci ripetizioni e confronta.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il meccanismo sta nel riscontro: senza un confronto tra ciò che volevi fare e ciò che hai fatto, la ripetizione non ha direzione. Il riscontro può essere un allenatore, un video, un cronometro o una domanda a cui rispondere subito dopo. Più è breve il ritardo, più è facile collegarlo al gesto.",
+          "Esempio. Un nuotatore vuole allungare la bracciata. Per una settimana, nei primi venti minuti, conta le bracciate per vasca con la stessa velocità e le annota. Un'amica filma da lato e controlla se la mano entra davanti alla spalla. Dopo ogni vasca cambia una cosa sola. Quando il numero scende e la tecnica regge, il dettaglio passa al lavoro automatico e si sceglie il successivo.",
+          "Esercizio di 7 giorni: ogni giorno un blocco da quindici o venti minuti su un solo dettaglio, a inizio seduta, quando sei fresco. Scrivi obiettivo, riscontro ottenuto e una correzione per il giorno dopo. Fermati se la qualità cala o compare dolore, e non spingerti oltre. Se la fatica mentale resta alta dopo giorni, o l'umore cala, parlane con il tuo allenatore o con un medico."
+        ],
+        "domande": [
+          "Quale parte del tuo gioco non hai mai provato a scomporre in pezzi?",
+          "Chi potrebbe darti oggi un riscontro onesto sulla tecnica?"
+        ],
+        "limiti": "Le tesi di Ericsson sono contestate. Una meta-analisi sugli sport del 2016 (Macnamara e colleghi) ha stimato che la pratica deliberata spieghi circa il diciotto per cento delle differenze di prestazione; Ericsson e Harwell rispondono che quegli studi usavano una definizione troppo larga, e ne sostengono una più stretta. Il dibattito resta aperto, e il libro è stato criticato per non citare le obiezioni recenti. Inoltre la pratica deliberata richiede un campo con metodi codificati: in molti sport di squadra è più difficile applicarla alla lettera. Talento, genetica, salute e occasioni contano in misura ancora discussa."
+      },
+      "fonti": [
+        {"titolo": "Commoncog: riassunto di Peak", "url": "https://commoncog.com/peak-book-summary"},
+        {"titolo": "Ericsson e Harwell, Deliberate Practice and Proposed Limits (Frontiers in Psychology)", "url": "https://frontiersin.org/article/10.3389/fpsyg.2019.02396/full"}
+      ]
+    }
+  ]
+}

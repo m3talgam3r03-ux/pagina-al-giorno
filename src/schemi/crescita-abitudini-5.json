@@ -1,0 +1,17 @@
+{"schemi": [
+  {
+    "id": "crescita-abitudini-5",
+    "mappa": {"centro": "Curiosità sulla voglia", "rami": [
+      {"nome": "Il giro", "punti": ["Arriva un innesco", "Fai un gesto", "Ricevi un sollievo"]},
+      {"nome": "Osserva il premio", "punti": ["Attenzione mentre lo fai", "Quanto dura il sollievo"]},
+      {"nome": "Nella voglia", "punti": ["Cercala nel corpo", "Guarda se cresce o cala"]},
+      {"nome": "Se cedi", "punti": ["Raccogli il dato", "Niente rimproveri"]}
+    ]},
+    "grafico": {"tipo": "passi", "titolo": "Quando sale la voglia", "voci": [
+      {"etichetta": "Riconoscila"},
+      {"etichetta": "Lasciala stare"},
+      {"etichetta": "Indagala nel corpo"},
+      {"etichetta": "Annota cosa noti"}
+    ], "dal_testo": "riconoscila, lasciala stare, indagala nel corpo e annota"}
+  }
+]}

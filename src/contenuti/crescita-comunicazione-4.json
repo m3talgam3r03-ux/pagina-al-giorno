@@ -1,0 +1,36 @@
+{
+  "area": {"id": "crescita", "nome": "Crescita personale"},
+  "skills": [{"id": "comunicazione", "nome": "Comunicazione", "descrizione": "Farti capire e capire gli altri, anche quando la conversazione si scalda"}],
+  "pagine": [
+    {
+      "id": "crescita-comunicazione-4",
+      "skill": "comunicazione",
+      "livello": 2,
+      "titolo": "Dì cosa è successo e di cosa hai bisogno",
+      "libro": {"titolo": "Nonviolent Communication", "autore": "Marshall B. Rosenberg", "anno": 1999},
+      "paragrafi": [
+        "Sei il solito menefreghista. Dentro una frase così c'è probabilmente qualcosa di vero che ti preme, ma chi la riceve sente solo un'accusa e si prepara a difendersi. Marshall Rosenberg, psicologo, propone di smontare il messaggio in quattro pezzi: osservazione, sentimento, bisogno e richiesta. Non è un modo di essere gentili a tutti i costi, è un modo di essere chiari senza attaccare.",
+        "L'osservazione è quello che una telecamera avrebbe registrato. Mi interrompi sempre è una valutazione; in riunione hai ripreso la parola due volte mentre stavo finendo è un fatto, che l'altro può riconoscere o correggere. Il sentimento è ciò che provi: sono irritato, preoccupato, deluso. Attento ai travestimenti. Mi sento ignorato o mi sento preso in giro parlano soprattutto di quello che pensi stia facendo l'altro, non del tuo stato.",
+        "Il bisogno è il motivo per cui quel fatto ti tocca: rispetto, affidabilità, riposo, vicinanza. Rosenberg lo distingue dalla strategia, cioè dal modo particolare di soddisfarlo. Voglio che mi telefoni ogni sera è una strategia; il bisogno sotto potrebbe essere sentirsi vicini, e ci sono molte strade per arrivarci. Quando due persone si scontrano sulle strategie, risalire ai bisogni può riaprire la trattativa.",
+        "La richiesta chiude il giro: un'azione concreta, fattibile, detta in positivo. Non rispettami, ma la prossima volta lasciami finire prima di rispondere. Resta una richiesta solo se l'altro può dire di no. Se al rifiuto seguono punizioni o musi, era un ordine. Davanti a un no, prova a capire cosa lo impedisce.",
+        "I quattro pezzi funzionano anche al contrario, quando ascolti. Dietro una frase aspra puoi cercare cosa è successo per l'altro, cosa prova, di cosa ha bisogno e cosa ti sta chiedendo, e restituirglielo come ipotesi: sei in ansia perché ti serve sapere se la consegna regge? Non occorre indovinare al primo colpo. Conta che l'altro possa correggerti e che, prima di replicare o consigliare, si senta ascoltato."
+      ],
+      "azione": "Prendi un fastidio recente e scrivilo in quattro righe (fatto, sentimento, bisogno, richiesta), poi controlla che la richiesta ammetta un no.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il passaggio più difficile è tenere separati fatto e giudizio. Un controllo utile: se l'altro potrebbe ribattere non è vero, probabilmente hai infilato un'interpretazione. Parole come sempre, mai e di nuovo sono spie frequenti.",
+          "Esempio in casa. Invece di dire che non ti aiuta nessuno, puoi dire: stasera i piatti di ieri sono ancora nel lavello, sono stanco e ho bisogno di dividere il carico, puoi occupartene prima di cena? La risposta può essere no, dopo cena. A quel punto avete due strategie da confrontare per lo stesso bisogno.",
+          "Esercizio di 7 giorni. Giorni 1 e 2: annota tre giudizi che ti passano per la testa e riscrivili come fatti. Giorno 3: scegli parole precise per quello che provi. Giorno 4: per ogni lamentela cerca il bisogno. Giorni 5 e 6: fai una richiesta concreta al giorno, accettando la risposta. Giorno 7: in una conversazione, prima di rispondere, riassumi quello che l'altro prova e di cosa ha bisogno, e chiedi se hai capito. Usa parole tue: lo schema serve a pensare, non va recitato."
+        ],
+        "domande": [
+          "Quale tua richiesta ricorrente è in realtà una strategia, e quale bisogno copre?",
+          "Come reagisci di solito quando qualcuno ti dice di no?"
+        ],
+        "limiti": "La ricerca esiste ma, secondo la sintesi di Wikipedia consultata, gli studi sono pochi, diversi tra loro e spesso piccoli, quindi non permettono conclusioni forti. Usato come copione può suonare finto o manipolatorio. In alcune culture dichiarare apertamente le emozioni risulta invadente. Non corregge da solo uno squilibrio di potere. In situazioni di violenza o minaccia la priorità è la tua sicurezza e chiedere aiuto, non formulare meglio la frase."
+      },
+      "fonti": [
+        {"titolo": "Wikipedia, Nonviolent Communication", "url": "https://en.wikipedia.org/wiki/Nonviolent_communication"}
+      ]
+    }
+  ]
+}

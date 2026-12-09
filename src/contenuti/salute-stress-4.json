@@ -1,0 +1,38 @@
+{
+  "area": {"id": "salute", "nome": "Salute"},
+  "skills": [{"id": "stress", "nome": "Stress", "descrizione": "Capire la risposta allo stress e abbassarne il peso quando dura."}],
+  "pagine": [
+    {
+      "id": "salute-stress-4",
+      "skill": "stress",
+      "livello": 2,
+      "titolo": "Quando la testa non smette di parlare, fai un passo indietro",
+      "libro": {"titolo": "Chatter", "autore": "Ethan Kross", "anno": 2021},
+      "paragrafi": [
+        "Ethan Kross, psicologo dell'Università del Michigan, studia la voce con cui parli a te stesso. Di solito è utile: ti aiuta a ragionare, decidere, ripassare cosa dire. Il problema nasce quando si incanta. Torni sullo stesso errore, immagini il peggio, ti giudichi. Kross chiama questo rimuginio chatter, e lo considera un modo in cui lo stress continua anche quando l'evento è finito.",
+        "L'obiettivo non è zittire la mente né vivere solo nel presente. Pensare a ieri e a domani serve. Quello che conta è non restare incastrato, e lo strumento principale è la distanza: guardare la stessa cosa da un po' più lontano.",
+        "La prima tecnica è parlarti come parleresti a un'altra persona. Invece di chiederti perché sono così agitato, usa il tuo nome o il tu: Elena, qual è la cosa da fare adesso? Il cambio di pronome aiuta a passare dal ruolo di chi è travolto a quello di chi consiglia. Chiediti anche cosa diresti a un amico nella stessa situazione.",
+        "La seconda è viaggiare nel tempo. Domandati come vedrai questo episodio tra un mese o tra un anno. Non serve a negare che oggi pesi: serve a ricordare che il peso cambia. Per alcune persone funziona anche scrivere, perché mette in fila i fatti e costruisce un racconto meno ripetitivo.",
+        "La terza usa l'ambiente. Una camminata nel verde lascia riposare l'attenzione. Qualcosa di vasto, come un cielo stellato, un panorama o un'opera d'arte, può far sembrare più piccole le preoccupazioni. E scegli bene con chi sfogarti: ripetere a lungo lo stesso racconto può stancare chi ti ascolta senza farti avanzare. Cerca persone che, oltre a capirti, ti aiutino a vedere il problema in modo più ampio.",
+        "Non tutto funziona per tutti: prova, tieni ciò che serve e combina. Se i pensieri ti tolgono sonno o ti impediscono di lavorare per settimane, o se compaiono attacchi di panico, parlane con un medico o uno psicologo. Se pensi di farti del male, chiedi aiuto subito, anche chiamando il 112."
+      ],
+      "azione": "Prendi il pensiero che oggi torna di più e scrivi tre righe di consiglio rivolte a te stesso usando il tuo nome.",
+      "approfondimento": {
+        "paragrafi": [
+          "Perché la distanza aiuta? Quando rimugini l'attenzione si stringe sul disagio e ogni pensiero ne richiama un altro simile. Parlarti in terza persona o immaginare la scena come se una telecamera si allontanasse allarga il campo. Non risolve il problema: ti rimette nelle condizioni di affrontarlo.",
+          "Esempio. Dopo una riunione andata male, Karim ripete da ore che ha fatto una figura pessima. Si scrive: Karim, hai sbagliato un dato, non tutta la presentazione. Domani manda la correzione. Poi si chiede se tra sei mesi qualcuno la ricorderà, e va a camminare venti minuti senza telefono.",
+          "Esercizio di 7 giorni. Giorni 1 e 2: quando parte il rimuginio, segna tema e durata approssimativa. Giorni 3 e 4: usa il tuo nome e il consiglio da amico. Giorno 5: prova la domanda sul futuro. Giorno 6: cammina in un luogo verde. Giorno 7: scrivi quale mossa ha accorciato di più il giro dei pensieri e quando la userai."
+        ],
+        "domande": [
+          "Con chi ti sfoghi, e dopo di solito ti senti più lucido o più acceso?",
+          "Quale pensiero cambierebbe aspetto se lo guardassi tra un anno?"
+        ],
+        "limiti": "Molte prove vengono da esperimenti brevi, che misurano reazioni emotive subito dopo, e non dicono quanto l'effetto duri nella vita reale. Non tutti i risultati sul parlarsi in terza persona sono positivi: su alcuni esiti, come l'autostima, ci sono ricerche senza effetti chiari. Queste tecniche non sostituiscono una terapia e non cambiano da sole una causa concreta di stress, come soldi, violenza o un carico di lavoro eccessivo."
+      },
+      "fonti": [
+        {"titolo": "Columbia Magazine: The Best Way to Stop a Negative-Thought Spiral", "url": "https://magazine.columbia.edu/article/best-way-stop-negative-thought-spiral"},
+        {"titolo": "Nautilus: How to Quiet Your Mind Chatter", "url": "https://nautil.us/how-to-quiet-your-mind-chatter-238149/"}
+      ]
+    }
+  ]
+}

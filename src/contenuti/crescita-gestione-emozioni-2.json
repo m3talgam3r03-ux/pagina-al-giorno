@@ -1,0 +1,56 @@
+{
+  "area": {
+    "id": "crescita",
+    "nome": "Crescita personale"
+  },
+  "skills": [
+    {
+      "id": "gestione-emozioni",
+      "nome": "Gestione delle emozioni",
+      "descrizione": "Riconoscere quello che provi e scegliere come rispondere"
+    }
+  ],
+  "pagine": [
+    {
+      "id": "crescita-gestione-emozioni-2",
+      "skill": "gestione-emozioni",
+      "livello": 2,
+      "titolo": "Tieni una cassetta di leve per cambiare stato",
+      "libro": {
+        "titolo": "Shift",
+        "autore": "Ethan Kross",
+        "anno": 2025
+      },
+      "paragrafi": [
+        "Gestire le emozioni non significa eliminare quelle sgradevoli: l'ansia ti fa preparare, la rabbia segnala che un limite è stato superato. Il guaio è quando restano accese troppo a lungo o troppo forte. Lo psicologo Ethan Kross, dell'Università del Michigan, propone di avere pronte diverse leve per spostarle, perché nessuna funziona per tutti e in ogni momento. L'obiettivo è regolare il volume e la durata, non spegnere tutto.",
+        "La prima passa dai sensi ed è quella che costa meno fatica. Una canzone che ti carica, un profumo, una doccia calda possono cambiare il tono dell'umore prima ancora che tu abbia ragionato. La seconda è l'attenzione. Contro il consiglio di affrontare sempre tutto subito, Kross sostiene che distogliersi per un po' può essere sano: eviti di rispondere a caldo a un'email e ci torni con più testa. Diventa un problema se scappi in modo cronico, o con alcol, sostanze e comportamenti rischiosi. Prepara una breve lista di brani per caricarti e una per calmarti.",
+        "La terza è la prospettiva. Rileggere una situazione aiuta, ma quando ci sei dentro è difficile. Una scorciatoia è parlarti da fuori, usando il tuo nome o il tu come faresti con un amico: Marco, hai già retto colloqui peggiori, qual è la prima cosa da dire? Quella piccola distanza rende più facile darti il consiglio che daresti a un altro.",
+        "Poi ci sono le leve esterne. Lo spazio: una passeggiata breve, un angolo della scrivania con una foto o una pianta, l'eliminazione di ciò che ti logora o ti tenta. Le persone: scegli chi sa fare due cose, accoglierti e poi aiutarti a vedere la faccenda in modo diverso. Chi si limita a darti corda ti fa sentire capito e intanto alimenta il fuoco. Infine la cultura dei gruppi che frequenti, una squadra, una comunità, un gruppo di sostegno: le loro regole non scritte influenzano come tratti ciò che provi.",
+        "La parte decisiva è prepararsi a freddo. Nel pieno dell'agitazione non inventi niente: usi quello che hai già provato. Scegli in anticipo due o tre leve e impara quali funzionano su di te. Tratta ogni tentativo come una prova: se una leva non funziona non hai fallito tu, hai scoperto che in quella situazione ne serve un'altra."
+      ],
+      "azione": "Scrivi sul telefono il tuo piano per la prossima volta che ti scaldi: se succede, uso prima una leva dei sensi, poi mi parlo per nome.",
+      "approfondimento": {
+        "paragrafi": [
+          "Combina le leve secondo l'intensità. Se sei a nove su dieci, ragionare serve poco: comincia con corpo, spazio e distrazione. Quando scendi a cinque, passa alla prospettiva. Se dopo qualche ora o giorno il pensiero torna uguale, affrontalo: parla con la persona giusta o scrivi che cosa si può fare. Non è necessario usarle tutte: spesso ne bastano due in sequenza, scelte in base a dove ti trovi e a quanto tempo hai.",
+          "Esempio: ricevi una critica pubblica. Non rispondere per venti minuti, esci a camminare con una musica che ti calma, poi chiediti per nome che cosa c'è di vero. Solo dopo chiama un collega che non si limiti a darti ragione. Il giorno dopo, a mente fredda, decidi se rispondere, chiedere un chiarimento o lasciar cadere la cosa.",
+          "Esercizio di 7 giorni. Giorno 1: elenca cosa già ti fa cambiare umore, in sensi, attenzione, prospettiva, spazio e persone. Giorni 2-6: prova una leva al giorno su un fastidio medio-piccolo, segnando l'intensità prima e dopo quindici minuti. Giorno 7: tieni le due che hanno funzionato meglio e collega ciascuna a una situazione tipica. Annota anche il momento e il luogo, perché la stessa leva può rendere in ufficio e non a casa."
+        ],
+        "domande": [
+          "Quando ti distrai, stai prendendo fiato o evitando da mesi la stessa cosa?",
+          "Chi ti aiuta a vedere meglio e chi ti fa solo girare in tondo?"
+        ],
+        "limiti": "È un libro recente e divulgativo, che raccoglie ricerche di forza diversa: la singola leva ha spesso effetti modesti e molto variabili tra persone. Non sostituisce una terapia. Se un'emozione compromette sonno, lavoro o relazioni per settimane, o pensi di farti del male, chiedi aiuto a un professionista o ai numeri di emergenza."
+      },
+      "fonti": [
+        {
+          "titolo": "UCnet, sette modi di Kross per spostare le emozioni difficili",
+          "url": "https://ucnet.universityofcalifornia.edu/employee-news/seven-ways-to-shift-your-difficult-emotions/"
+        },
+        {
+          "titolo": "Penguin Random House, scheda di Shift",
+          "url": "https://www.penguinrandomhouse.com/books/720405/shift-by-ethan-kross/"
+        }
+      ]
+    }
+  ]
+}

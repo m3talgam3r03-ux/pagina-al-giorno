@@ -1,0 +1,22 @@
+{"schemi": [{
+  "id": "sport-resistenza-4",
+  "mappa": {
+    "centro": "Piano che cambia",
+    "rami": [
+      {"nome": "Parti da te", "punti": ["Quanto corri davvero", "Infortuni passati e tempo libero"]},
+      {"nome": "La settimana", "punti": ["Due lavori duri e un lungo", "Il resto facile o riposo", "Salite introdotte poco per volta"]},
+      {"nome": "Correggi", "punti": ["Gambe pesanti: sposta o riduci", "Va bene: piccolo passo avanti"]},
+      {"nome": "Stop", "punti": ["Dolore al petto o svenimenti", "Senti un medico"]}
+    ]
+  },
+  "grafico": {
+    "tipo": "passi",
+    "titolo": "I tre periodi della preparazione",
+    "voci": [
+      {"etichetta": "Introduzione"},
+      {"etichetta": "Fase fondamentale"},
+      {"etichetta": "Rifinitura"}
+    ],
+    "dal_testo": "La preparazione si divide in tre periodi: introduzione, fase fondamentale e rifinitura."
+  }
+}]}

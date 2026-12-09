@@ -1,0 +1,32 @@
+{"schemi": [
+{"id": "business-vendita-1",
+ "mappa": {"centro": "Domande sui fatti", "rami": [
+  {"nome": "Tre regole", "punti": ["Parla della sua vita", "Chiedi fatti già successi", "Parla poco, ascolta molto"]},
+  {"nome": "Non fidarti", "punti": ["Complimenti", "Promesse e ipotesi"]},
+  {"nome": "Impegno vero", "punti": ["Tempo", "Una presentazione a un collega", "Soldi"]},
+  {"nome": "Prepara", "punti": ["Tre cose da scoprire", "Il passo da chiedere"]}
+ ]},
+ "grafico": {"tipo": "passi", "titolo": "Sette giorni di allenamento", "voci": [
+  {"etichetta": "Riscrivi le domande al passato"}, {"etichetta": "Una conversazione al giorno"}, {"etichetta": "Separa fatti e complimenti"}, {"etichetta": "Chiedi un piccolo impegno"}, {"etichetta": "Conta gli impegni ottenuti"}],
+  "dal_testo": "Giorno 1: scrivi dieci domande che faresti di solito e riscrivi al passato quelle ipotetiche."}},
+{"id": "business-vendita-2",
+ "mappa": {"centro": "Quattro tipi di domande", "rami": [
+  {"nome": "Situazione e problema", "punti": ["Pochi fatti su oggi", "Dove si blocca il lavoro"]},
+  {"nome": "Conseguenze", "punti": ["Cosa succede se continua", "Il peso lo calcola lui"]},
+  {"nome": "Vantaggio", "punti": ["Quanto vale risolvere", "Lo dice il cliente"]},
+  {"nome": "Passo avanti", "punti": ["Il cliente fa qualcosa", "\"Ci risentiamo\" non basta"]}
+ ]},
+ "grafico": {"tipo": "passi", "titolo": "Un incontro: prima e alla fine", "voci": [
+  {"etichetta": "Scegli l'azione da ottenere"}, {"etichetta": "Prepara le domande"}, {"etichetta": "Controlla i dubbi principali"}, {"etichetta": "Riassumi i vantaggi"}, {"etichetta": "Proponi il passo successivo"}],
+  "dal_testo": "Per chiudere l'incontro, controlla di aver risposto ai dubbi principali, riassumi i vantaggi discussi e proponi il passo successivo"}},
+{"id": "business-vendita-3",
+ "mappa": {"centro": "Convinto ma fermo", "rami": [
+  {"nome": "Perché", "punti": ["Preferisce restare com'è", "Ha paura di sbagliare"]},
+  {"nome": "Evita", "punti": ["Mettere fretta", "Altri vantaggi o subito sconti"]},
+  {"nome": "Chiedi", "punti": ["Cosa lo preoccupa di più", "Scelta, studio o risultato"]},
+  {"nome": "Rassicura", "punti": ["Consiglia una scelta chiara", "Partenza graduale", "Uscita chiara"]}
+ ]},
+ "grafico": {"tipo": "passi", "titolo": "Le quattro mosse", "voci": [
+  {"etichetta": "Capisci quanto è indeciso"}, {"etichetta": "Consiglia una scelta"}, {"etichetta": "Limita le ricerche"}, {"etichetta": "Togli rischio"}],
+  "dal_testo": "La proposta si riassume nella sigla JOLT."}}
+]}

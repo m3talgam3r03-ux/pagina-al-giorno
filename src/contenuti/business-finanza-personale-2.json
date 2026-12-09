@@ -1,0 +1,37 @@
+{
+  "area": {"id": "business", "nome": "Business e soldi"},
+  "skills": [{"id": "finanza-personale", "nome": "Finanza personale", "descrizione": "Gestire entrate, risparmi e rischio con metodo"}],
+  "pagine": [
+    {
+      "id": "business-finanza-personale-2",
+      "skill": "finanza-personale",
+      "livello": 2,
+      "titolo": "Capire se ora conta di più risparmiare o investire",
+      "libro": {"titolo": "Just Keep Buying", "autore": "Nick Maggiulli", "anno": 2022},
+      "paragrafi": [
+        "Quante ore passi a scegliere un investimento, e quante a capire come guadagnare di più? Nick Maggiulli, che analizza dati finanziari, propone un test semplice per decidere dove mettere l'attenzione. Stima quanto riuscirai a risparmiare nel prossimo anno e quanto potrebbero crescere i soldi che hai già investito. Concentrati sul numero più grande.",
+        "Se puoi mettere da parte 6.000 euro e hai 5.000 euro investiti, un rendimento ipotetico del 5 per cento vale 250 euro: discutere del fondo perfetto rende poco, aumentare entrate e risparmio rende molto. Se hai 400.000 euro investiti, la stessa percentuale vale 20.000 euro e il modo in cui sono allocati diventa decisivo. Nella vita ci si sposta lungo questo continuo.",
+        "Sul risparmio il consiglio è meno rigido del solito. Le percentuali fisse presuppongono redditi stabili e uguali possibilità, mentre il livello del reddito è il fattore che pesa di più. Risparmia quello che puoi; per molti, oltre un certo punto, tagliare ancora serve meno che guadagnare di più. Una regola utile: quando arriva un aumento o un premio, destina al futuro almeno la metà. Per le spese di piacere c'è la regola del doppio: se spendi 200 euro per uno sfizio, ne investi o doni altrettanti. Se il doppio ti sembra troppo, forse non lo volevi così tanto.",
+        "Quando investire? Il titolo riassume la risposta: continua a comprare attività che producono reddito, con regolarità. Nei dati storici esaminati dall'autore, chi ha già una somma disponibile tende a fare meglio investendola subito piuttosto che a rate, perché i mercati sono saliti più spesso che scesi e il denaro in attesa non partecipa. Anche aspettare i ribassi delude: nelle sue simulazioni, perfino un investitore che conoscesse in anticipo i punti più bassi resterebbe spesso indietro rispetto a chi compra ogni mese, in più di sette periodi di quarant'anni su dieci.",
+        "Conta anche l'orizzonte. Il denaro che ti serve entro circa tre anni, per esempio un anticipo per la casa, va tenuto liquido o comunque al riparo: le azioni possono cadere molto proprio quando devi vendere. E chi teme di investire tutto in un colpo può scegliere un portafoglio più prudente o entrare gradualmente, sapendo di pagare un prezzo medio atteso per dormire meglio."
+      ],
+      "azione": "Calcola i due numeri: risparmio realistico nei prossimi dodici mesi e rendimento ipotetico del tuo investito al 5 per cento.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il meccanismo è di proporzioni: un punto di rendimento agisce sul capitale accumulato, un'ora spesa a migliorare il reddito agisce sul flusso. All'inizio il capitale è piccolo e il flusso domina; dopo molti anni di versamenti accade il contrario. Un secondo indicatore ripreso dal libro è il patrimonio di sorpasso: il capitale il cui rendimento mensile atteso copre le spese mensili. È un riferimento, non una garanzia, perché il rendimento non arriva in modo regolare.",
+          "Esempio. Una grafica di 27 anni passa sere a confrontare ETF con 3.000 euro investiti. Alzare di 150 euro al mese le sue tariffe nette vale 1.800 euro l'anno; un punto in più di rendimento sul suo capitale ne vale 30.",
+          "Esercizio di 7 giorni. Giorno 1: calcola i due numeri. Giorno 2: separa il denaro per obiettivi entro tre anni. Giorno 3: scrivi la regola per aumenti e premi. Giorno 4: elenca tre modi di aumentare le entrate. Giorno 5: compi il primo passo di uno. Giorno 6: scegli un importo mensile sostenibile. Giorno 7: scrivi che cosa farai se il mercato scende del 30 per cento."
+        ],
+        "domande": [
+          "Stai ottimizzando la parte che oggi pesa meno?",
+          "Quale ribasso riusciresti a sopportare senza vendere?"
+        ],
+        "limiti": "Le conclusioni si basano soprattutto su dati storici, in gran parte statunitensi, che non garantiscono il futuro: alcuni mercati sono rimasti sotto i massimi per decenni. La regolarità non elimina il rischio. Aumentare il reddito non è possibile per tutti allo stesso modo. Non è una raccomandazione di investimento personale."
+      },
+      "fonti": [
+        {"titolo": "Note di lettura su Just Keep Buying (jomonylw)", "url": "https://jomonylw.github.io/en/posts/1728914740948"},
+        {"titolo": "Note di lettura su Just Keep Buying (junwai)", "url": "https://junwai7159.github.io/docs/note/books/just_keep_buying"}
+      ]
+    }
+  ]
+}

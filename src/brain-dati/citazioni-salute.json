@@ -1,0 +1,213 @@
+{
+ "citazioni": [
+  {
+   "testo": "Il sonno è come un gatto: viene da te solo se lo ignori.",
+   "originale": "Il sonno è come un gatto: viene da te solo se lo ignori.",
+   "autore": "Gillian Flynn",
+   "url": "https://it.wikiquote.org/wiki/Sonno",
+   "area": "salute",
+   "skill": "sonno"
+  },
+  {
+   "testo": "Ho sempre creduto, e ancora credo, che il sonno sia una cosa invincibile.",
+   "originale": "Ho sempre creduto, e ancora credo, che il sonno sia una cosa invincibile.",
+   "autore": "Jean de La Fontaine",
+   "url": "https://it.wikiquote.org/wiki/Sonno",
+   "area": "salute",
+   "skill": "sonno"
+  },
+  {
+   "testo": "Colui che teme di non riuscire a dormire è mal disposto verso il sonno.",
+   "originale": "Colui che teme di non riuscire a dormire è mal disposto verso il sonno",
+   "autore": "Alain (Émile-Auguste Chartier)",
+   "url": "https://it.wikiquote.org/wiki/Sonno",
+   "area": "salute",
+   "skill": "sonno"
+  },
+  {
+   "testo": "Vieni, Sonno; o Sonno! nodo sicuro di pace.",
+   "originale": "Vieni, Sonno; o Sonno! nodo sicuro di pace.",
+   "autore": "Philip Sidney",
+   "url": "https://it.wikiquote.org/wiki/Sonno",
+   "area": "salute",
+   "skill": "sonno"
+  },
+  {
+   "testo": "È 'l sonno, ozio de l'alme, oblio de' mali.",
+   "originale": "È 'l sonno, ozio de l'alme, oblio de' mali.",
+   "autore": "Torquato Tasso",
+   "url": "https://it.wikiquote.org/wiki/Sonno",
+   "area": "salute",
+   "skill": "sonno"
+  },
+  {
+   "testo": "Il sonno è la piazzetta dei ricordi. Aiuta il loro ritorno.",
+   "originale": "Il sonno è la piazzetta dei ricordi. Aiuta il loro ritorno.",
+   "autore": "Jules Renard",
+   "url": "https://it.wikiquote.org/wiki/Sonno",
+   "area": "salute",
+   "skill": "sonno"
+  },
+  {
+   "testo": "Il sonno è un abile prestigiatore, modifica le proporzioni delle cose e le loro distanze.",
+   "originale": "Il sonno è un abile prestigiatore, modifica le proporzioni delle cose e le loro distanze.",
+   "autore": "José Saramago",
+   "url": "https://it.wikiquote.org/wiki/Sonno",
+   "area": "salute",
+   "skill": "sonno"
+  },
+  {
+   "testo": "Bisogna mangiare per vivere, non vivere per mangiare.",
+   "originale": "Bisogna mangiare per vivere, non vivere per mangiare.",
+   "autore": "Rhetorica ad Herennium",
+   "url": "https://it.wikiquote.org/wiki/Mangiare",
+   "area": "salute",
+   "skill": "alimentazione"
+  },
+  {
+   "testo": "La fame è il condimento del cibo.",
+   "originale": "è il condimento del cibo.",
+   "autore": "Marco Tullio Cicerone",
+   "url": "https://it.wikiquote.org/wiki/Cibo",
+   "area": "salute",
+   "skill": "alimentazione"
+  },
+  {
+   "testo": "Condividere del cibo con un altro essere umano è un atto di grande intimità, e non va fatto con leggerezza.",
+   "originale": "Condividere del cibo con un altro essere umano è un atto di grande intimità, e non va fatto con leggerezza.",
+   "autore": "M. F. K. Fisher",
+   "url": "https://it.wikiquote.org/wiki/Cibo",
+   "area": "salute",
+   "skill": "alimentazione"
+  },
+  {
+   "testo": "Il cibo è il legame più intimo e significativo con l'ordine naturale e con la nostra eredità culturale.",
+   "originale": "Il cibo è il legame più intimo e significativo con l'ordine naturale e con la nostra eredità culturale.",
+   "autore": "Will Tuttle",
+   "url": "https://it.wikiquote.org/wiki/Cibo",
+   "area": "salute",
+   "skill": "alimentazione"
+  },
+  {
+   "testo": "Ritengo sia importante che la gente pensi a cosa sta facendo e questo include cosa sta mangiando.",
+   "originale": "Ritengo sia importante che la gente pensi a cosa sta facendo e questo include cosa sta mangiando.",
+   "autore": "Nicholas Stern",
+   "url": "https://it.wikiquote.org/wiki/Cibo",
+   "area": "salute",
+   "skill": "alimentazione"
+  },
+  {
+   "testo": "Se mentre mangi con gusto non hai allato a tia una pirsona che mangia con pari gusto allora il piaciri del mangiare è come offuscato, diminuito.",
+   "originale": "Se mentre mangi con gusto non hai allato a tia una pirsona che mangia con pari gusto allora il piaciri del mangiare è come offuscato, diminuito.",
+   "autore": "Andrea Camilleri",
+   "url": "https://it.wikiquote.org/wiki/Mangiare",
+   "area": "salute",
+   "skill": "alimentazione"
+  },
+  {
+   "testo": "Lo stress è la vita.",
+   "originale": "Lo stress è la vita.",
+   "autore": "Hans Selye",
+   "url": "https://it.wikiquote.org/wiki/Stress",
+   "area": "salute",
+   "skill": "stress"
+  },
+  {
+   "testo": "L'humour è un eccellente antidoto allo stress.",
+   "originale": "L'humour è un eccellente antidoto allo stress.",
+   "autore": "Patch Adams",
+   "url": "https://it.wikiquote.org/wiki/Stress",
+   "area": "salute",
+   "skill": "stress"
+  },
+  {
+   "testo": "L'ansia non la puoi cancellare. Devi imparare a gestirla. Devi fartela amica.",
+   "originale": "L'ansia non la puoi cancellare. Devi imparare a gestirla. Devi fartela amica.",
+   "autore": "Tania Cagnotto",
+   "url": "https://it.wikiquote.org/wiki/Ansia",
+   "area": "salute",
+   "skill": "stress"
+  },
+  {
+   "testo": "La preoccupazione è l'interesse che paghiamo sui guai prima che essi arrivino.",
+   "originale": "La preoccupazione è l'interesse che paghiamo sui guai prima che essi arrivino.",
+   "autore": "John Garland Pollard",
+   "url": "https://it.wikiquote.org/wiki/Preoccupazione",
+   "area": "salute",
+   "skill": "stress"
+  },
+  {
+   "testo": "Bisogna combatterle come le pulci, le tante piccole preoccupazioni per il futuro che divorano le nostre migliori forze creative.",
+   "originale": "Bisogna combatterle come le pulci, le tante piccole preoccupazioni per il futuro che divorano le nostre migliori forze creative.",
+   "autore": "Etty Hillesum",
+   "url": "https://it.wikiquote.org/wiki/Preoccupazione",
+   "area": "salute",
+   "skill": "stress"
+  },
+  {
+   "testo": "Abbandona ogni preoccupazione per la tua esistenza e te la renderai piacevole.",
+   "originale": "Abbandona ogni preoccupazione per la tua esistenza e te la renderai piacevole.",
+   "autore": "Seneca",
+   "url": "https://it.wikiquote.org/wiki/Preoccupazione",
+   "area": "salute",
+   "skill": "stress"
+  },
+  {
+   "testo": "In qualunque situazione della vita, troverai momenti di soddisfazione, di riposo, di piacere, se preferirai giudicare lievi i tuoi mali invece di renderteli odiosi.",
+   "originale": "In qualunque situazione della vita, troverai momenti di soddisfazione, di riposo, di piacere, se preferirai giudicare lievi i tuoi mali invece di renderteli odiosi.",
+   "autore": "Seneca",
+   "url": "https://it.wikiquote.org/wiki/Lucio_Anneo_Seneca",
+   "area": "salute",
+   "skill": "stress"
+  },
+  {
+   "testo": "Molti studiano come allungare la vita, quando invece bisognerebbe allargarla.",
+   "originale": "Molti studiano come allungare la vita, quando invece bisognerebbe allargarla.",
+   "autore": "Luciano De Crescenzo",
+   "url": "https://it.wikiquote.org/wiki/Longevit%C3%A0",
+   "area": "salute",
+   "skill": "longevita"
+  },
+  {
+   "testo": "Invecchiare è un processo inevitabile, non lo è sentirsi vecchi.",
+   "originale": "Invecchiare è un processo inevitabile, non lo è sentirsi vecchi.",
+   "autore": "Kabir Bedi",
+   "url": "https://it.wikiquote.org/wiki/Vecchiaia",
+   "area": "salute",
+   "skill": "longevita"
+  },
+  {
+   "testo": "Non bisogna sparlare della vecchiaia, alla quale tutti desideriamo giungere.",
+   "originale": "Non bisogna sparlare della vecchiaia, alla quale tutti desideriamo giungere.",
+   "autore": "Bione di Boristene",
+   "url": "https://it.wikiquote.org/wiki/Vecchiaia",
+   "area": "salute",
+   "skill": "longevita"
+  },
+  {
+   "testo": "Il privilegio di diventare vecchi, significa che non si è morti giovani.",
+   "originale": "Il privilegio di diventare vecchi, significa che non si è morti giovani.",
+   "autore": "Kim Basinger",
+   "url": "https://it.wikiquote.org/wiki/Vecchiaia",
+   "area": "salute",
+   "skill": "longevita"
+  },
+  {
+   "testo": "La vecchiaia non comincia finché hai qualche interesse, qualche curiosità.",
+   "originale": "Non comincia finché hai qualche interesse, qualche curiosità.",
+   "autore": "Enzo Biagi",
+   "url": "https://it.wikiquote.org/wiki/Vecchiaia",
+   "area": "salute",
+   "skill": "longevita"
+  },
+  {
+   "testo": "La vecchiaia ha i suoi momenti belli.",
+   "originale": "La vecchiaia ha i suoi momenti belli.",
+   "autore": "Albert Einstein",
+   "url": "https://it.wikiquote.org/wiki/Vecchiaia",
+   "area": "salute",
+   "skill": "longevita"
+  }
+ ],
+ "video": []
+}

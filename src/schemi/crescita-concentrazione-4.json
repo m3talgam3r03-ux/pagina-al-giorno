@@ -1,0 +1,17 @@
+{"schemi": [
+  {
+    "id": "crescita-concentrazione-4",
+    "mappa": {"centro": "Dal fastidio alla scelta", "rami": [
+      {"nome": "Due direzioni", "punti": ["Verso ciò che hai deciso", "Lontano dal tuo piano"]},
+      {"nome": "Dentro", "punti": ["Nota il fastidio", "Scrivilo", "Aspetta dieci minuti"]},
+      {"nome": "Calendario", "punti": ["Blocchi per ciò che conta", "Rivedi a fine settimana"]},
+      {"nome": "Difese", "punti": ["Spegni richiami inutili", "Patti presi a mente fredda"]}
+    ]},
+    "grafico": {"tipo": "passi", "titolo": "Le quattro mosse in ordine", "voci": [
+      {"etichetta": "Gestisci i richiami interni"},
+      {"etichetta": "Fai tempo per la trazione"},
+      {"etichetta": "Riduci i richiami esterni"},
+      {"etichetta": "Usa i patti"}
+    ], "dal_testo": "gestire i richiami interni, fare tempo per la trazione, ridurre i richiami esterni, usare i patti"}
+  }
+]}

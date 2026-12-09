@@ -1,0 +1,34 @@
+{
+  "area": {"id": "business", "nome": "Business e soldi"},
+  "skills": [{"id": "negoziazione", "nome": "Negoziazione", "descrizione": "Arrivare ad accordi buoni senza svendere né rompere i rapporti"}],
+  "pagine": [
+    {
+      "id": "business-negoziazione-3",
+      "skill": "negoziazione",
+      "livello": 3,
+      "titolo": "Vinci la trattativa prima di sederti al tavolo",
+      "libro": {"titolo": "3-D Negotiation", "autore": "David A. Lax e James K. Sebenius", "anno": 2006},
+      "paragrafi": [
+        "Chi studia negoziazione di solito si allena su ciò che si dice: ascoltare, rispondere alle pressioni, scegliere le parole. David Lax e James Sebenius la chiamano la prima dimensione, la tattica, e ne aggiungono due che spesso decidono di più. La seconda è il disegno dell'accordo, il lavoro sulla carta: capire gli interessi, scorporare i temi, scambiare ciò che ha valore diverso per le parti, inserire clausole condizionate e modi di dividere il rischio. La terza è l'allestimento, cioè le mosse fatte lontano dal tavolo per stabilire chi partecipa, su che cosa, con quali alternative, in che ordine e con quale procedura.",
+        "L'idea di fondo è che una trattativa impostata male non si salva con la bravura. Se stai parlando con chi non può decidere, se il tema è formulato come un sì o no, se l'altro ha un'alternativa comoda e tu nessuna, anche la frase perfetta ottiene poco.",
+        "Parti quindi da una mappa di tutte le parti, non solo di chi hai di fronte: chi decide, chi influenza, chi deve approvare, chi dovrà mettere in pratica l'accordo, chi può bloccarlo, chi ti è alleato. Controlla anche gli incentivi di chi tratta per conto di altri: un intermediario o un dirigente può avere convenienze diverse da chi rappresenta.",
+        "Poi ragiona sulla sequenza con la mappatura a ritroso. Comincia dalla persona il cui sì ti serve alla fine e chiediti di chi si fida, da chi prende le informazioni, chi seguirebbe. Ripeti la domanda per quelle persone, fino a trovare un primo passo alla tua portata. In un esempio degli autori, per vendere una società conviene non andare subito dall'amministratore delegato dell'acquirente: lui si affida al direttore finanziario, che a sua volta dipende dall'analista incaricato della valutazione. Convinto prima l'analista, al momento decisivo c'è qualcuno che sostiene la proposta dall'interno.",
+        "Infine lavora sulle alternative. Prima di incontrare, puoi migliorare la tua (un secondo fornitore, un altro compratore, una soluzione interna) e capire quanto è solida quella altrui. Quando una trattativa si blocca, invece di insistere, diagnostica quale delle tre dimensioni è il problema: il modo di parlare, la forma dell'accordo o l'impostazione. Ognuno richiede un rimedio diverso."
+      ],
+      "azione": "Disegna la mappa di una trattativa aperta: nomi, ruoli, chi influenza chi, e segna la persona da incontrare per prima.",
+      "approfondimento": {
+        "paragrafi": [
+          "Esempio. Vuoi far adottare un nuovo programma di prenotazioni in uno studio. Il titolare firma, ma chiede sempre alla responsabile della segreteria, che teme di dover reinserire tutti i dati. Se vai solo dal titolare, il veto arriva dopo. Se incontri prima lei, includi nell'offerta il trasferimento dei dati e le chiedi di scegliere la data di avvio, hai cambiato parti, temi e sequenza senza alzare la voce.",
+          "Quando due parti non si accordano sul futuro, per esempio sulle vendite attese, il disegno dell'accordo offre una via: una parte del compenso scatta solo se il risultato si verifica. Ognuno scommette sulla propria previsione.",
+          "Esercizio di 7 giorni. Giorno 1: scegli una trattativa importante. Giorno 2: elenca almeno otto soggetti coinvolti. Giorno 3: indica interessi e incentivi di ciascuno. Giorno 4: mappa a ritroso fino al primo passo. Giorno 5: compi un'azione che migliora la tua alternativa. Giorno 6: scrivi due strutture di accordo diverse. Giorno 7: fai il primo incontro della sequenza e aggiorna la mappa. Un buon segnale è scoprire un nome o un timore che non avevi segnato: significa che la prima impostazione era incompleta e che puoi correggerla finché costa poco."
+        ],
+        "domande": [
+          "Chi può far fallire il tuo accordo senza essere presente?",
+          "Il blocco attuale è di parole, di struttura o di impostazione?"
+        ],
+        "limiti": "È un quadro costruito su casi, soprattutto di grandi affari e dispute, non su prove sperimentali: per una piccola trattativa quotidiana è eccessivo. Muoversi dietro le quinte ha un confine etico: coinvolgere persone di nascosto o scavalcare qualcuno, se scoperto, distrugge la fiducia e può violare regole aziendali."
+      },
+      "fonti": [{"titolo": "HBS Working Knowledge, Negotiating in Three Dimensions", "url": "https://www.library.hbs.edu/working-knowledge/negotiating-in-three-dimensions"}]
+    }
+  ]
+}

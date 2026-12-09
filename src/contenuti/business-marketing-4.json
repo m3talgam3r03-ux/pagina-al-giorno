@@ -1,0 +1,57 @@
+{
+  "area": {
+    "id": "business",
+    "nome": "Business e soldi"
+  },
+  "skills": [
+    {
+      "id": "marketing",
+      "nome": "Marketing",
+      "descrizione": "Farsi scegliere dalle persone giuste"
+    }
+  ],
+  "pagine": [
+    {
+      "id": "business-marketing-4",
+      "skill": "marketing",
+      "livello": 2,
+      "titolo": "Vinci una nicchia prima del mercato",
+      "libro": {
+        "titolo": "Crossing the Chasm",
+        "autore": "Geoffrey A. Moore",
+        "anno": 1991
+      },
+      "paragrafi": [
+        "Un prodotto nuovo trova i primi entusiasti, le vendite partono, tutti festeggiano. Poi la crescita si ferma. Geoffrey Moore ha dato un nome a quel vuoto: il burrone tra i primi acquirenti e il mercato più ampio. Il suo discorso riguarda soprattutto la tecnologia venduta alle aziende, quando adottarla obbliga il cliente a cambiare abitudini.",
+        "Moore riprende l'idea che le persone adottino le novità in momenti diversi: gli appassionati di tecnica, poi i visionari, poi la maggioranza pragmatica, quella prudente e infine i ritardatari. La rottura più pericolosa, secondo lui, è tra visionari e pragmatici. Il visionario compra una possibilità: accetta difetti e lavoro in più pur di arrivare primo. Il pragmatico compra una soluzione che funziona e vuole vederla in uso presso persone simili a lui. Le referenze dei visionari non lo convincono.",
+        "Ne nasce un circolo: per vendere ai pragmatici servono referenze pragmatiche, che non hai finché non vendi ai pragmatici. La via d'uscita proposta è restringere. Scegli un solo segmento, con un problema urgente e specifico, abbastanza grande da contare e abbastanza piccolo da poterci diventare il riferimento. Lì concentri tutto, invece di rispondere a chiunque chieda.",
+        "In quel segmento devi consegnare il prodotto completo: non solo l'oggetto o il programma, ma tutto ciò che serve perché il problema si risolva davvero, cioè installazione, collegamento con gli strumenti già in uso, formazione, assistenza. Non devi costruire ogni pezzo: alcuni possono arrivare da partner.",
+        "Quando quel gruppo ti riconosce come la scelta ovvia, le persone ne parlano tra loro e hai le referenze che mancavano. Allora passi a un segmento vicino, che condivide bisogni o contatti con il primo, e ripeti. È una conquista per gradi, non un lancio in tutte le direzioni.",
+        "La parte difficile è rinunciare. Dire di no a un cliente fuori bersaglio, quando i soldi servono, richiede disciplina. Ma ogni eccezione ti chiede funzioni, materiali e assistenza diversi, e alla fine non sei il migliore per nessuno. Se non sai dire in una frase chi è il tuo cliente ideale e quale guaio gli risolvi, probabilmente non hai ancora scelto la nicchia, e questo vale più di qualunque strategia di comunicazione."
+      ],
+      "azione": "Scrivi un solo segmento con un problema urgente e il nome di tre persone di quel segmento a cui chiedere come lo risolvono oggi.",
+      "approfondimento": {
+        "paragrafi": [
+          "Esempio. Hai un programma per prenotare appuntamenti. «Per tutti i professionisti» è un oceano. «Per gli studi di fisioterapia con due o tre operatori che perdono sedute per disdette dell'ultimo minuto» è un bersaglio: sai dove trovarli, quali parole usare, che cosa deve esserci nel pacchetto (promemoria, regole di disdetta, trasferimento dell'agenda, un'ora di formazione) e chi può raccomandarti.",
+          "Come capire se il segmento è buono: c'è una persona identificabile che può spendere, il problema le pesa abbastanza da agire adesso, sei in grado di dare la soluzione intera, e quei clienti si conoscono tra loro. Se manca l'ultima condizione, il passaparola non parte.",
+          "Esercizio di 7 giorni. Giorno 1: elenca i clienti avuti finora e raggruppali per problema. Giorno 2: scegli il gruppo più promettente. Giorni 3-4: parla con tre di loro. Giorno 5: disegna il prodotto completo e segna i pezzi mancanti. Giorno 6: individua un partner per uno di quei pezzi. Giorno 7: riscrivi la frase di presentazione solo per quel segmento e togli il resto."
+        ],
+        "domande": [
+          "I tuoi primi clienti ti hanno comprato per il risultato o per curiosità?",
+          "A quale richiesta fuori bersaglio dovresti dire di no questo mese?"
+        ],
+        "limiti": "Il modello è nato sulla tecnologia venduta alle aziende e si adatta peggio ai prodotti di consumo o alle novità che non cambiano le abitudini. Everett Rogers, lo studioso della diffusione delle innovazioni da cui Moore parte, ha respinto l'idea che la ricerca mostri un vero burrone. Le categorie di clienti sono semplificazioni, e scegliere la nicchia sbagliata costa tempo e denaro."
+      },
+      "fonti": [
+        {
+          "titolo": "Wikipedia, Crossing the Chasm",
+          "url": "https://en.wikipedia.org/wiki/Crossing_the_Chasm"
+        },
+        {
+          "titolo": "Rework, Crossing the Chasm",
+          "url": "https://resources.rework.com/libraries/startup-fundamentals/crossing-the-chasm"
+        }
+      ]
+    }
+  ]
+}

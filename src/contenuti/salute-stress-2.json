@@ -1,0 +1,38 @@
+{
+  "area": {"id": "salute", "nome": "Salute"},
+  "skills": [{"id": "stress", "nome": "Stress", "descrizione": "Capire la risposta allo stress e abbassarne il peso quando dura."}],
+  "pagine": [
+    {
+      "id": "salute-stress-2",
+      "skill": "stress",
+      "livello": 2,
+      "titolo": "Allenare l'attenzione per rispondere invece di reagire",
+      "libro": {"titolo": "Full Catastrophe Living", "autore": "Jon Kabat-Zinn", "anno": 1990},
+      "paragrafi": [
+        "Jon Kabat-Zinn racconta il programma di riduzione dello stress basato sulla consapevolezza, noto come MBSR, nato in un ospedale universitario del Massachusetts per persone alle prese con stress, dolore e malattia. L'idea centrale è che tra ciò che succede e ciò che fai può aprirsi uno spazio. Di solito non lo vedi: arriva il messaggio sgradito, il corpo si irrigidisce, parte la risposta secca, e solo dopo ti accorgi di aver fatto tutto in automatico.",
+        "La consapevolezza, qui, significa prestare attenzione di proposito a quello che c'è adesso, senza giudicarlo subito. Non è svuotare la mente e non è rilassarsi a comando. È notare: sto stringendo la mascella, sto già scrivendo la replica nella testa, c'è paura sotto l'irritazione. Quando lo noti, hai almeno una seconda opzione. All'inizio te ne accorgerai a cose fatte, ed è normale: anche accorgersi dopo prepara la volta successiva.",
+        "Si allena con pratiche semplici. Nel respiro osservato ti siedi, segui l'aria che entra ed esce e, quando la mente scappa, la riporti lì. Il ritorno è l'esercizio, non il fallimento. Nella scansione del corpo, da sdraiato, sposti l'attenzione dai piedi alla testa e registri sensazioni, anche l'assenza di sensazioni. Poi ci sono il movimento dolce di tipo yoga, la camminata attenta e un pasto mangiato davvero sentendolo.",
+        "Il libro insiste su alcuni atteggiamenti: pazienza, curiosità da principiante, accettazione, non inseguire un risultato a ogni seduta. Accettare non vuol dire approvare o subire: vuol dire riconoscere com'è la situazione prima di decidere come muoverti.",
+        "Parti con dieci minuti al giorno, molto meno del programma originale, che dura otto settimane ed è più impegnativo. Aggiungi la versione tascabile per i momenti caldi: fermati, senti i piedi a terra, fai tre respiri seguendoli, chiediti che cosa serve adesso, poi agisci.",
+        "Che cosa aspettarti: il National Center for Complementary and Integrative Health statunitense riporta risultati favorevoli su ansia e umore, ma con studi di qualità diseguale ed effetti a lungo termine poco chiari. Non sostituisce una cura. Alcune persone si sentono peggio, con più ansia o ricordi dolorosi: in quel caso interrompi e parlane con un professionista, soprattutto se hai vissuto traumi o soffri di depressione importante."
+      ],
+      "azione": "Oggi siediti dieci minuti, segui il respiro e conta solo quante volte torni, senza giudicare il numero.",
+      "approfondimento": {
+        "paragrafi": [
+          "Perché può servire: lo stress si alimenta anche di ripetizione mentale. Rivedi la scena, anticipi il peggio, e il corpo risponde ogni volta. Accorgerti che stai ripetendo non cancella il problema, ma ti permette di scegliere se continuare a masticarlo o fare qualcosa. L'abilità si costruisce a freddo, come un muscolo, e si usa a caldo.",
+          "Esempio. Alle 18 arriva una mail critica. Reazione automatica: rispondi subito, in difesa. Risposta allenata: noti il calore in faccia, fai tre respiri, scrivi una bozza senza destinatario, la rileggi dopo dieci minuti e chiedi un chiarimento sul punto concreto. La critica può restare sgradevole e perfino sbagliata: la differenza è che adesso decidi tu il tono, il momento e il canale, e se necessario rimandi la conversazione a domani, di persona.",
+          "Esercizio di 7 giorni. Giorni 1 e 2: dieci minuti di respiro. Giorni 3 e 4: scansione del corpo di quindici minuti. Giorno 5: camminata di dieci minuti sentendo i passi. Giorno 6: un pasto senza schermi. Giorno 7: scegli la pratica che ripeteresti. Per tutta la settimana, annota una reazione automatica al giorno: che cosa l'ha accesa, dove l'hai sentita nel corpo, che cosa avresti voluto fare."
+        ],
+        "domande": [
+          "Quale situazione ti fa scattare prima ancora di pensare?",
+          "Che cosa cambia se accetti i fatti prima di giudicarli?"
+        ],
+        "limiti": "Il libro è entusiasta e raccoglie ricerche spesso preliminari. Rispetto a trattamenti attivi e consolidati, la mindfulness non risulta in generale superiore. Richiede costanza e non è adatta a tutti nella stessa forma. Non è la risposta a un carico di lavoro insostenibile o a una relazione violenta: lì va cambiata la situazione, con aiuto."
+      },
+      "fonti": [
+        {"titolo": "Full Catastrophe Living, Wikipedia", "url": "https://en.wikipedia.org/wiki/Full_Catastrophe_Living"},
+        {"titolo": "NCCIH: Meditation and Mindfulness, effectiveness and safety", "url": "https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety"}
+      ]
+    }
+  ]
+}

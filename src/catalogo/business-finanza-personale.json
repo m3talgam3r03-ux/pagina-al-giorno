@@ -1,0 +1,342 @@
+{
+ "area": "business",
+ "skill": "finanza-personale",
+ "libri": [
+  {
+   "titolo": "Rich Dad Poor Dad",
+   "autore": "Robert T. Kiyosaki",
+   "anno": 1997,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Distinguere attività e passività e pensare al reddito"
+  },
+  {
+   "titolo": "The Psychology of Money",
+   "autore": "Morgan Housel",
+   "anno": 2020,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Perché il comportamento conta più delle formule finanziarie"
+  },
+  {
+   "titolo": "The Richest Man in Babylon",
+   "autore": "George S. Clason",
+   "anno": 1926,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Risparmiare una parte di ogni entrata, raccontato in parabole"
+  },
+  {
+   "titolo": "The Intelligent Investor",
+   "autore": "Benjamin Graham",
+   "anno": 1949,
+   "livello": 3,
+   "famoso": true,
+   "cosa_impari": "Investire con margine di sicurezza e controllo delle emozioni"
+  },
+  {
+   "titolo": "A Random Walk Down Wall Street",
+   "autore": "Burton G. Malkiel",
+   "anno": 1973,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Perché battere il mercato è difficile e diversificare aiuta"
+  },
+  {
+   "titolo": "The Millionaire Next Door",
+   "autore": "Thomas J. Stanley",
+   "anno": 1996,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Le abitudini sobrie di chi accumula davvero patrimonio"
+  },
+  {
+   "titolo": "Your Money or Your Life",
+   "autore": "Joe Dominguez",
+   "anno": 1992,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Misurare le spese in ore di vita lavorate"
+  },
+  {
+   "titolo": "I Will Teach You to Be Rich",
+   "autore": "Ramit Sethi",
+   "anno": 2009,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Automatizzare conti, risparmi e investimenti da giovani"
+  },
+  {
+   "titolo": "The Total Money Makeover",
+   "autore": "Dave Ramsey",
+   "anno": 2003,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Uscire dai debiti con passi semplici e disciplina"
+  },
+  {
+   "titolo": "The Little Book of Common Sense Investing",
+   "autore": "John C. Bogle",
+   "anno": 2007,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Usare fondi indice a basso costo per il lungo periodo"
+  },
+  {
+   "titolo": "The Simple Path to Wealth",
+   "autore": "JL Collins",
+   "anno": 2016,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Un piano essenziale per risparmiare e investire in indici"
+  },
+  {
+   "titolo": "Think and Grow Rich",
+   "autore": "Napoleon Hill",
+   "anno": 1937,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Obiettivi chiari e perseveranza secondo un classico motivazionale"
+  },
+  {
+   "titolo": "The Automatic Millionaire",
+   "autore": "David Bach",
+   "anno": 2003,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Rendere automatico il risparmio pagando prima se stessi"
+  },
+  {
+   "titolo": "Die with Zero",
+   "autore": "Bill Perkins",
+   "anno": 2020,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Spendere nel momento della vita in cui rende di più"
+  },
+  {
+   "titolo": "MONEY Master the Game",
+   "autore": "Tony Robbins",
+   "anno": 2014,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Ridurre i costi e costruire un portafoglio per la pensione"
+  },
+  {
+   "titolo": "The Barefoot Investor",
+   "autore": "Scott Pape",
+   "anno": 2016,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Organizzare i soldi in conti separati con un metodo australiano"
+  },
+  {
+   "titolo": "The Bogleheads' Guide to Investing",
+   "autore": "Taylor Larimore",
+   "anno": 2006,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Investire in modo semplice, diversificato ed economico"
+  },
+  {
+   "titolo": "The Four Pillars of Investing",
+   "autore": "William J. Bernstein",
+   "anno": 2002,
+   "livello": 3,
+   "famoso": true,
+   "cosa_impari": "Teoria, storia, psicologia e industria degli investimenti"
+  },
+  {
+   "titolo": "Broke Millennial",
+   "autore": "Erin Lowry",
+   "anno": 2017,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Sistemare debiti, budget e conversazioni sui soldi"
+  },
+  {
+   "titolo": "Just Keep Buying",
+   "autore": "Nick Maggiulli",
+   "anno": 2022,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Decidere quanto risparmiare e investire usando i dati"
+  },
+  {
+   "titolo": "The Millionaire Fastlane",
+   "autore": "MJ DeMarco",
+   "anno": 2011,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Creare ricchezza con un'impresa scalabile invece del solo stipendio"
+  },
+  {
+   "titolo": "Dollars and Sense",
+   "autore": "Dan Ariely",
+   "anno": 2017,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Gli errori mentali che fanno spendere male"
+  },
+  {
+   "titolo": "Scarcity",
+   "autore": "Sendhil Mullainathan",
+   "anno": 2013,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Come la mancanza di soldi o tempo restringe il pensiero"
+  },
+  {
+   "titolo": "The Index Card",
+   "autore": "Helaine Olen",
+   "anno": 2016,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Poche regole essenziali che stanno su un cartoncino"
+  },
+  {
+   "titolo": "Pound Foolish",
+   "autore": "Helaine Olen",
+   "anno": 2012,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Guardare con occhio critico l'industria dei consigli finanziari"
+  },
+  {
+   "titolo": "All Your Worth",
+   "autore": "Elizabeth Warren",
+   "anno": 2005,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Dividere il reddito tra necessità, desideri e risparmio"
+  },
+  {
+   "titolo": "The Art of Money Getting",
+   "autore": "P. T. Barnum",
+   "anno": 1880,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Consigli ottocenteschi su lavoro, parsimonia e debiti"
+  },
+  {
+   "titolo": "Where Are the Customers' Yachts?",
+   "autore": "Fred Schwed",
+   "anno": 1940,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Satira sui costi e le illusioni di Wall Street"
+  },
+  {
+   "titolo": "Risk Less and Prosper",
+   "autore": "Zvi Bodie",
+   "anno": 2011,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Proteggere prima gli obiettivi essenziali con investimenti sicuri"
+  },
+  {
+   "titolo": "Lifecycle Investing",
+   "autore": "Ian Ayres",
+   "anno": 2010,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Distribuire il rischio azionario lungo tutta la vita"
+  },
+  {
+   "titolo": "Smarter Investing",
+   "autore": "Tim Hale",
+   "anno": 2006,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Costruire un portafoglio semplice basato sulle evidenze"
+  },
+  {
+   "titolo": "Investing Demystified",
+   "autore": "Lars Kroijer",
+   "anno": 2013,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Investire senza presumere di battere il mercato"
+  },
+  {
+   "titolo": "The Missing Billionaires",
+   "autore": "Victor Haghani",
+   "anno": 2023,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Decidere quanto investire e spendere secondo il rischio"
+  },
+  {
+   "titolo": "Money Magic",
+   "autore": "Laurence J. Kotlikoff",
+   "anno": 2022,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Scelte economiche su pensione, casa e lavoro"
+  },
+  {
+   "titolo": "The Geometry of Wealth",
+   "autore": "Brian Portnoy",
+   "anno": 2018,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Collegare denaro, scopo personale e serenità"
+  },
+  {
+   "titolo": "The Behavior Gap",
+   "autore": "Carl Richards",
+   "anno": 2012,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Evitare decisioni emotive che riducono i rendimenti"
+  },
+  {
+   "titolo": "Happy Money",
+   "autore": "Elizabeth Dunn",
+   "anno": 2013,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Spendere in modo che aumenti il benessere"
+  },
+  {
+   "titolo": "Fixed",
+   "autore": "John Y. Campbell",
+   "anno": 2025,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Perché la finanza delle famiglie funziona male e come correggerla"
+  },
+  {
+   "titolo": "I soldi in testa",
+   "autore": "Paolo Legrenzi",
+   "anno": 2009,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "La psicologia delle scelte economiche quotidiane"
+  },
+  {
+   "titolo": "Il risparmio tradito",
+   "autore": "Beppe Scienza",
+   "anno": 2001,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Difendersi da prodotti del risparmio gestito costosi e opachi"
+  },
+  {
+   "titolo": "Souverän investieren",
+   "autore": "Gerd Kommer",
+   "anno": 2002,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Investire con indici ed ETF su basi scientifiche"
+  },
+  {
+   "titolo": "The Wealthy Barber",
+   "autore": "David Chilton",
+   "anno": 1989,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Basi di risparmio e pianificazione raccontate dal barbiere"
+  }
+ ]
+}

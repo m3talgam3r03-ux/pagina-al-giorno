@@ -1,0 +1,38 @@
+{
+  "area": {"id": "salute", "nome": "Salute"},
+  "skills": [{"id": "longevita", "nome": "Longevità", "descrizione": "Abitudini e controlli che contano per vivere a lungo in buone condizioni."}],
+  "pagine": [
+    {
+      "id": "salute-longevita-1",
+      "skill": "longevita",
+      "livello": 1,
+      "titolo": "Muoversi: rendilo necessario o piacevole",
+      "libro": {"titolo": "Exercised", "autore": "Daniel E. Lieberman", "anno": 2020},
+      "paragrafi": [
+        "Daniel Lieberman, biologo dell'evoluzione umana a Harvard, toglie un peso a chi si sente pigro. Gli esseri umani si sono evoluti per muoversi molto quando serviva o quando era divertente, non per sudare senza motivo su un tapis roulant. Risparmiare energia, per i nostri antenati, era sensato. Quindi la voglia di prendere l'ascensore non è un difetto morale: è un istinto che oggi lavora contro di te, perché la vita quotidiana richiede pochissimo movimento.",
+        "La conseguenza pratica è che non puoi contare solo sulla forza di volontà. Devi costruire situazioni in cui muoverti è necessario, piacevole o entrambe le cose. Necessario: scendi una fermata prima, vai a piedi a fare la spesa piccola, prendi un impegno con qualcuno che ti aspetta. Piacevole: scegli un'attività che ti piace davvero, meglio se in compagnia, come ballare, camminare con un amico, giocare a pallavolo.",
+        "Un riferimento chiaro viene dalle linee guida. Per un adulto: almeno 150 minuti a settimana di attività aerobica moderata, per esempio camminata veloce, oppure 75 di attività intensa, più esercizi di forza per i principali gruppi muscolari almeno due giorni. L'OMS stima che chi è inattivo abbia un rischio di morte più alto del 20-30 per cento rispetto a chi si muove a sufficienza. E ogni quantità in più di zero ha un valore. Moderata significa, a spanne, che riesci a parlare ma cantare ti risulterebbe difficile.",
+        "Se parti da fermo, non puntare subito al totale. Dieci minuti di camminata dopo un pasto, cinque giorni a settimana, sono un inizio onesto. Aumenta quando diventano automatici. Per la forza bastano all'inizio movimenti semplici: alzarti da una sedia senza mani, appoggiarti al muro per fare piegamenti, salire un gradino. Spezza anche le lunghe ore seduto con brevi pause in piedi.",
+        "La competenza non è fare un allenamento eroico, ma avere una settimana che regge quando piove, sei stanco o il lavoro si allunga. Prepara sempre una versione ridotta. Se hai una malattia cardiaca, polmonare o articolare, se sei in gravidanza o non ti muovi da molto e hai disturbi, chiedi al medico da dove iniziare. Dolore al petto, svenimento o fiato anomalo durante lo sforzo richiedono di fermarti e cercare assistenza."
+      ],
+      "azione": "Metti in calendario tre camminate veloci di questa settimana e invita una persona almeno a una.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il meccanismo da sfruttare è la riduzione dell'attrito. Ogni decisione in più è un'occasione per rinunciare. Un orario fisso, le scarpe vicino alla porta e un compagno che aspetta trasformano una scelta ripetuta in una routine. La forza merita un posto a parte: camminare allena cuore e fiato, ma stimola poco i muscoli di braccia e busto.",
+          "Esempio. Sara lavora seduta e dice di non avere tempo. Parcheggia a dodici minuti dall'ufficio: sono quasi due ore a settimana tra andata e ritorno. Il martedì e il venerdì, mentre cuoce la cena, fa due serie di alzate dalla sedia e piegamenti al muro. Il sabato cammina con un'amica. Se piove, la versione ridotta è fare le scale di casa per qualche minuto: poco, ma l'appuntamento resta in piedi.",
+          "Esercizio di 7 giorni. Giorno 1: conta i minuti di movimento di una giornata normale. Giorno 2: dieci minuti di camminata veloce. Giorno 3: forza di base per dieci minuti. Giorno 4: sostituisci un tragitto breve in auto. Giorno 5: pausa in piedi ogni ora. Giorno 6: un'attività scelta per divertimento. Giorno 7: somma i minuti e fissa un obiettivo un po' più alto per la prossima settimana."
+        ],
+        "domande": [
+          "Quale movimento faresti anche se non servisse alla salute?",
+          "Che cosa interrompe di solito le tue buone intenzioni, e qual è la versione ridotta?"
+        ],
+        "limiti": "I confronti con i cacciatori-raccoglitori aiutano a ragionare ma non dicono quale programma fare oggi. Un recensore ha criticato la distinzione rigida tra attività fisica ed esercizio. L'associazione tra inattività e mortalità viene in buona parte da studi osservazionali, in cui chi è già malato si muove meno. Dove i quartieri sono insicuri o i turni lunghi, la soluzione non è solo individuale."
+      },
+      "fonti": [
+        {"titolo": "The Guardian (via Yahoo): recensione di Exercised", "url": "https://ca.style.yahoo.com/exercised-daniel-lieberman-review-fitness-080003461.html"},
+        {"titolo": "CDC: attività fisica per adulti", "url": "https://www.cdc.gov/physical-activity-basics/guidelines/adults.html"},
+        {"titolo": "OMS: Physical activity", "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{"schemi": [{
+  "id": "business-marketing-5",
+  "mappa": {
+    "centro": "Breve e lungo periodo",
+    "rami": [
+      {"nome": "Attivazione", "punti": ["Effetti rapidi e stretti", "Ritorni più piccoli"]},
+      {"nome": "Marchio", "punti": ["Effetti lenti e ampi", "Messaggi emotivi che durano"]},
+      {"nome": "Equilibrio", "punti": ["Circa 60 e 40 in media", "Varia per settore"]},
+      {"nome": "Rischio", "punti": ["Guardare solo la settimana", "Servono segnali lunghi"]}
+    ]
+  },
+  "grafico": {
+    "tipo": "ciambella",
+    "titolo": "Divisione media del budget secondo gli autori",
+    "unita": "%",
+    "voci": [
+      {"etichetta": "Costruzione del marchio", "valore": 60},
+      {"etichetta": "Attivazione", "valore": 40}
+    ],
+    "dal_testo": "circa 60 per cento sulla costruzione del marchio e 40 per cento sull'attivazione"
+  }
+}]}

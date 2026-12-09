@@ -1,0 +1,46 @@
+{"schemi": [
+ {
+  "id": "salute-sonno-1",
+  "mappa": {"centro": "Debito di sonno", "rami": [
+   {"nome": "Cos'è", "punti": ["Le notti corte si sommano", "Spesso non te ne accorgi", "Alla guida è pericoloso"]},
+   {"nome": "Misura", "punti": ["Diario per due settimane", "Voti di sonnolenza durante il giorno"]},
+   {"nome": "Recupera", "punti": ["A letto 20-30 minuti prima", "Sveglia sempre fissa"]},
+   {"nome": "Senti il medico", "punti": ["Se dormi ma resti stanco", "Se russi forte o hai pause", "Se ti addormenti senza volerlo"]}
+  ]},
+  "grafico": {"tipo": "passi", "titolo": "Prima misura, poi recupera", "voci": [
+   {"etichetta": "Tieni un diario del sonno"},
+   {"etichetta": "Confronta giorni di lavoro e liberi"},
+   {"etichetta": "Vai a letto un po' prima"},
+   {"etichetta": "Tieni fissa la sveglia"}
+  ], "dal_testo": "Poi ripaga. Non con una maratona la domenica, ma anticipando l'andata a letto di 20 o 30 minuti per diverse sere, lasciando fissa la sveglia."}
+ },
+ {
+  "id": "salute-sonno-2",
+  "mappa": {"centro": "Il tuo orologio", "rami": [
+   {"nome": "Cronotipo", "punti": ["Ognuno ha il suo orario", "Non è mancanza di disciplina"]},
+   {"nome": "Jet lag sociale", "punti": ["Orari diversi tra lavoro e libero", "Il lunedì pesa di più"]},
+   {"nome": "Luce", "punti": ["Esci al mattino", "La sera abbassa le luci", "Weekend con orari simili"]},
+   {"nome": "Chiedi aiuto", "punti": ["Se luce e orari non bastano", "Medico o centro del sonno"]}
+  ]},
+  "grafico": {"tipo": "passi", "titolo": "Calcola il jet lag sociale", "voci": [
+   {"etichetta": "Trova il centro, notte libera"},
+   {"etichetta": "Trova il centro, notte di lavoro"},
+   {"etichetta": "Fai la differenza tra i due"}
+  ], "dal_testo": "centro del sonno nell'ultima notte libera meno centro del sonno in una notte di lavoro"}
+ },
+ {
+  "id": "salute-sonno-3",
+  "mappa": {"centro": "Insonnia che dura", "rami": [
+   {"nome": "Il letto", "punti": ["Vacci solo se hai sonno", "Se ti agiti, alzati", "Sveglia uguale ogni giorno"]},
+   {"nome": "I pensieri", "punti": ["Un orario per le preoccupazioni", "Scrivi problema e prossimo passo"]},
+   {"nome": "Meno tempo sdraiato", "punti": ["Solo con un professionista", "Rischio: guida, epilessia, apnea, altro"]},
+   {"nome": "Medico", "punti": ["Chiedi la terapia CBT-I (comportamentale)", "Non sospendere farmaci da solo", "Pensieri di farti male: aiuto subito"]}
+  ]},
+  "grafico": {"tipo": "passi", "titolo": "Se a letto non dormi", "voci": [
+   {"etichetta": "Senti crescere la tensione"},
+   {"etichetta": "Alzati senza guardare l'ora"},
+   {"etichetta": "Fai qualcosa di calmo"},
+   {"etichetta": "Torna quando hai sonno"}
+  ], "dal_testo": "Se non dormi e senti crescere la tensione, dopo circa un quarto d'ora a occhio, senza guardare l'orologio, alzati, fai qualcosa di calmo con luce bassa e torna quando le palpebre pesano."}
+ }
+]}

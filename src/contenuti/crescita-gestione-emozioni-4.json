@@ -1,0 +1,37 @@
+{
+  "area": {"id": "crescita", "nome": "Crescita personale"},
+  "skills": [{"id": "gestione-emozioni", "nome": "Gestione delle emozioni", "descrizione": "Capire cosa senti e scegliere come muoverti senza farti guidare dall'impulso"}],
+  "pagine": [
+    {
+      "id": "crescita-gestione-emozioni-4",
+      "skill": "gestione-emozioni",
+      "livello": 2,
+      "titolo": "Né ingoiare né rimuginare: usa l'emozione come dato",
+      "libro": {"titolo": "Emotional Agility", "autore": "Susan David", "anno": 2016},
+      "paragrafi": [
+        "Susan David, psicologa di Harvard, descrive un momento che conosci: un'emozione ti aggancia. Può succedere senza che tu te ne accorga, e allora governa il comportamento da dietro le quinte. Può travolgerti. Oppure la respingi di continuo per restare positivo. In tutti e tre i casi l'emozione decide al posto tuo.",
+        "Davanti al disagio molte persone cadono in due abitudini. Chi ingoia mette da parte quello che prova e va avanti, ma l'emozione tende a uscire altrove: sei teso per una questione e ti scopri brusco con una persona che non c'entra. Chi rimugina ripassa la sensazione all'infinito senza ricavarne una comprensione, e finisce per giudicarsi anche perché la prova. David collega entrambe le strategie a più difficoltà nel gestire lo stress e nel risolvere i problemi.",
+        "L'alternativa che propone comincia dal presentarti: ammettere quello che senti senza sopprimerlo. Il secondo passo è prendere un po' di distanza. Un aiuto semplice è dare un nome preciso. Sono stressato può nascondere frustrazione, delusione o scoraggiamento, e ognuna chiede una mossa diversa. Anche cambiare la grammatica della frase aiuta: ho il pensiero che sto sbagliando suona diverso da sto sbagliando. Il pensiero resta, ma lo vedi come un evento della mente e non come un fatto.",
+        "Poi cambia la domanda. Invece di chiederti come far sparire l'emozione, chiediti che cosa ti sta segnalando. Per David le emozioni sono informazioni, non ordini: puoi ascoltarle senza obbedire. La solitudine può indicare che ti manca compagnia, l'ansia che hai preso troppo. Dietro il segnale stanno i tuoi valori, ciò che ti sta a cuore. Sapere che cosa conta per te rende più semplice scegliere una reazione che non ti tradisca.",
+        "Il passo finale è piccolo. David parla di ritocchi minimi, non di svolte: fissare una cena settimanale con gli amici se ti senti isolato, rifiutare un impegno futuro se ti senti sommerso. Una correzione di rotta che ripeti pesa più di un cambiamento enorme che non fai."
+      ],
+      "azione": "Oggi, quando noti un'emozione forte, dalle un nome più preciso di «stress», scrivi «ho l'emozione di...» e annota una cosa che ti sta dicendo sui tuoi valori.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il meccanismo è questo: l'etichetta precisa sposta l'attenzione dal sentirsi travolti a descrivere quello che accade, e crea lo spazio in cui puoi scegliere. Non serve un vocabolario ricco. Basta chiedersi se è più vicino a rabbia, tristezza, paura o vergogna e poi affinare.",
+          "Esempio: una collega ti toglie un incarico e tu senti rabbia. Se ingoi, passi la giornata secco con tutti. Se rimugini, riscrivi mentalmente la conversazione fino a sera. Se la usi come dato, ti accorgi che ti brucia sentirti scavalcato: ti importa essere coinvolto nelle decisioni. Il ritocco può essere chiederle un confronto breve.",
+          "Esercizio di 7 giorni. Giorno 1: tre volte al giorno scrivi cosa provi con una parola precisa. Giorno 2: aggiungi dove lo senti nel corpo. Giorno 3: usa la formula «ho il pensiero che». Giorno 4: per ogni emozione chiediti quale valore tocca. Giorni 5 e 6: scegli un ritocco e fallo. Giorno 7: rileggi e nota se sei più incline a ingoiare o a rimuginare."
+        ],
+        "domande": [
+          "In quale situazione ingoi e in quale rimugini?",
+          "Quale emozione ricorrente indica un valore che stai trascurando?"
+        ],
+        "limiti": "Le fonti consultate presentano le idee del libro e le interviste dell'autrice, ma non riportano studi controllati sull'insieme del metodo, quindi non dicono quanto funzioni rispetto ad altri approcci. L'affermazione che uomini e donne tendano a ingoiare o a rimuginare in modo diverso è una generalizzazione e non descrive tutti. Se emozioni intense durano da settimane o disturbano sonno, lavoro e relazioni, parlane con un medico o uno psicologo."
+      },
+      "fonti": [
+        {"titolo": "Greater Good, cosa fare quando resti bloccato nelle emozioni negative", "url": "https://greatergood.berkeley.edu/article/item/what_to_do_when_you_feel_stuck_in_negative_emotions"},
+        {"titolo": "Knowledge at Wharton, intervista a Susan David", "url": "https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/how-achieving-emotional-agility-can-help-you-at-work-and-in-life/"}
+      ]
+    }
+  ]
+}

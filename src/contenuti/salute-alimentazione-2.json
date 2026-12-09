@@ -1,0 +1,37 @@
+{
+  "area": {"id": "salute", "nome": "Salute"},
+  "skills": [{"id": "alimentazione", "nome": "Alimentazione", "descrizione": "Comporre pasti sensati e leggere il cibo senza inseguire mode."}],
+  "pagine": [
+    {
+      "id": "salute-alimentazione-2",
+      "skill": "alimentazione",
+      "livello": 2,
+      "titolo": "Riconoscere i cibi ultraprocessati e sostituirne uno alla volta",
+      "libro": {"titolo": "Ultra-Processed People", "autore": "Chris van Tulleken", "anno": 2023},
+      "paragrafi": [
+        "Chris van Tulleken, medico, invita a guardare non solo che cosa c'è in un alimento, ma come e perché è stato costruito. Usa la classificazione NOVA, che divide il cibo in quattro gruppi: alimenti freschi o poco lavorati; ingredienti da cucina come olio, sale e zucchero; cibi lavorati semplici come pane di bottega, formaggi o legumi in barattolo; infine gli ultraprocessati, formulazioni industriali fatte in gran parte con sostanze estratte o modificate e additivi.",
+        "Il segnale pratico sta nella lista degli ingredienti. Sciroppo di glucosio, proteine isolate, amidi modificati, emulsionanti, aromi, dolcificanti: se trovi elementi che in cucina non useresti mai, probabilmente sei nel quarto gruppo. Succede con bibite, snack, molti cereali da colazione, piatti pronti, e anche con prodotti che si presentano come leggeri o proteici.",
+        "Secondo l'autore questi prodotti sono progettati per costare poco, durare, essere mangiati in fretta e venduti con molta pubblicità. La domanda interessante è se facciano mangiare di più. Un esperimento dei National Institutes of Health ha ospitato 20 adulti per un mese: due settimane con dieta ultraprocessata e due con dieta poco lavorata, a volontà, con pasti abbinati per calorie offerte e principali nutrienti. Con la prima hanno mangiato circa 500 chilocalorie in più al giorno e sono aumentati di circa 0,9 chili; con la seconda ne hanno persi altrettanti. È un risultato forte, ma su poche persone e per poco tempo.",
+        "Non ti serve eliminare tutto. Ti serve sapere quali due o tre prodotti coprono una fetta grande della tua giornata. Di solito sono le bevande, lo spuntino fisso e la colazione. Scegline uno e trova un sostituto che costi la stessa fatica: acqua frizzante con limone invece della bibita, yogurt bianco con frutta invece del dessert aromatizzato, pane semplice invece di merendine confezionate.",
+        "Evita il senso di colpa. Prezzo, turni di lavoro, famiglia e quello che trovi vicino casa decidono molto. Un prodotto ultraprocessato mangiato ogni tanto non rovina nulla. E se controllare le etichette diventa un'ossessione, o salti pasti per paura di sbagliare, fermati e parlane con un medico: un rapporto teso con il cibo è un problema di salute a sé."
+      ],
+      "azione": "Apri la dispensa, leggi gli ingredienti di cinque prodotti che usi spesso e segna quello ultraprocessato che consumi di più.",
+      "approfondimento": {
+        "paragrafi": [
+          "I meccanismi proposti sono diversi: cibi morbidi e densi che si mangiano in fretta, combinazioni molto gradevoli, additivi che potrebbero agire sull'intestino, marketing continuo. Non sono tutti dimostrati allo stesso modo. Per gli emulsionanti, per esempio, una parte delle prove citate viene da studi sui topi. Nell'esperimento citato i ricercatori stessi avvertono che piccole differenze di proteine tra le due diete potrebbero spiegare fino a metà delle calorie in più.",
+          "Esempio. Colazione abituale: cereali al cioccolato e bevanda zuccherata. Alternativa: fiocchi d'avena, latte o bevanda vegetale non zuccherata, banana, qualche noce. Si prepara in tre minuti e puoi lasciarla pronta la sera. Se il gusto ti sembra spento, non è un fallimento: aggiungi cannella o un quadretto di cioccolato fondente e concediti qualche giorno di adattamento. Controlla anche il pane in cassetta, le salse pronte e gli affettati vegetali, che spesso sorprendono: la confezione dall'aria rustica o la parola naturale non dicono in quale gruppo si trovano. La lista degli ingredienti sì.",
+          "Esercizio di 7 giorni. Giorni 1 e 2: segna ogni prodotto ultraprocessato, senza cambiare nulla. Giorno 3: scegli il più frequente. Giorni 4-7: usa il sostituto, tenendolo in vista e nella quantità giusta. L'ultimo giorno annota fame, spesa e fatica: se il sostituto è scomodo, cambialo invece di arrenderti."
+        ],
+        "domande": [
+          "Quale prodotto mangi senza deciderlo davvero?",
+          "Che cosa rende l'alternativa più difficile: gusto, tempo, prezzo o abitudine?"
+        ],
+        "limiti": "NOVA è una categoria larga e discussa: mette insieme prodotti molto diversi, e non tutti hanno gli stessi effetti. Gran parte dei legami tra ultraprocessati e malattie viene da studi osservazionali, dove reddito, salute mentale e stile di vita si confondono con la dieta. Il libro ha un taglio polemico e alcune sue spiegazioni sono ipotesi. L'esperimento non dice cosa succede in anni di vita normale."
+      },
+      "fonti": [
+        {"titolo": "World Cancer Research Fund: recensione di Ultra-Processed People", "url": "https://www.wcrf.org/about-us/news-and-blogs/healthy-new-you-ultra-processed-people-why-do-we-all-eat-stuff-that-isnt-food-and-why-cant-we-stop-review"},
+        {"titolo": "EurekAlert, comunicato NIH sullo studio di Hall", "url": "https://www.eurekalert.org/news-releases/511963"}
+      ]
+    }
+  ]
+}

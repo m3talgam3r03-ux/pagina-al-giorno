@@ -1,0 +1,52 @@
+{
+  "area": {
+    "id": "business",
+    "nome": "Business e soldi"
+  },
+  "skills": [
+    {
+      "id": "negoziazione",
+      "nome": "Negoziazione",
+      "descrizione": "Raggiungere accordi migliori senza rompere i rapporti"
+    }
+  ],
+  "pagine": [
+    {
+      "id": "business-negoziazione-4",
+      "skill": "negoziazione",
+      "livello": 2,
+      "titolo": "Indaga prima di tirare sul prezzo",
+      "libro": {
+        "titolo": "Negotiation Genius",
+        "autore": "Deepak Malhotra e Max H. Bazerman",
+        "anno": 2007
+      },
+      "paragrafi": [
+        "La bravura al tavolo sembra un talento: la battuta pronta, il sangue freddo. Deepak Malhotra e Max Bazerman sostengono invece che molto dipenda da cose che si possono preparare e imparare. La prima è sapere dove ti trovi prima di aprire bocca.",
+        "Parti dalla tua alternativa migliore, cioè che cosa farai se la trattativa salta. Non quella che speri, quella reale. Da lì ricavi la soglia di uscita: il punto oltre il quale ti conviene dire no. Poi fai lo stesso esercizio dalla parte dell'altro, stimando la sua alternativa e la sua soglia. Lo spazio tra le due soglie è la zona in cui un accordo è possibile. Se non esiste, nessuna tecnica ti salverà.",
+        "Le stime sull'altro saranno incerte, e qui entra l'indagine. Quasi nessuno ti dice qual è il suo limite, ma molti rispondono a domande indirette: come sta andando il lavoro, quando serve la consegna, che cosa è andato storto con il fornitore precedente, chi altro deve approvare. Per ottenere qualcosa conviene anche offrire qualcosa, condividendo alcune tue priorità senza rivelare la soglia.",
+        "Chi deve fare la prima offerta? Dipende da quanto sai. Se hai un'idea solida del limite dell'altro, aprire per primo ti permette di fissare il punto di riferimento da cui partirà la discussione. Se sei molto incerto, è più prudente ascoltare. E quando ricevi una cifra estrema, non commentarla a lungo: più ne parli, più pesa. Rispondi con la tua proposta o riporta il discorso sui criteri.",
+        "Infine, non trattare un tema alla volta. Se c'è solo il prezzo, quello che guadagni lo perde l'altro. Se sul tavolo ci sono prezzo, tempi, garanzie e durata, è probabile che non diate lo stesso peso alle stesse cose, e puoi cedere dove ti costa poco per ottenere dove ti vale molto. Per questo conviene proporre pacchetti completi. Presentarne più di uno insieme, ciascuno per te accettabile allo stesso modo, aiuta anche a capire le priorità di chi non le vuole dichiarare: guarda quale commenta per primo e che cosa prova a modificare. Nessuno di questi passi garantisce un accordo, ma tutti riducono la probabilità di arrivare al tavolo impreparato e di accettare, per fretta, qualcosa che non conviene."
+      ],
+      "azione": "Per la prossima trattativa scrivi la tua alternativa, la tua soglia di uscita e tre domande indirette da fare all'altra parte.",
+      "approfondimento": {
+        "paragrafi": [
+          "Esempio. Devi rinnovare l'affitto di un piccolo ufficio. La tua alternativa è un altro locale che hai visto, con il costo del trasloco incluso. Prima di parlare del canone chiedi da quanto tempo ha locali vuoti, che cosa gli ha dato problemi con altri inquilini, se gli interessa un impegno lungo. Se teme soprattutto il locale sfitto, puoi proporre due pacchetti: canone più basso con tre anni garantiti, oppure canone invariato con lavori a carico suo e durata breve. La risposta ti dice che cosa per lui conta.",
+          "Attenzione a due errori. Il primo è confondere la soglia con l'obiettivo: la soglia ti protegge, l'obiettivo ti spinge. Il secondo è presentare pacchetti che in realtà non accetteresti: se l'altro ne sceglie uno e ti tiri indietro, la fiducia finisce lì.",
+          "Esercizio di 7 giorni. Giorno 1: scegli una trattativa vera, anche piccola. Giorno 2: scrivi alternativa e soglia. Giorno 3: cerca un modo concreto per migliorare l'alternativa. Giorno 4: elenca almeno quattro temi oltre al prezzo e ordinali per importanza. Giorno 5: prepara le domande. Giorno 6: componi due pacchetti equivalenti per te. Giorno 7: dopo il colloquio annota quali stime erano sbagliate."
+        ],
+        "domande": [
+          "Qual è la tua alternativa reale, non quella che ti piace immaginare?",
+          "Quale concessione ti costa poco ma può valere molto per l'altro?"
+        ],
+        "limiti": "Il metodo presuppone interessi ragionevolmente calcolabili e almeno un po' di informazione reciproca. Se c'è un solo tema, o l'altro mente sistematicamente, lo spazio per creare valore è ridotto. La scelta sulla prima offerta non ha una regola valida sempre: ancorare da una stima sbagliata può farti chiedere troppo poco o far saltare il dialogo. Pesano anche rapporti di forza, cultura e legami personali."
+      },
+      "fonti": [
+        {
+          "titolo": "Shortform, panoramica di Negotiation Genius",
+          "url": "https://www.shortform.com/blog/?p=109069"
+        }
+      ]
+    }
+  ]
+}

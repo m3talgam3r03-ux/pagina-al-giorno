@@ -1,0 +1,14 @@
+{"schemi": [{
+  "id": "salute-longevita-4",
+  "mappa": {"centro": "Invecchiare bene", "rami": [
+    {"nome": "Salute", "punti": ["Meno malattie e rischi", "Controlli consigliati dal medico"]},
+    {"nome": "Funzioni", "punti": ["Corpo che si muove", "Mente allenata"]},
+    {"nome": "Coinvolgimento", "punti": ["Relazioni che contano", "Attività con uno scopo"]},
+    {"nome": "Limiti", "punti": ["Non è un voto", "Contano anche soldi e contesto"]}
+  ]},
+  "grafico": {"tipo": "passi", "titolo": "Le tre parti, in ordine", "voci": [
+    {"etichetta": "Evitare malattie e rischi"},
+    {"etichetta": "Mantenere corpo e mente"},
+    {"etichetta": "Restare coinvolti nella vita"}
+  ], "dal_testo": "Evitare le malattie, e i fattori di rischio che le preparano, rende possibile mantenere le funzioni del corpo e della mente."}
+}]}

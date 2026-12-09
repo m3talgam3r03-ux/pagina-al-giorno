@@ -1,0 +1,32 @@
+{"schemi": [
+{"id": "business-finanza-personale-1",
+ "mappa": {"centro": "Poche regole semplici", "rami": [
+  {"nome": "Risparmia", "punti": ["Dal 10 al 20 per cento", "Bonifico automatico allo stipendio"]},
+  {"nome": "Debiti", "punti": ["Paga tutta la carta", "Prima il tasso più alto"]},
+  {"nome": "Investi", "punti": ["Fondi molto vari", "Costi bassi", "Controlla il fondo pensione"]},
+  {"nome": "Proteggiti", "punti": ["Assicura i danni gravi", "Casa solo quando sei pronto"]}
+ ]},
+ "grafico": {"tipo": "passi", "titolo": "Un ordine ragionevole, in un esempio", "voci": [
+  {"etichetta": "Bonifico automatico"}, {"etichetta": "Piccola scorta per imprevisti"}, {"etichetta": "Chiudi il debito della carta"}, {"etichetta": "Leggi i costi del fondo"}],
+  "dal_testo": "L'ordine ragionevole: bonifico automatico, anche di 100 euro; una piccola scorta per gli imprevisti"}},
+{"id": "business-finanza-personale-2",
+ "mappa": {"centro": "Risparmiare o investire", "rami": [
+  {"nome": "Il test", "punti": ["Quanto risparmi in un anno", "Quanto rende ciò che hai", "Segui il numero più grande"]},
+  {"nome": "Risparmio", "punti": ["Risparmia quello che puoi", "Metà degli aumenti al futuro"]},
+  {"nome": "Investire", "punti": ["Compra con regolarità", "Non aspettare i ribassi"]},
+  {"nome": "Tempo", "punti": ["Soldi entro tre anni: al sicuro", "Le azioni possono cadere molto"]}
+ ]},
+ "grafico": {"tipo": "barre", "titolo": "Esempio: cosa pesa di più in un anno", "unita": "euro", "voci": [
+  {"etichetta": "Risparmio", "valore": 6000}, {"etichetta": "Rendimento", "valore": 250}],
+  "dal_testo": "Se puoi mettere da parte 6.000 euro e hai 5.000 euro investiti, un rendimento ipotetico del 5 per cento vale 250 euro"}},
+{"id": "business-finanza-personale-3",
+ "mappa": {"centro": "Quanto rischiare", "rami": [
+  {"nome": "La dose", "punti": ["Puntare troppo ti elimina", "Puntare pochissimo spreca il vantaggio"]},
+  {"nome": "Perdite", "punti": ["Perdere fa più male che vincere", "Pensa alle perdite in euro"]},
+  {"nome": "Spesa", "punti": ["Cifra fissa: può finire tutto", "Percentuale: a volte devi tagliare"]},
+  {"nome": "Non concentrare", "punti": ["Non tutto in una azienda", "Stipendio e risparmi cadono insieme"]}
+ ]},
+ "grafico": {"tipo": "barre", "titolo": "Quota a rischio nei tre esempi (premio = guadagno extra atteso)", "unita": "%", "voci": [
+  {"etichetta": "Premio 1%", "valore": 12}, {"etichetta": "Premio 3%", "valore": 37}, {"etichetta": "Premio 5%", "valore": 62}],
+  "dal_testo": "prova tre scenari, per esempio 1, 3 e 5 per cento di premio. Con gli altri numeri invariati ottieni circa 12, 37 e 62 per cento."}}
+]}

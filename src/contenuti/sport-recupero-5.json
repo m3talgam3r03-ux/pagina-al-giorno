@@ -1,0 +1,36 @@
+{
+  "area": {"id": "sport", "nome": "Sport"},
+  "skills": [{"id": "recupero", "nome": "Recupero", "descrizione": "Riposare in modo che l'allenamento diventi adattamento."}],
+  "pagine": [
+    {
+      "id": "sport-recupero-5",
+      "skill": "recupero",
+      "livello": 3,
+      "titolo": "Controlla il bilancio tra stress e recupero",
+      "libro": {"titolo": "Enhancing Recovery: Preventing Underperformance in Athletes", "autore": "Michael Kellmann (a cura di)", "anno": 2002},
+      "paragrafi": [
+        "Questo libro è un volume collettivo curato da Kellmann, psicologo dello sport, e raccoglie contributi di ricercatori diversi. Il filo comune è dichiarato già dal sottotitolo: evitare che un atleta renda meno di quanto potrebbe. I temi indicati dalle schede bibliografiche sono recupero e rigenerazione, fatica ed esaurimento, calo di prestazione, sovrallenamento, carico, periodizzazione, aspetti psicologici e medicina dello sport.",
+        "L'idea di fondo, che il curatore ha poi ripreso in articoli successivi, è un bilancio. Da una parte c'è tutto ciò che ti sollecita: allenamento, gara, ma anche studio, lavoro, relazioni, viaggi. Dall'altra c'è ciò che ti ripristina: sonno, pasti, pause, tempo con gli amici, svago. Quando lo stress supera a lungo il recupero, si parla di recupero insufficiente, che nel modello è un possibile antecedente del sovrallenamento.",
+        "Il punto che il libro fa pesare è che stress e recupero non sono solo fisici. Un atleta può avere un carico di allenamento moderato e essere comunque logorato da esami, turni o tensioni in famiglia. Ridurre soltanto i chilometri sarebbe curare il sintomo sbagliato. Per questo sono stati sviluppati questionari, come il RESTQ-Sport, che chiedono a chi risponde di stress e recupero vissuti nei tre giorni e nelle tre notti precedenti.",
+        "Monitorare quindi significa raccogliere pochi dati soggettivi, sempre uguali, a intervalli regolari. Un singolo giorno storto non dice nulla; contano la direzione nel tempo e il confronto con il tuo livello abituale. Il vantaggio è accorgersi della deriva mentre basta ancora un aggiustamento piccolo: un giorno in più leggero, una sera libera, una gara saltata.",
+        "Lo scopo, in definitiva, non è evitare lo sforzo, ma tenere dentro il sistema la possibilità di sostenerlo. Un atleta che sa leggere il proprio bilancio decide meglio quando insistere e quando ritirarsi, e lo fa in anticipo, non dopo che la prestazione è già crollata."
+      ],
+      "azione": "Ogni sera, per una settimana, dai un voto da 1 a 5 a stress totale della giornata e a recupero (sonno, pasti, pause), e scrivi i due numeri accanto al carico di allenamento.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il meccanismo è un confronto tra due curve. Se lo stress sale e il recupero resta, o scende, la distanza tra le due si allarga: è il segnale da cercare. Importa la tendenza di più giorni, perché i numeri singoli oscillano per mille motivi.",
+          "Esempio. Una nuotatrice universitaria ha stesso carico per tre settimane. Nella terza ci sono gli esami: lo stress da 2 passa a 4, il sonno scende e il recupero a 2. Il suo allenatore, vedendo i numeri, non aumenta il lavoro previsto e sposta una seduta dura, e lei si accorda con una sera di pausa. Nel diario compaiono le tre grandezze insieme, non solo la fatica fisica.",
+          "Esercizio di 7 giorni: usa la scheda serale dell'azione, ma aggiungi una riga con una cosa che ti ha ripristinato davvero e una che ti ha consumato. A fine settimana disegna le due serie su un foglio e guarda se si allontanano. Per la settimana successiva scegli una sola modifica nel recupero e una nello stress controllabile. Se stanchezza persistente, calo di prestazione, sonno disturbato, umore basso, infezioni ripetute o dolori non migliorano con il riposo, rivolgiti a un medico: non vanno gestiti con un diario."
+        ],
+        "domande": [
+          "Quali fonti di stress fuori dallo sport non entrano mai nel tuo conteggio del carico?",
+          "Che cosa ti ripristina davvero, e quante volte lo hai programmato la settimana scorsa?"
+        ],
+        "limiti": "È un volume di inizio anni Duemila, curato da un singolo studioso e basato sullo stato delle conoscenze di allora; per questa pagina ho letto soltanto la scheda bibliografica del libro e altri materiali sul tema, non i capitoli. I questionari sono soggettivi, dipendono da come ci si descrive e non sostituiscono una valutazione medica. Il confine tra affaticamento passeggero e sovrallenamento resta difficile da definire e non esiste un singolo indicatore affidabile per tutti."
+      },
+      "fonti": [
+        {"titolo": "BISp: Enhancing Recovery, scheda bibliografica", "url": "https://www.bisp-surf.de/Record/PU201202001202/Solr"}
+      ]
+    }
+  ]
+}

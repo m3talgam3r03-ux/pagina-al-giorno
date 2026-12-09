@@ -1,0 +1,9 @@
+{"schemi": [{
+  "id": "salute-alimentazione-4",
+  "mappa": {"centro": "Cervello e appetito", "rami": [
+    {"nome": "Ricompensa", "punti": ["Cibi intensi si fanno cercare", "Se sono pronti, li prendi"]},
+    {"nome": "Sazietà", "punti": ["Volume, fibre e proteine saziano", "Tanta varietà riaccende l'appetito"]},
+    {"nome": "Ambiente", "punti": ["Togli dalla vista le tentazioni", "Tieni pronti cibi semplici"]},
+    {"nome": "Chiedi aiuto", "punti": ["Disturbi alimentari o malattie", "Peso che cambia senza motivo"]}
+  ]}
+}]}

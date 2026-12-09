@@ -1,0 +1,176 @@
+{
+ "schemi": [
+  {
+   "id": "sport-mentalita-atleta-1",
+   "mappa": {
+    "centro": "Osserva, non giudicare",
+    "rami": [
+     {
+      "nome": "Il problema",
+      "punti": [
+       "Una voce ordina e giudica",
+       "Il corpo diventa teso"
+      ]
+     },
+     {
+      "nome": "Cosa fare",
+      "punti": [
+       "Descrivi il fatto, non te",
+       "Guarda una cosa per volta"
+      ]
+     },
+     {
+      "nome": "Esercizio",
+      "punti": [
+       "Di' rimbalzo e colpo",
+       "Oppure ascolta il respiro"
+      ]
+     },
+     {
+      "nome": "Limiti",
+      "punti": [
+       "È un'immagine, non scienza provata",
+       "Se impari, servono anche istruzioni",
+       "Ansia forte: parla con uno psicologo"
+      ]
+     }
+    ]
+   },
+   "grafico": {
+    "tipo": "passi",
+    "titolo": "Allena lo sguardo",
+    "voci": [
+     {
+      "etichetta": "Scegli una sola cosa"
+     },
+     {
+      "etichetta": "10 tiri: guarda dove arriva"
+     },
+     {
+      "etichetta": "10 tiri: senti il tuo peso"
+     },
+     {
+      "etichetta": "Descrivi, senza correggere subito"
+     }
+    ],
+    "dal_testo": "Per dieci tiri guarda soltanto dove arriva la palla. Per altri dieci senti soltanto dove si trova il tuo peso. Non correggere subito: descrivi."
+   }
+  },
+  {
+   "id": "sport-mentalita-atleta-2",
+   "mappa": {
+    "centro": "Ritrova la concentrazione",
+    "rami": [
+     {
+      "nome": "Quando rendi",
+      "punti": [
+       "Cosa guardi quando va bene?",
+       "Scegli poche parole guida"
+      ]
+     },
+     {
+      "nome": "Quando ti distrai",
+      "punti": [
+       "Decidi prima cosa fare",
+       "Pensa alla prossima azione"
+      ]
+     },
+     {
+      "nome": "Allenalo",
+      "punti": [
+       "Prova con piccole distrazioni",
+       "Cambia una cosa per volta"
+      ]
+     },
+     {
+      "nome": "Limiti",
+      "punti": [
+       "Provalo su di te",
+       "Ansia o panico: chiedi aiuto professionale",
+       "Umore basso: chiedi aiuto professionale"
+      ]
+     }
+    ]
+   },
+   "grafico": {
+    "tipo": "passi",
+    "titolo": "Le quattro colonne",
+    "voci": [
+     {
+      "etichetta": "Cosa ti distrae"
+     },
+     {
+      "etichetta": "Come reagisci di solito"
+     },
+     {
+      "etichetta": "Come vorresti reagire"
+     },
+     {
+      "etichetta": "Le parole che ti aiutano"
+     }
+    ],
+    "dal_testo": "Nella prima elenca le situazioni che ti fanno uscire"
+   }
+  },
+  {
+   "id": "sport-mentalita-atleta-3",
+   "mappa": {
+    "centro": "Allenati alla pressione",
+    "rami": [
+     {
+      "nome": "Il blocco",
+      "punti": [
+       "La posta è alta",
+       "Controlli troppo ogni movimento",
+       "Le preoccupazioni riempiono la testa"
+      ]
+     },
+     {
+      "nome": "Cosa fare",
+      "punti": [
+       "Allenati come in gara",
+       "Routine breve, sempre uguale",
+       "Mai prove nuove in gara"
+      ]
+     },
+     {
+      "nome": "Limiti",
+      "punti": [
+       "Scrivere le paure: prove incerte",
+       "Se impari, guarda i passaggi"
+      ]
+     },
+     {
+      "nome": "Chiedi aiuto",
+      "punti": [
+       "Panico o sonno disturbato a lungo",
+       "Vai da medico o psicologo"
+      ]
+     }
+    ]
+   },
+   "grafico": {
+    "tipo": "passi",
+    "titolo": "Pressione, un gradino alla volta",
+    "voci": [
+     {
+      "etichetta": "Crea la tua routine"
+     },
+     {
+      "etichetta": "Ripetila senza pressione"
+     },
+     {
+      "etichetta": "Accendi la videocamera"
+     },
+     {
+      "etichetta": "Aggiungi uno spettatore"
+     },
+     {
+      "etichetta": "Un solo tentativo che conta"
+     }
+    ],
+    "dal_testo": "Il quinto aggiungi la videocamera, il sesto uno spettatore, il settimo un tentativo unico con risultato registrato."
+   }
+  }
+ ]
+}

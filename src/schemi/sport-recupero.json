@@ -1,0 +1,173 @@
+{
+ "schemi": [
+  {
+   "id": "sport-recupero-1",
+   "mappa": {
+    "centro": "Prima il riposo",
+    "rami": [
+     {
+      "nome": "Cosa conta",
+      "punti": [
+       "Dormire bene",
+       "Mangiare abbastanza",
+       "Bere quando serve"
+      ]
+     },
+     {
+      "nome": "Ascoltati",
+      "punti": [
+       "Voto a sonno e stanchezza",
+       "Voto a dolori e voglia",
+       "Tanti giorni peggiori: alleggerisci"
+      ]
+     },
+     {
+      "nome": "Gadget",
+      "punti": [
+       "Spesso le prove sono deboli",
+       "Non sostituiscono il sonno"
+      ]
+     },
+     {
+      "nome": "Dal medico",
+      "punti": [
+       "Stanchezza, cali o dolore lunghi",
+       "Insonnia o pause nel respiro",
+       "Ciclo alterato o peso che cala"
+      ]
+     }
+    ]
+   },
+   "grafico": {
+    "tipo": "passi",
+    "titolo": "Tre domande su ogni metodo",
+    "voci": [
+     {
+      "etichetta": "Che problema risolve?"
+     },
+     {
+      "etichetta": "Che prove ci sono?"
+     },
+     {
+      "etichetta": "Quanto costa in soldi e tempo?"
+     }
+    ],
+    "dal_testo": "Davanti a un nuovo metodo usa tre domande."
+   }
+  },
+  {
+   "id": "sport-recupero-2",
+   "mappa": {
+    "centro": "Sforzo più riposo",
+    "rami": [
+     {
+      "nome": "Sforzo",
+      "punti": [
+       "Un poco oltre il comodo",
+       "Con piena attenzione, per poco"
+      ]
+     },
+     {
+      "nome": "Riposo",
+      "punti": [
+       "Soprattutto sonno",
+       "Pause senza telefono",
+       "Segnalo sul calendario"
+      ]
+     },
+     {
+      "nome": "Alterna",
+      "punti": [
+       "Giorni duri e giorni leggeri",
+       "A volte una settimana più leggera"
+      ]
+     },
+     {
+      "nome": "Attenzione",
+      "punti": [
+       "La formula non dice le dosi",
+       "Energia che non torna: medico"
+      ]
+     }
+    ]
+   },
+   "grafico": {
+    "tipo": "barre",
+    "titolo": "Esempio di una settimana",
+    "unita": "giorni",
+    "voci": [
+     {
+      "etichetta": "Duri",
+      "valore": 2
+     },
+     {
+      "etichetta": "Leggeri",
+      "valore": 3
+     },
+     {
+      "etichetta": "Liberi",
+      "valore": 2
+     }
+    ],
+    "dal_testo": "martedì e venerdì impegnativi, lunedì e giovedì tecnica leggera, domenica un'uscita tranquilla, mercoledì e sabato liberi"
+   }
+  },
+  {
+   "id": "sport-recupero-3",
+   "mappa": {
+    "centro": "Recupero secondo lo scopo",
+    "rami": [
+     {
+      "nome": "Costruzione",
+      "punti": [
+       "Sonno, cibo, carichi ben divisi",
+       "Freddo dopo i pesi: può frenare",
+       "Lo studio sul freddo è piccolo"
+      ]
+     },
+     {
+      "nome": "Gara",
+      "punti": [
+       "Conta essere pronti domani",
+       "Usa solo cose già provate"
+      ]
+     },
+     {
+      "nome": "Controlla",
+      "punti": [
+       "Un test breve, sempre uguale",
+       "Sonno, dolore, fatica"
+      ]
+     },
+     {
+      "nome": "Attenzione",
+      "punti": [
+       "Problemi di cuore, pressione, circolazione",
+       "Allora: medico prima del freddo",
+       "Fatica o cali lunghi: medico"
+      ]
+     }
+    ]
+   },
+   "grafico": {
+    "tipo": "passi",
+    "titolo": "Come scegliere",
+    "voci": [
+     {
+      "etichetta": "Sei in costruzione o in gara?"
+     },
+     {
+      "etichetta": "Quale fatica ti limita?"
+     },
+     {
+      "etichetta": "Scegli una sola strategia"
+     },
+     {
+      "etichetta": "Controlla come va"
+     }
+    ],
+    "dal_testo": "Scrivi se sei in un periodo di costruzione o di gara, qual è la fatica che ti limita di più e una sola strategia coerente con le due risposte."
+   }
+  }
+ ]
+}

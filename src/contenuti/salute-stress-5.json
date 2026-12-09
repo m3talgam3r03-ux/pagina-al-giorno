@@ -1,0 +1,37 @@
+{
+  "area": {"id": "salute", "nome": "Salute"},
+  "skills": [{"id": "stress", "nome": "Stress", "descrizione": "Capire la risposta allo stress e abbassarne il peso quando dura."}],
+  "pagine": [
+    {
+      "id": "salute-stress-5",
+      "skill": "stress",
+      "livello": 3,
+      "titolo": "Il conto dello stress: quando l'adattamento si logora",
+      "libro": {"titolo": "The End of Stress As We Know It", "autore": "Bruce McEwen", "anno": 2002},
+      "paragrafi": [
+        "Bruce McEwen, neuroscienziato che ha studiato gli effetti degli ormoni dello stress sul cervello, ha proposto di guardare oltre la parola stress, usata ormai per tutto. Il suo punto di partenza è che il corpo resta in equilibrio proprio cambiando. Alzarti dal letto, salire le scale, discutere o correre per un treno richiedono aggiustamenti: cortisolo, adrenalina, sistema immunitario e metabolismo si regolano per farti affrontare la situazione.",
+        "Questo processo si chiama allostasi, cioè stabilità ottenuta attraverso il cambiamento. Funziona bene quando la risposta si accende in modo coordinato e si spegne quando non serve più. La stessa reazione che ti protegge può però costare cara se resta accesa, si ripete di continuo o si regola male.",
+        "McEwen chiama quel costo carico allostatico: l'usura che si accumula in settimane e mesi. Pensa a un motore tenuto su di giri anche al semaforo. Possono comparire segni come pressione alta o grasso che si accumula sull'addome. Quando il carico diventa eccessivo, in situazioni pesanti e senza risorse o sostegno, può contribuire a malattie come quelle delle arterie, il diabete o la depressione.",
+        "L'idea utile è che nel conto non entrano solo le preoccupazioni. Pesano il sonno scarso, i turni, il fumo, l'alcol, la sedentarietà, la solitudine, il rumore, i conflitti in casa, la precarietà. Alcune cose dipendono da te, altre no, e confonderle porta a sentirsi in colpa per problemi che richiedono soldi, diritti o aiuto di altri.",
+        "In pratica non devi cercare una vita senza stress. Cerca di proteggere i momenti in cui il sistema si spegne e di togliere pesi dove puoi: orari di sonno più regolari, movimento, relazioni su cui contare, una pratica di attenzione o meditazione se ti si adatta.",
+        "Se hai pressione o glicemia alte, disturbi del sonno persistenti, umore basso per settimane o sintomi fisici nuovi, vai dal medico: attribuire tutto allo stress può far perdere una causa da curare. Per dolore al petto o difficoltà a respirare chiama subito il 112."
+      ],
+      "azione": "Fai oggi due elenchi dei tuoi carichi: quelli su cui puoi agire da solo e quelli per cui ti serve qualcuno. Scegli un primo passo per ciascuno.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il livello avanzato sta nel distinguere tre cose. Una risposta breve a una sfida, che poi rientra. Un periodo duro ma reggibile, perché hai risorse e qualcuno accanto. Una situazione che dura, che non controlli e in cui sei solo. Lo stesso evento può cadere in una casella o nell'altra a seconda di recupero e sostegno, quindi si può intervenire anche quando la causa resta.",
+          "Esempio. Nadia assiste un genitore e lavora. Non può togliere il problema. Individua però ciò che aggiunge carico: sveglie ogni notte diverse, pasti saltati, nessuno da chiamare. Chiede a un fratello due serate fisse, domanda al medico quali servizi di assistenza esistono e si riserva una camminata nei giorni coperti.",
+          "Esercizio di 7 giorni. Ogni sera segna da 0 a 10 la tensione e se durante il giorno hai avuto un momento di vero stacco. Dal terzo giorno proteggi uno stacco di quindici minuti a orario fisso. Il settimo guarda quali giorni sono stati più leggeri e che cosa li distingueva."
+        ],
+        "domande": [
+          "Quale parte della tua giornata dovrebbe spegnere l'allarme e invece lo tiene acceso?",
+          "Quale peso stai trattando come colpa tua anche se richiede un aiuto esterno?"
+        ],
+        "limiti": "Il carico allostatico è un quadro utile ma difficile da misurare: gli studi combinano indicatori diversi e non esiste un esame unico che dica a che punto sei. Molti dati sui meccanismi vengono da animali, e già una recensione dell'epoca giudicava in buona parte aneddotiche le prove umane portate dal libro. Il testo è del 2002. Le associazioni con le malattie non dicono quanto pesi lo stress nel tuo caso, e meditazione o movimento non compensano condizioni di vita dannose."
+      },
+      "fonti": [
+        {"titolo": "Society for Endocrinology, The Endocrinologist: The end of stress as we know it", "url": "https://www.endocrinology.org/endocrinologist/130-winter18/features/the-end-of-stress-as-we-know-it/"}
+      ]
+    }
+  ]
+}

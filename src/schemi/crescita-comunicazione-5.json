@@ -1,0 +1,17 @@
+{"schemi": [
+  {
+    "id": "crescita-comunicazione-5",
+    "mappa": {"centro": "Uscire dal litigio", "rami": [
+      {"nome": "Segnali", "punti": ["Noi contro loro", "Stesse scene ripetute"]},
+      {"nome": "Cosa accende", "punti": ["Umiliazione", "Due soli campi", "Chi ci guadagna"]},
+      {"nome": "Sotto", "punti": ["Una storia non detta", "Paura o voglia di appartenere"]},
+      {"nome": "Mosse", "punti": ["Riassumi e verifica", "Aggiungi sfumature", "Cambia prima il tuo comportamento"]}
+    ]},
+    "grafico": {"tipo": "passi", "titolo": "Ascoltare fino a capirsi", "voci": [
+      {"etichetta": "Ascolta"},
+      {"etichetta": "Riassumi ciò che conta per l'altro"},
+      {"etichetta": "Chiedi se hai capito"},
+      {"etichetta": "Correggi e riprova"}
+    ], "dal_testo": "Ascolti, riassumi con parole tue la cosa che conta per l'altro, non per te, chiedi se hai capito bene e, se ti corregge, riprovi."}
+  }
+]}

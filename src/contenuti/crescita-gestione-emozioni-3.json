@@ -1,0 +1,56 @@
+{
+  "area": {
+    "id": "crescita",
+    "nome": "Crescita personale"
+  },
+  "skills": [
+    {
+      "id": "gestione-emozioni",
+      "nome": "Gestione delle emozioni",
+      "descrizione": "Riconoscere quello che provi e scegliere come rispondere"
+    }
+  ],
+  "pagine": [
+    {
+      "id": "crescita-gestione-emozioni-3",
+      "skill": "gestione-emozioni",
+      "livello": 3,
+      "titolo": "Intervieni su come il cervello costruisce l'emozione",
+      "libro": {
+        "titolo": "How Emotions Are Made",
+        "autore": "Lisa Feldman Barrett",
+        "anno": 2017
+      },
+      "paragrafi": [
+        "L'idea comune è che le emozioni siano circuiti incorporati: succede qualcosa, parte la paura, tu al massimo la freni. La neuroscienziata Lisa Feldman Barrett propone un quadro diverso. Il cervello non aspetta gli eventi, li anticipa. Combina le sensazioni del corpo con ciò che ha imparato in passato e con il contesto, e da questa previsione costruisce quello che chiami ansia, orgoglio o fastidio. L'emozione resta reale, ma ha ingredienti su cui puoi agire.",
+        "Sotto c'è un lavoro di contabilità che lei chiama bilancio del corpo. Il cervello amministra risorse come acqua, sale, zuccheri, ossigeno e ormoni, cercando di prevederne il bisogno. Lo stato di quel bilancio colora come ti senti. Un malumore alle sette di sera può nascere da sonno scarso e pasto saltato, e la testa gli trova subito un responsabile: il tono di un messaggio, il disordine in cucina.",
+        "Ne segue una prima mossa. Davanti a una sensazione forte, chiediti se ha una causa fisica: hai dormito, mangiato, ti sei mosso, stai male? Curare sonno, cibo e movimento non è un contorno della gestione emotiva, ne è la base. Nessuna di queste verifiche cancella un problema vero, però cambia la dimensione con cui ti appare.",
+        "La seconda mossa è la finezza. Se per te esistono solo bene e male, il cervello ha pochi stampi per prevedere e poche risposte. Se distingui scoraggiato, deluso, malinconico e sconfitto, ognuno suggerisce un'azione diversa. Barrett chiama questa capacità granularità emotiva e ritiene che si possa coltivare: impara parole nuove, anche da altre lingue, esponiti a esperienze diverse, leggi e guarda storie con personaggi in situazioni che non conosci. Non serve un dizionario intero: bastano poche distinzioni che usi davvero.",
+        "La terza è ricategorizzare. Cuore veloce e stomaco chiuso prima di parlare in pubblico possono essere letti come panico oppure come il corpo che si prepara. Non devi fingere calma: dai alle stesse sensazioni un significato che permette di agire. Chiediti anche se sei davvero in pericolo o se a essere minacciata è l'immagine che gli altri hanno di te. Sono due situazioni diverse, anche quando il batticuore è identico. Il momento migliore per esercitarti è con agitazioni piccole, come una telefonata o una domanda in riunione, così avrai il gesto pronto quando la posta si alza."
+      ],
+      "azione": "Alla prossima ondata di malumore controlla nell'ordine sonno, cibo, movimento e salute, poi scegli tre parole diverse per lo stato e tieni la più esatta.",
+      "approfondimento": {
+        "paragrafi": [
+          "Un esempio. Prima di un esame senti il petto stretto. Versione povera: ho l'ansia, andrà male. Versione fine: ho energia alta, un po' di timore per la domanda di statistica e anche voglia di dimostrare cosa so. Il timore ha un'azione (ripassare un punto), la voglia ne ha un'altra (iniziare dagli esercizi che padroneggi). Con una sola etichetta avresti avuto una sola risposta, di solito rimandare.",
+          "Un articolo che presenta le idee di Barrett riporta uno studio sulla paura dei ragni in cui descrivere con precisione ciò che si provava ha aiutato più di reinterpretare o distrarsi, anche a distanza di una settimana. È un indizio interessante, non una regola per ogni emozione.",
+          "Esercizio di 7 giorni. Giorno 1: raccogli dieci parole emotive che non usi mai e scrivi una situazione per ciascuna. Giorni 2-5: due volte al giorno descrivi sensazione fisica, contesto e due possibili significati. Giorno 6: affronta un piccolo momento di agitazione chiamandolo preparazione e osserva che cosa riesci a fare. Giorno 7: confronta gli appunti con ore di sonno e pasti. Non cercare la parola perfetta: basta che sia più utile di quella di partenza."
+        ],
+        "domande": [
+          "Quale conflitto recente era forse stanchezza con un bersaglio?",
+          "Quali emozioni diverse stai chiamando tutte stress?"
+        ],
+        "limiti": "La teoria delle emozioni costruite è influente ma discussa. Altri ricercatori sostengono che alcune emozioni abbiano una base innata e schemi almeno in parte riconoscibili, e un recensore giudica le critiche del libro alla visione tradizionale più nette di quanto le prove consentano. Ricategorizzare non vale davanti a un pericolo reale. Sintomi fisici intensi o nuovi, come dolore al petto o fiato corto, vanno valutati da un medico, non reinterpretati."
+      },
+      "fonti": [
+        {
+          "titolo": "TED Ideas, due tecniche di Lisa Feldman Barrett",
+          "url": "https://www.ted.com/ideas/try-these-two-smart-techniques-to-help-you-master-your-emotions/"
+        },
+        {
+          "titolo": "Greater Good, recensione critica di How Emotions Are Made",
+          "url": "https://greatergood.berkeley.edu/article/item/are_emotions_born_or_made"
+        }
+      ]
+    }
+  ]
+}

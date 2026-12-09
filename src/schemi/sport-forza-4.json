@@ -1,0 +1,23 @@
+{"schemi": [{
+  "id": "sport-forza-4",
+  "mappa": {
+    "centro": "Parti più leggero",
+    "rami": [
+      {"nome": "Quattro alzate", "punti": ["Squat e stacco da terra", "Panca e spinta sopra testa"]},
+      {"nome": "Massimale ridotto", "punti": ["Circa il novanta per cento", "Tutti i carichi partono lì"]},
+      {"nome": "Avanti piano", "punti": ["Onde di tre settimane", "Piccoli aumenti fissi", "Se serve, abbassa il numero"]},
+      {"nome": "Sicurezza", "punti": ["Mai fino allo sfinimento", "Dolore ripetuto: fatti vedere"]}
+    ]
+  },
+  "grafico": {
+    "tipo": "passi",
+    "titolo": "L'onda di tre settimane",
+    "voci": [
+      {"etichetta": "Tre serie da cinque"},
+      {"etichetta": "Tre serie da tre"},
+      {"etichetta": "Cinque, tre, uno"},
+      {"etichetta": "Scarico, nella versione originale"}
+    ],
+    "dal_testo": "Nella prima fai tre serie da cinque ripetizioni, nella seconda tre serie da tre, nella terza una da cinque, una da tre e una da uno."
+  }
+}]}

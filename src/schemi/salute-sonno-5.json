@@ -1,0 +1,9 @@
+{"schemi": [{
+  "id": "salute-sonno-5",
+  "mappa": {"centro": "Sonno e memoria", "rami": [
+    {"nome": "Ripasso notturno", "punti": ["Il cervello riattiva l'esperienza", "Le abilità si consolidano"]},
+    {"nome": "Pulizia", "punti": ["Alcune connessioni si ridimensionano", "Resta spazio per domani"]},
+    {"nome": "Emozioni", "punti": ["Legate alla fase REM", "Studi in disaccordo"]},
+    {"nome": "In pratica", "punti": ["Studia su più giorni", "Non tagliare il sonno"]}
+  ]}
+}]}

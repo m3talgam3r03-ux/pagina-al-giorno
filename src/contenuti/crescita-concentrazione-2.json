@@ -1,0 +1,56 @@
+{
+  "area": {
+    "id": "crescita",
+    "nome": "Crescita personale"
+  },
+  "skills": [
+    {
+      "id": "concentrazione",
+      "nome": "Concentrazione",
+      "descrizione": "Tenere l'attenzione su ciò che conta e recuperarla quando scappa"
+    }
+  ],
+  "pagine": [
+    {
+      "id": "crescita-concentrazione-2",
+      "skill": "concentrazione",
+      "livello": 2,
+      "titolo": "Gestisci il ritmo dell'attenzione, non solo i blocchi",
+      "libro": {
+        "titolo": "Attention Span",
+        "autore": "Gloria Mark",
+        "anno": 2023
+      },
+      "paragrafi": [
+        "Gloria Mark, informatica dell'Università della California a Irvine, osserva da vent'anni come le persone usano gli schermi mentre lavorano. Il tempo medio passato su una schermata prima di cambiare era di circa due minuti e mezzo nel 2003, di circa 75 secondi nel 2012 e di circa 47 secondi nelle rilevazioni più recenti. La colpa non è tutta delle notifiche: ti interrompi da solo più o meno con la stessa frequenza con cui ti interrompono gli altri.",
+        "Ogni salto costa. Devi riorientarti e una parte dell'attenzione resta su ciò che hai lasciato. Quando abbandoni un progetto a metà, in media passano circa 25 minuti prima che tu ci torni, spesso dopo aver toccato altro. A fine giornata puoi essere esausto senza avere chiuso nulla di importante.",
+        "La risposta di Mark però non è restare concentrati sempre: è irrealistico. L'attenzione ha stati diversi. C'è quella focalizzata, impegnata e faticosa. C'è quella meccanica, in cui sei preso da qualcosa che non ti chiede sforzo, come un giochino. Poi ci sono la noia e la frustrazione, quando ti arrabatti su un problema senza avanzare. Le risorse sono limitate, e nelle sue osservazioni la concentrazione tende a toccare i picchi nella tarda mattinata e di nuovo nel primo pomeriggio. Pretendere il massimo a ogni ora significa consumare le risorse proprio quando ti serviranno.",
+        "Ne derivano due scelte pratiche. Metti il compito più impegnativo nelle tue ore buone e la posta nelle ore fiacche. E concediti pause vere prima di crollare. Anche un'attività semplice può servire a recuperare, se la usi di proposito e hai un gancio per uscirne: un appuntamento, una sveglia, una persona che ti aspetta. Una pausa decisa prima, con un orario di rientro, è molto diversa da una fuga che si allunga senza che tu lo scelga.",
+        "La competenza centrale è accorgerti di ciò che stai facendo mentre lo fai. Quando senti la mano andare verso il telefono, fermati un istante e chiediti che cosa cerchi: un'informazione, sollievo, una scusa. Aggiungi la previsione: immagina come vorresti sentirti stasera e confronta quel quadro con quello che stai per aprire. Non devi vietarti nulla. Devi trasformare un riflesso in una scelta, anche quando la scelta è fare una pausa."
+      ],
+      "azione": "Per le prossime due ore fai un segno su un foglio ogni volta che ti viene da cambiare schermata, scrivendo accanto che cosa cercavi.",
+      "approfondimento": {
+        "paragrafi": [
+          "Esempio concreto: lavori a una relazione e continui ad aprire la chat. Con il foglio scopri che succede soprattutto quando un paragrafo non viene. Non è un bisogno di comunicare, è una via di fuga dalla frustrazione. Il rimedio allora non è soltanto silenziare la chat: scrivi una versione brutta del paragrafo, oppure alzati cinque minuti con una domanda precisa in testa.",
+          "Conta anche la sera. Mark sottolinea il valore del distacco mentale dal lavoro: se continui a controllare messaggi, le risorse non si ricostruiscono bene per il giorno dopo. Il benessere, nella sua impostazione, viene prima della produttività perché la rende sostenibile.",
+          "Esercizio di 7 giorni. Giorni 1-2: a metà di ogni ora annota in quale stato sei (focalizzato, meccanico, annoiato, frustrato) e quanta energia hai da 1 a 5. Giorno 3: individua le due fasce migliori. Giorni 4-6: metti lì il lavoro difficile, programma due pause con un orario di rientro e applica il fermo di un istante prima di ogni salto. La sera scegli un'ora oltre la quale non guardi il lavoro. Giorno 7: rileggi le note e fissa il tuo orario tipo."
+        ],
+        "domande": [
+          "Da quale sensazione scappi quando cambi schermata senza motivo?",
+          "Quali sono le tue ore migliori e chi se le sta prendendo?"
+        ],
+        "limiti": "Il dato dei 47 secondi misura il passaggio tra schermate nei contesti studiati: non significa che il cervello non sappia concentrarsi più a lungo, e non ogni cambio è una distrazione, perché molti compiti richiedono più finestre. I campioni sono soprattutto lavoratori d'ufficio e studenti. Le fasce di picco sono medie: le tue possono essere diverse. Se le difficoltà di attenzione sono forti, durano da anni e toccano più ambiti, parlane con un medico."
+      },
+      "fonti": [
+        {
+          "titolo": "University of California, intervista sui risultati di Gloria Mark",
+          "url": "https://www.universityofcalifornia.edu/news/cant-pay-attention-youre-not-alone"
+        },
+        {
+          "titolo": "APA, Speaking of Psychology sulla durata dell'attenzione",
+          "url": "https://www.apa.org/news/podcasts/speaking-of-psychology/attention-spans"
+        }
+      ]
+    }
+  ]
+}

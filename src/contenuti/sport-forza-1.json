@@ -1,0 +1,34 @@
+{
+  "area": {"id": "sport", "nome": "Sport"},
+  "skills": [{"id": "forza", "nome": "Forza", "descrizione": "Diventare più forte con progressione, volume e programmazione."}],
+  "pagine": [
+    {
+      "id": "sport-forza-1",
+      "skill": "forza",
+      "livello": 1,
+      "titolo": "Pochi esercizi, un po' di peso in più ogni volta",
+      "libro": {"titolo": "Starting Strength", "autore": "Mark Rippetoe", "anno": 2005},
+      "paragrafi": [
+        "Se non hai mai seguito un programma con il bilanciere, il tuo vantaggio è enorme: il corpo si adatta così in fretta che puoi chiedergli un po' di più a ogni seduta. Rippetoe costruisce il suo metodo per principianti attorno a questa finestra. Il ragionamento è semplice. Un allenamento è uno stimolo, nei giorni successivi recuperi, e al termine del recupero sei capace di qualcosa che prima non riuscivi a fare. Finché il ciclo si chiude in due o tre giorni, non ti servono schemi complicati.",
+        "Gli esercizi sono pochi e coinvolgono molte articolazioni insieme: squat, panca piana, distensione sopra la testa e stacco da terra. Si lavora circa tre volte a settimana, alternando due sedute. Lo squat c'è sempre, con tre serie da cinque ripetizioni. Panca e distensione si alternano, sempre tre per cinque. Lo stacco si fa con una sola serie da cinque, perché affatica molto e ogni ripetizione parte da fermo.",
+        "La regola di progressione è il cuore di tutto. Se completi le serie previste con una tecnica solida, la volta dopo aggiungi un piccolo carico, spesso tra uno e cinque chili secondo l'esercizio e la persona. Si parte volutamente leggeri, molto sotto il massimo, così hai settimane davanti per imparare il gesto mentre il peso sale. All'inizio i salti possono essere più ampi, poi si accorciano.",
+        "Prima o poi arriva lo stallo: non chiudi le ripetizioni. Controlla nell'ordine il sonno, il cibo, le pause tra le serie e la tecnica. Poi puoi scendere un poco di carico e risalire, oppure usare incrementi più piccoli. Quando un esercizio si blocca più volte nonostante questo, la fase da principiante per quel movimento è finita e serve una programmazione più lenta, per esempio con progressi settimanali.",
+        "La lezione che vale oltre il libro è che la forza si misura. Un quaderno con data, esercizio, carico, serie e ripetizioni ti dice se stai migliorando, senza affidarti alle sensazioni. E ti protegge dall'errore tipico di chi inizia: cambiare scheda ogni due settimane, così che nulla progredisce abbastanza a lungo da poterlo giudicare. Scegli un programma, dagli tempo e leggi i numeri."
+      ],
+      "azione": "Apri un registro e scrivi la tua prossima seduta: squat, un esercizio di spinta e lo stacco, con un carico di partenza che sai muovere con margine e tecnica pulita.",
+      "approfondimento": {
+        "paragrafi": [
+          "Perché cinque ripetizioni? È un compromesso: il carico è abbastanza alto da allenare la forza, e la serie abbastanza breve da permetterti di curare il gesto. Nelle prime settimane gran parte del miglioramento viene dal sistema nervoso, che impara a coordinare i muscoli; la massa muscolare cresce più lentamente.",
+          "Esempio. Lunedì fai squat con 40 chili per tre serie da cinque. Mercoledì metti 42,5, venerdì 45. Sembra poco, ma se tenessi lo stesso passo per un mese saresti già a 70. Non durerà per sempre, ed è proprio per questo che conviene salire piano: i salti piccoli allungano la fase in cui progredisci senza intoppi.",
+          "Esercizio di 7 giorni: programma tre sedute non consecutive. Prima di ogni esercizio fai alcune serie di avvicinamento crescenti. Riprendi con il telefono l'ultima serie di squat, di lato, e controlla tre cose: profondità uguale in ogni ripetizione, piedi interamente a terra, schiena che mantiene la stessa posizione. Aggiungi peso solo se tutte e tre reggono. Al settimo giorno confronta il primo e l'ultimo video. Se puoi, fatti correggere almeno una volta da un istruttore qualificato."
+        ],
+        "domande": [
+          "Stai cambiando programma per noia o perché i numeri dicono che non funziona più?",
+          "Quale dei tre fattori trascuri di più tra sonno, cibo e pause tra le serie?"
+        ],
+        "limiti": "Il metodo è pensato per principianti: la progressione a ogni seduta finisce per forza. La versione base ha pochi esercizi di tirata e poco lavoro su una gamba sola, quindi molti preparatori la integrano. Non ho trovato studi che confrontino questo specifico programma con altri: i principi (sovraccarico graduale, multiarticolari) sono solidi, la scheda esatta non è dimostrata superiore. Se hai problemi di cuore, pressione alta, ernie, dolori articolari o sei incinta, parla con un medico prima di iniziare; fermati in caso di dolore acuto, vertigini o dolore al petto."
+      },
+      "fonti": [{"titolo": "Barbell Logic: Starting Strength Novice Linear Progression", "url": "https://barbell-logic.com/starting-strength-novice-linear-progression/"}]
+    }
+  ]
+}

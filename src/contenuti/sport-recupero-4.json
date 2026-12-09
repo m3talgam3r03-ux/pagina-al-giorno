@@ -1,0 +1,36 @@
+{
+  "area": {"id": "sport", "nome": "Sport"},
+  "skills": [{"id": "recupero", "nome": "Recupero", "descrizione": "Riposare in modo che l'allenamento diventi adattamento."}],
+  "pagine": [
+    {
+      "id": "sport-recupero-4",
+      "skill": "recupero",
+      "livello": 2,
+      "titolo": "Un piano di recupero con basi e verifiche",
+      "libro": {"titolo": "The Athlete's Guide to Recovery", "autore": "Sage Rountree", "anno": 2011},
+      "paragrafi": [
+        "Rountree allena atleti di resistenza e insegna yoga a chi fa sport, e per questo guarda il recupero da due lati: quello tecnico del carico e quello del corpo che deve calmarsi. Il suo libro parte da una premessa semplice. Il recupero non è ciò che avanza dopo l'allenamento, ma una parte del programma, da progettare quanto le sedute.",
+        "Le fondamenta sono tre, e nessuna è una novità: dormire, mangiare in modo adeguato e gestire lo stress. Il libro le tratta come base su cui costruire, prima di qualsiasi tecnica aggiuntiva. Se il sonno è corto e disordinato, un massaggio o un bagno freddo non lo compensano. Chi ha poco tempo dovrebbe quindi spendere le energie qui prima che altrove.",
+        "Sopra le basi compaiono le tecniche di rigenerazione: pratiche tranquille come il massaggio, la meditazione e lo yoga, e anche i dispositivi per il recupero. Il taglio dell'autrice è selettivo: serve distinguere ciò che ha un effetto reale dal rumore commerciale, e capire quando ogni metodo è più adatto. Un metodo scelto bene e usato con regolarità vale più di cinque provati una volta.",
+        "Il libro insiste anche sul misurare. Non esiste un unico numero che dica se sei recuperato: l'atleta impara a osservare il proprio stato con qualche segnale ripetuto, per esempio come dorme, come si sente al risveglio, come reagiscono le gambe. Misurare serve a notare presto una deriva, prima che diventi un problema. Nella descrizione dell'editore si parla anche di che cosa può andare storto quando il recupero è insufficiente.",
+        "Infine vengono i piani di esempio, differenziati per tipo di allenamento e di gara. Non sono ricette universali: mostrano come la stessa persona ha esigenze diverse dopo una seduta facile, dopo una dura e dopo una prova importante. Il piano più utile per te è corto, scritto e verificato dopo due settimane."
+      ],
+      "azione": "Scrivi su un foglio le tue tre basi, sonno, cibo e stress, con un solo comportamento concreto per ciascuna da rispettare nei prossimi sette giorni.",
+      "approfondimento": {
+        "paragrafi": [
+          "La logica è un ordine di priorità. Le pratiche con effetto più grande e più generale vanno prima; le tecniche specifiche, che aiutano in situazioni limitate, vengono dopo. Per questo conviene verificare i fondamentali prima di comprare un dispositivo o iscriverti a un corso.",
+          "Esempio. Una runner dopo una gara dura non fa subito una seduta qualsiasi. Il primo giorno cammina o fa yoga leggero, cena presto, va a letto con il telefono lontano. Il secondo giorno controlla le sensazioni delle gambe e decide se riprendere con una corsa facile. Segna tutto in due righe: non serve altro per riconoscere una tendenza.",
+          "Esercizio di 7 giorni: ogni mattina annota ore dormite, qualità del sonno da 1 a 5, energia da 1 a 5 e dolori. Per i giorni duri decidi prima una pratica di recupero semplice, sempre la stessa. Alla fine cerca che cosa è cambiato dopo i giorni più pesanti. Se le tre misure restano basse per settimane, se perdi peso senza volerlo, se compaiono insonnia, palpitazioni o dolore che non passa, non rimediare da solo con più tecniche: parlane con un medico."
+        ],
+        "domande": [
+          "Quale delle tre basi trascuri di più quando sei molto impegnato?",
+          "Quale tecnica di recupero usi senza sapere se ti serve?"
+        ],
+        "limiti": "Questa pagina si basa sulla descrizione dell'editore del libro e sulle schede del sito di vendita, quindi non descrive capitoli e raccomandazioni in dettaglio. Il libro ha avuto una seconda edizione molto aggiornata, e le prove sulle singole tecniche di recupero cambiano: alcune sono deboli o contrastanti, e vanno lette con cautela. Gli indicatori personali sono soggettivi e possono essere influenzati da lavoro, ciclo, malattie o altro. Non sostituiscono la valutazione di un medico o di un allenatore."
+      },
+      "fonti": [
+        {"titolo": "NetGalley: scheda del libro, seconda edizione", "url": "https://www.netgalley.com/catalog/book/306180"}
+      ]
+    }
+  ]
+}

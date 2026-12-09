@@ -1,0 +1,37 @@
+{
+  "area": {"id": "salute", "nome": "Salute"},
+  "skills": [{"id": "alimentazione", "nome": "Alimentazione", "descrizione": "Comporre pasti sensati e leggere il cibo senza inseguire mode."}],
+  "pagine": [
+    {
+      "id": "salute-alimentazione-3",
+      "skill": "alimentazione",
+      "livello": 3,
+      "titolo": "Ragiona per sostituzioni: la qualità di grassi e carboidrati",
+      "libro": {"titolo": "Eat, Drink, and Be Healthy", "autore": "Walter C. Willett", "anno": 2001},
+      "paragrafi": [
+        "Walter Willett, epidemiologo della nutrizione a Harvard, sposta il discorso dalla quantità di grassi o carboidrati alla loro qualità. Dire che hai ridotto i grassi non dice molto: conta quali hai tolto e con che cosa li hai rimpiazzati. Se levi il condimento e aumenti pane bianco e dolci, non è detto che tu abbia guadagnato qualcosa. Lo stesso vale al contrario per chi taglia i carboidrati e li sostituisce con salumi.",
+        "La competenza avanzata è pensare per sostituzioni. Ogni alimento occupa il posto di un altro. Cereali integrali al posto di quelli raffinati. Legumi, frutta secca, pesce o pollame al posto delle carni lavorate. Olio d'oliva o altri oli vegetali al posto del burro. Acqua, tè o caffè poco zuccherati al posto delle bibite. Così una scelta ha un confronto preciso, e smetti di chiederti se un cibo sia buono o cattivo in assoluto.",
+        "Il piatto sano di Harvard, legato a questa linea di ricerca, rende la cosa visibile: metà verdura e frutta, con prevalenza della verdura; un quarto cereali integrali; un quarto fonti di proteine. Le patate non contano come verdura. Si suggerisce di limitare carne rossa e formaggi, evitare le carni lavorate, usare oli vegetali con moderazione e muoversi. Le proporzioni descrivono l'equilibrio, non le calorie: la quantità dipende da corporatura e attività.",
+        "Applicalo alla settimana, non al singolo pasto. Scrivi le dieci cose che mangi più spesso. Accanto a ognuna metti la sostituzione migliore che accetteresti davvero. Poi ordinale per frequenza: cambiare il pane di tutti i giorni pesa più che rinunciare alla torta di un compleanno. Parti dalle prime due.",
+        "Confronta infine con le linee guida generali. L'OMS indica di tenere i grassi saturi entro il 10 per cento dell'energia, evitare i grassi trans industriali e limitare zuccheri liberi e sale. Su altri punti non coincide perfettamente con Harvard: per esempio pone un tetto del 30 per cento ai grassi totali, mentre il piatto di Harvard punta sul tipo e non fissa un massimo. Quando due fonti serie divergono, tieni ciò su cui concordano. Con malattie renali, diabete, colesterolo alto o terapie in corso, le sostituzioni vanno decise con il medico o il dietista, perché il piatto generico può non andare bene per te."
+      ],
+      "azione": "Scegli l'alimento raffinato o lavorato che mangi più spesso e compra oggi il suo sostituto.",
+      "approfondimento": {
+        "paragrafi": [
+          "Perché il confronto conta: nella ricerca sull'alimentazione l'effetto di un cibo dipende da ciò che sostituisce a parità di energia. Per questo due studi possono sembrare in conflitto sui grassi saturi: in uno vengono rimpiazzati da amidi raffinati, nell'altro da oli vegetali. Prima di cambiare dieta per un titolo di giornale, chiediti: rispetto a cosa? Chiediti anche chi è stato studiato e per quanto tempo: un risultato ottenuto in poche settimane su un valore del sangue non equivale a meno malattie dopo anni, e non vale automaticamente per la tua età o la tua salute.",
+          "Esempio. Tre pranzi a settimana sono pasta bianca con panna e prosciutto. La nuova versione è pasta integrale con ceci, verdure e olio. Hai fatto tre sostituzioni nello stesso piatto, senza pesare nulla e senza cucinare più a lungo se usi legumi già pronti.",
+          "Esercizio di 7 giorni. Giorno 1: lista dei dieci alimenti frequenti. Giorno 2: sostituzioni accanto. Giorno 3: fotografa i tuoi piatti e stima le proporzioni. Giorno 4: introduci la prima sostituzione. Giorno 5: la seconda. Giorno 6: costruisci un pasto fuori casa con lo stesso schema. Giorno 7: segna quali cambi ripeteresti per un mese e scarta quelli che hai sofferto."
+        ],
+        "domande": [
+          "Quando eviti un alimento, che cosa finisci per mangiare al suo posto?",
+          "Quali tradizioni di cucina puoi conservare cambiando un solo ingrediente?"
+        ],
+        "limiti": "Molte prove vengono da grandi studi osservazionali con questionari alimentari: mostrano associazioni, non dimostrano da soli un rapporto di causa, e la memoria di ciò che si mangia è imprecisa. Latticini, patate e grassi restano temi discussi tra ricercatori. Il libro è del 2001, aggiornato in edizioni successive, ed è pensato per il contesto statunitense: usa i principi, non ogni dettaglio."
+      },
+      "fonti": [
+        {"titolo": "Harvard Nutrition Source: Healthy Eating Plate", "url": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/"},
+        {"titolo": "OMS: Healthy diet", "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"}
+      ]
+    }
+  ]
+}

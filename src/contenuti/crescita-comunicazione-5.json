@@ -1,0 +1,37 @@
+{
+  "area": {"id": "crescita", "nome": "Crescita personale"},
+  "skills": [{"id": "comunicazione", "nome": "Comunicazione", "descrizione": "Farti capire e capire gli altri, anche quando la conversazione si scalda"}],
+  "pagine": [
+    {
+      "id": "crescita-comunicazione-5",
+      "skill": "comunicazione",
+      "livello": 3,
+      "titolo": "Quando il litigio vive di vita propria",
+      "libro": {"titolo": "High Conflict", "autore": "Amanda Ripley", "anno": 2021},
+      "paragrafi": [
+        "Amanda Ripley è una giornalista che ha studiato liti politiche, faide tra bande e separazioni. La sua distinzione di partenza è tra due tipi di scontro. Quello buono può essere acceso, ma si muove: restano domande, compare un po' di curiosità, qualcosa si chiarisce anche senza accordo. L'alto conflitto invece diventa un noi contro loro che si alimenta da solo. I fatti iniziali contano sempre meno, si ripetono le stesse scene e perfino i tentativi di chiudere la faccenda con la forza la peggiorano.",
+        "Alcune condizioni lo accendono. L'umiliazione è una: chi si sente svergognato davanti ad altri tende a reagire molto oltre la questione. La divisione in due soli campi è un'altra, perché costringe ogni persona e ogni sfumatura a stare di qua o di là. Poi ci sono quelli che Ripley chiama imprenditori del conflitto: persone o aziende che dallo scontro ricavano qualcosa, che sia guadagno, importanza o senso di appartenenza.",
+        "Sotto la questione dichiarata c'è quasi sempre una storia non detta, spesso fatta di paura, umiliazione o bisogno di appartenere. Una coppia che si separa può accanirsi su una pentola. La pentola, per una delle due, rappresenta la casa che aveva immaginato; per l'altro è il punto su cui finalmente non cedere. Finché discuti dell'oggetto, non tocchi niente.",
+        "Per arrivarci Ripley usa una tecnica di ascolto imparata dal mediatore Gary Friedman, chiamata in inglese looping. Ascolti, riassumi con parole tue la cosa che conta per l'altro, non per te, chiedi se hai capito bene e, se ti corregge, riprovi. Capire non vuol dire dare ragione. Ma una persona che si sente ascoltata di solito si irrigidisce meno e diventa più disponibile a sentire anche ciò che non le piace.",
+        "Contano anche le distanze. Puoi ridurre il tempo con chi soffia sul fuoco, rifiutare la versione a due squadre aggiungendo dettagli che non stanno in nessuna delle due e cogliere i momenti in cui il costo dello scontro diventa evidente a tutti: lì si apre uno spiraglio. Il primo comportamento da cambiare è il tuo, perché dentro la lite è facile finire per somigliare a chi combatti."
+      ],
+      "azione": "In un disaccordo di oggi riassumi la posizione dell'altro con parole tue, chiedigli se hai capito bene e correggi finché risponde di sì.",
+      "approfondimento": {
+        "paragrafi": [
+          "Prima di intervenire, controlla dove sei. Ripensi al litigio quando vorresti dormire? Provi soddisfazione se l'altra parte va male? Dopo aver parlato con chi la pensa come te sei ancora più agitato? Risposte positive suggeriscono che il conflitto ti sta trascinando.",
+          "Esempio al lavoro: due colleghi litigano da mesi sui turni. La domanda utile non è chi ha ragione sul calendario, ma cosa rende quel turno così importante. Può emergere che uno si è sentito scavalcato davanti al gruppo. Un nuovo calendario non basterebbe a riparare quello.",
+          "Esercizio di 7 giorni. Giorno 1: scegli un conflitto non pericoloso e rispondi alle tre domande. Giorno 2: scrivi la questione dichiarata e due ipotesi sulla storia sotto. Giorno 3: elenca chi o cosa lo alimenta. Giorni 4 e 5: pratica il riassunto con verifica, anche su temi leggeri. Giorno 6: chiedi all'altro cosa è più importante per lui in questa faccenda. Giorno 7: annota una cosa che non entrava nella tua versione a due squadre."
+        ],
+        "domande": [
+          "Che cosa guadagni, magari senza volerlo, dal tenere viva questa lite?",
+          "Quale parte della versione dell'altro eviti di guardare?"
+        ],
+        "limiti": "È un lavoro giornalistico costruito su casi e interviste: aiuta a riconoscere schemi, ma non misura quanto ogni mossa funzioni. Non si può rendere buono uno scontro con chi non lo vuole, e grandi differenze di potere possono renderlo impossibile. Se ci sono violenza, minacce, controllo o persecuzione, non cercare la storia sotto: metti al sicuro te e rivolgiti a chi può proteggerti, in emergenza al 112."
+      },
+      "fonti": [
+        {"titolo": "Greater Good, trasformare un conflitto tossico", "url": "https://greatergood.berkeley.edu/article/item/how_to_turn_a_toxic_conflict_into_a_good_one"},
+        {"titolo": "Next Big Idea Club, cinque idee da High Conflict", "url": "https://nextbigideaclub.com/magazine/high-conflict-get-trapped-get-bookbite/27474/"}
+      ]
+    }
+  ]
+}

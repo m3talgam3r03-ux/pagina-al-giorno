@@ -1,0 +1,56 @@
+{
+  "area": {
+    "id": "business",
+    "nome": "Business e soldi"
+  },
+  "skills": [
+    {
+      "id": "vendita",
+      "nome": "Vendita",
+      "descrizione": "Capire cosa serve al cliente e aiutarlo a decidere"
+    }
+  ],
+  "pagine": [
+    {
+      "id": "business-vendita-5",
+      "skill": "vendita",
+      "livello": 3,
+      "titolo": "Dimostra quanto vali, in numeri del cliente",
+      "libro": {
+        "titolo": "Value Merchants",
+        "autore": "James C. Anderson, Nirmalya Kumar e James A. Narus",
+        "anno": 2007
+      },
+      "paragrafi": [
+        "Quasi ogni fornitore dice di offrire più valore. Quasi nessun cliente ci crede, perché sono parole senza conti. Anderson, Kumar e Narus, studiando i mercati tra aziende, propongono di trattare il valore come qualcosa da dimostrare con dati e poi da documentare. Chi non ci riesce finisce spesso per fare l'unica cosa che resta: abbassare il prezzo.",
+        "Il primo passo è capire che promessa stai facendo. Gli autori ne distinguono tre. La prima è l'elenco di tutti i vantaggi: facile da scrivere, ma pieno di cose che il cliente non cerca o che i concorrenti offrono allo stesso modo. La seconda mette in fila le differenze a tuo favore rispetto all'alternativa migliore: meglio, però dà per scontato che ogni differenza conti. La terza, quella che consigliano, si concentra su una o due differenze che per quel cliente valgono davvero, eventualmente insieme a un punto in cui devi dimostrare di essere almeno alla pari.",
+        "Per scegliere serve distinguere i punti di parità dai punti di differenza. Il confronto non è con il nulla, ma con ciò che il cliente farebbe se non comprasse da te: un concorrente, una soluzione interna, tenersi quello che ha.",
+        "Poi traduci la differenza in un'equazione scritta a parole. Per esempio: ore risparmiate al mese, per il costo di un'ora di chi oggi fa quel lavoro, per i mesi di utilizzo. Non serve una formula elegante. Serve che il cliente possa controllare ogni pezzo, correggerlo e riconoscere i numeri come suoi. Quei dati si raccolgono insieme a lui, osservando come lavora, oppure da fonti esterne.",
+        "Infine dimostra e documenta. Prima della vendita usi casi di clienti già serviti, con il risparmio o il guadagno ottenuto, oppure un semplice foglio di calcolo da compilare insieme. Dopo la vendita misuri che cosa è successo davvero. Così correggi le tue stime, prepari il caso per il prossimo cliente e dai a chi ti ha scelto un argomento da portare al suo capo quando arriva il momento del rinnovo. Ogni stima che scrivi diventa così una domanda precisa da fare al cliente, e il suo correggerla è il segnale migliore che sta davvero ragionando con te sui suoi numeri."
+      ],
+      "azione": "Scegli un cliente e scrivi a parole l'equazione del tuo vantaggio principale, segnando quali numeri ti mancano.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il meccanismo. Chi compra per un'azienda deve difendere la scelta davanti ad altri. Un aggettivo non si difende, un calcolo con ipotesi visibili sì. La concentrazione su poche differenze aiuta anche a non disperdere l'attenzione: dieci vantaggi deboli coprono quello forte.",
+          "Esempio. Una tipografia dice di essere veloce e affidabile. La versione verificabile: oggi un ritardo nella consegna dei cataloghi fa lavorare due persone in straordinario; con una data garantita quelle ore non servono. Si moltiplicano ore, costo orario e numero di ritardi dell'ultimo anno, presi dai registri del cliente. Se il totale è piccolo, lo scopri subito e cerchi un'altra differenza, o un altro cliente.",
+          "Esercizio di 7 giorni. Giorno 1: elenca i vantaggi che dichiari oggi. Giorno 2: segna accanto a ciascuno parità, differenza o non so. Giorno 3: chiedi a due clienti quale conta di più e perché. Giorno 4: scrivi l'equazione. Giorno 5: raccogli i numeri mancanti. Giorno 6: prepara un caso di una pagina, solo con dati che puoi mostrare e con il permesso dell'interessato. Giorno 7: decidi come misurerai il risultato dopo la prossima vendita. Alla fine ti resta un caso concreto che puoi riusare."
+        ],
+        "domande": [
+          "Quale delle tue differenze resterebbe in piedi davanti a un responsabile acquisti scettico?",
+          "Che cosa farebbe il cliente se domani tu non esistessi?"
+        ],
+        "limiti": "L'approccio nasce per le vendite tra aziende e richiede accesso ai dati del cliente, tempo e competenze che un piccolo venditore può non avere. Non tutto il valore si misura: fiducia, immagine e tranquillità pesano e restano difficili da tradurre in euro. Concentrarsi su una o due differenze funziona in una trattativa precisa, meno quando decidono più persone con interessi diversi. Le prove portate sono soprattutto casi aziendali, non esperimenti controllati."
+      },
+      "fonti": [
+        {
+          "titolo": "Vlerick Business School, sintesi sulle proposte di valore per i clienti",
+          "url": "https://www.slideshare.net/slideshow/customer-value-propositions/45798940"
+        },
+        {
+          "titolo": "EquiBrand, analisi del modello di Anderson, Narus e van Rossum",
+          "url": "https://equibrandconsulting.com/?p=19953"
+        }
+      ]
+    }
+  ]
+}

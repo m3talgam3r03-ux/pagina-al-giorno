@@ -1,0 +1,52 @@
+{
+  "area": {
+    "id": "crescita",
+    "nome": "Crescita personale"
+  },
+  "skills": [
+    {
+      "id": "concentrazione",
+      "nome": "Concentrazione",
+      "descrizione": "Tenere l'attenzione su ciò che conta e recuperarla quando scappa"
+    }
+  ],
+  "pagine": [
+    {
+      "id": "crescita-concentrazione-3",
+      "skill": "concentrazione",
+      "livello": 3,
+      "titolo": "Allena il momento in cui ti accorgi di esserti perso",
+      "libro": {
+        "titolo": "Peak Mind",
+        "autore": "Amishi Jha",
+        "anno": 2021
+      },
+      "paragrafi": [
+        "Puoi silenziare il telefono, chiudere la porta e ritrovarti comunque altrove: rivivi una discussione di ieri o provi in anticipo quella di domani. Amishi Jha, neuroscienziata dell'Università di Miami, studia l'attenzione in persone sotto forte pressione, come militari e atleti, e considera questo viaggio mentale nel tempo uno dei grandi consumi di attenzione, tanto più sotto stress. Contro questa distrazione le regole sull'ambiente non bastano.",
+        "Jha descrive l'attenzione come tre sistemi. La torcia illumina una cosa e lascia il resto in penombra: la riga che leggi, il volto di chi parla. Il faro largo è l'allerta aperta, pronta a notare ciò che succede ora. Il giocoliere è il controllo esecutivo, che tiene le azioni allineate allo scopo. Distinguerli ti aiuta a capire il guasto. Se perdi il filo di una pagina, la torcia si è spostata. Se continui a rifinire una slide mentre la scadenza vera è un'altra, è il giocoliere ad aver perso un pezzo.",
+        "L'allenamento che propone è la consapevolezza del momento presente, senza ricamarci sopra e senza reagire d'impulso. L'esercizio base è semplice. Siediti in una posizione vigile, scegli un punto in cui senti il respiro (narici, petto o pancia) e tieni lì la torcia. Prima o poi scivolerà. Quando te ne accorgi, nota dove sei finito e riportala sul respiro, senza commentare. Poi succede di nuovo, e rifai.",
+        "Il passaggio che allena non è restare immobile con la mente vuota, cosa che non accadrà. È il ciclo: concentrare, notare lo scivolamento, tornare. Ogni ritorno è una ripetizione, come in palestra. Chi smette perché si distrae di continuo ha frainteso il compito: le distrazioni sono il materiale su cui lavori. Misura la pratica da quante volte riparti, non da quanto ti senti calmo alla fine.",
+        "La dose conta. Nel primo studio con i Marine erano richiesti 30 minuti al giorno, quasi nessuno li faceva, e chi praticava di più, in media circa 12 minuti, reggeva meglio nel periodo stressante, mentre chi praticava poco peggiorava. Da lì viene la proposta di 12 minuti al giorno per cinque giorni a settimana, per almeno quattro settimane: in una prova di due settimane il beneficio non si è visto."
+      ],
+      "azione": "Imposta un timer di 12 minuti, segui il respiro in un punto preciso e a ogni distrazione notata riporta lì l'attenzione senza giudicarti.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il trasferimento nella vita non è automatico: va esercitato. Scegli un'attività ordinaria, come lavarti i denti o ascoltare un collega, e applica lo stesso ciclo: la torcia sulle sensazioni o sulle parole, accorgersi, tornare. In riunione puoi dirti mentalmente dove sei andato (passato, futuro, preoccupazione) e rientrare sull'ultima frase sentita. Non serve chiudere gli occhi né farlo notare a qualcuno. Bastano pochi secondi, ripetuti ogni volta che ti accorgi di essere uscito dalla stanza con la testa.",
+          "Esempio: prima di una chiamata difficile la testa recita tutti gli esiti peggiori. Tre respiri seguiti con attenzione non risolvono la chiamata, ma ti riportano a ciò che puoi fare adesso: aprire gli appunti e scegliere la prima domanda. Se subito dopo la mente riparte, non è un fallimento: noti il nuovo scivolamento e torni agli appunti.",
+          "Esercizio di 7 giorni. Giorni 1-5: 12 minuti di respiro alla stessa ora; alla fine scrivi in una riga dove andava più spesso la testa. Giorno 6: porta il ciclo dentro una conversazione di dieci minuti. Giorno 7: rileggi le righe e riconosci il tema ricorrente. Considera la settimana un avviamento: per giudicare servono almeno quattro."
+        ],
+        "domande": [
+          "Dove va più spesso la tua attenzione quando scappa: indietro o avanti?",
+          "Quale dei tre sistemi ti tradisce di più nel lavoro: torcia, faro o giocoliere?"
+        ],
+        "limiti": "La stessa autrice presenta le prove come ancora in sviluppo. Gli studi sono piccoli, con molta variabilità, e nel primo con i Marine alcuni risultati non erano statisticamente solidi. I 12 minuti derivano dall'osservazione di chi praticava di più, poi verificata in un seguito limitato: non sono una soglia biologica. La meditazione può far emergere disagio; se hai traumi, attacchi di panico o depressione importante, parlane prima con un professionista."
+      },
+      "fonti": [
+        {
+          "titolo": "Mindful.org, Amishi Jha sui 12 minuti al giorno",
+          "url": "https://www.mindful.org/find-your-focus-own-your-attention-in-12-minutes-a-day/"
+        }
+      ]
+    }
+  ]
+}

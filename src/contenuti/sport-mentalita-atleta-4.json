@@ -1,0 +1,37 @@
+{
+  "area": {"id": "sport", "nome": "Sport"},
+  "skills": [{"id": "mentalita-atleta", "nome": "Mentalità da atleta", "descrizione": "Allenare attenzione e fiducia come ogni altra abilità."}],
+  "pagine": [
+    {
+      "id": "sport-mentalita-atleta-4",
+      "skill": "mentalita-atleta",
+      "livello": 2,
+      "titolo": "Scegli che cosa ripassare dopo l'errore",
+      "libro": {"titolo": "With Winning in Mind", "autore": "Lanny Bassham", "anno": 1988},
+      "paragrafi": [
+        "Bassham, tiratore statunitense, vinse l'argento olimpico nel 1972 e l'oro nel 1976, e attribuisce quel passo avanti al lavoro mentale che poi ha trasformato in un sistema da insegnare. Il suo sport è utile per capirlo: nel tiro il corpo si muove pochissimo e quello che passa per la testa si vede subito sul bersaglio.",
+        "Il sistema distingue tre parti. La mente cosciente è ciò a cui pensi adesso, e segue bene una cosa per volta. Il subconscio contiene i gesti diventati automatici con la pratica. L'immagine di sé è l'idea di come ti comporti di solito: se ti descrivi come quello che crolla nel finale, quella descrizione tende a guidarti. L'obiettivo è farle lavorare insieme: pensiero su un compito semplice, gesto lasciato andare, un'idea di te che lo consente.",
+        "Da qui discende la regola più pratica: ciò a cui pensi, di cui parli e di cui scrivi ripetutamente diventa più probabile. Chi dopo la gara racconta tre volte l'errore, lo sta ripassando. Bassham non chiede di fingere che non sia successo. Suggerisce di ricavarne la correzione e poi spostare l'attenzione su ciò che vuoi rifare: i gesti riusciti, con i loro dettagli.",
+        "La seconda leva è la ripetizione mentale. Immaginare l'esecuzione, nell'ordine in cui avviene e dal tuo punto di vista, aiuta a rendere familiare la situazione. Può affiancare il campo, non sostituirlo: un gesto che non possiedi non compare perché lo visualizzi.",
+        "La terza è guardare al processo. Il risultato dipende anche dagli avversari e dal caso; la tua sequenza di preparazione dipende molto di più da te. In gara dai alla mente cosciente un contenuto concreto, per esempio il respiro e il punto da guardare, così resta poco spazio per il conto dei punti. Anche il modo in cui parli dei compagni conta nell'ambiente che ti costruisci: ascoltare di continuo lamentele e disastri è un altro modo di ripassarli. Puoi scegliere di non unirti."
+      ],
+      "azione": "Dopo il prossimo allenamento scrivi tre gesti riusciti con un dettaglio ciascuno e una sola correzione, formulata come cosa da fare.",
+      "approfondimento": {
+        "paragrafi": [
+          "Confronta due frasi: non buttare via la battuta e lancia alta davanti alla spalla. La prima lascia in testa l'esito temuto, la seconda un'azione da eseguire. Il principio del sistema è dare all'attenzione la seconda, soprattutto quando il tempo è poco.",
+          "Esempio. Un'arciera tira una freccia molto fuori. Si concede un respiro per nominare la causa, rilascio anticipato, poi ripassa con gli occhi chiusi un rilascio ben fatto e ricomincia la sua sequenza dall'appoggio dei piedi. Alla sera nel quaderno finiscono la correzione e due frecce buone, non il punteggio perso.",
+          "Esercizio di 7 giorni: scegli un solo gesto. Ogni giorno dedica cinque minuti a immaginarlo dall'inizio alla fine, a velocità reale. Se nella scena compare l'errore, fermala e ricomincia dal punto precedente. Nei giorni di allenamento esegui il gesto e annota una frase su ciò che ha funzionato. All'ultimo giorno rileggi: la sequenza che immagini è diventata più chiara? Se l'ansia prima di gare o allenamenti ti toglie sonno, appetito o voglia di partecipare, parlane con uno psicologo o con il medico."
+        ],
+        "domande": [
+          "Quale episodio racconti più spesso, un tuo errore o una tua buona esecuzione?",
+          "Con quale frase ti descrivi sotto pressione, e quali fatti la smentiscono?"
+        ],
+        "limiti": "È il sistema di un campione e consulente, fondato sulla sua esperienza: la divisione in mente cosciente, subconscio e immagine di sé è un modello didattico, non una descrizione del cervello. Un percorso personale di successo non prova che il metodo sia la causa. Affermazioni positive troppo lontane da ciò che credi possono suonare false. Le abilità mentali non compensano tecnica carente, stanchezza o un dolore da far controllare."
+      },
+      "fonti": [
+        {"titolo": "Everyday Marksman: With Winning in Mind", "url": "https://www.everydaymarksman.co/?p=2882"},
+        {"titolo": "Shortform: With Winning in Mind, riassunto", "url": "https://www.shortform.com/summary/with-winning-in-mind-summary-lanny-r-bassham"}
+      ]
+    }
+  ]
+}

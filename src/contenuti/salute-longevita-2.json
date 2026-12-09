@@ -1,0 +1,39 @@
+{
+  "area": {"id": "salute", "nome": "Salute"},
+  "skills": [{"id": "longevita", "nome": "Longevità", "descrizione": "Abitudini e controlli che contano per vivere a lungo in buone condizioni."}],
+  "pagine": [
+    {
+      "id": "salute-longevita-2",
+      "skill": "longevita",
+      "livello": 2,
+      "titolo": "Allenare le relazioni come alleni il corpo",
+      "libro": {"titolo": "The Good Life", "autore": "Robert Waldinger e Marc Schulz", "anno": 2023},
+      "paragrafi": [
+        "Waldinger e Schulz dirigono lo studio di Harvard sullo sviluppo adulto, che segue le stesse persone, e poi le loro famiglie, da oltre ottant'anni. La lezione che ne traggono è che la qualità delle relazioni accompagna in modo marcato sia il benessere sia la salute in vecchiaia. Tra i partecipanti, la soddisfazione nei legami a metà vita prediceva come stavano a ottant'anni meglio di alcune misure cliniche come il colesterolo.",
+        "Il concetto utile è la forma fisica sociale. Un'amicizia non si conserva da sola perché una volta era forte. Si indebolisce senza che nessuno lo decida: un trasloco, un figlio, un lavoro assorbente, e passano due anni. Come con i muscoli, serve un po' di esercizio regolare, non un grande gesto ogni tanto.",
+        "Comincia con una mappa. Scrivi le dieci persone che contano. Per ciascuna segna quanto spesso la senti e come ti lascia: sostenuto, neutro, svuotato. Poi fatti due domande: c'è almeno una persona che chiameresti di notte in un guaio? Quale legame buono stai trascurando? Non esiste un numero giusto di amici: qualcuno sta bene con pochi, qualcuno ne cerca molti.",
+        "Poi passa ai gesti. Manda un messaggio a chi ti manca, senza aspettare un motivo. Trasforma i buoni propositi in appuntamenti ricorrenti: la telefonata del mercoledì in macchina, il pranzo del primo sabato del mese. Per conoscere persone nuove unisciti a qualcosa che si ripete, come un coro, una squadra, un volontariato: la familiarità nasce dall'incontrare le stesse facce. Anche le piccole cortesie con il barista o il vicino contano un poco. Quando sei con qualcuno, metti via il telefono e fai una domanda in più.",
+        "Un riscontro più ampio: un'analisi di 148 studi con oltre 300 mila partecipanti ha associato legami sociali più forti a una probabilità di sopravvivenza più alta, di circa il 50 per cento nel periodo osservato. Vivere da soli, preso come unica misura, pesava molto meno dell'essere davvero integrati.",
+        "Questo non significa restare in relazioni che feriscono. Un legame violento o umiliante richiede protezione e aiuto, non più impegno. E se l'isolamento si accompagna a umore basso persistente, perdita di interesse o ansia nel vedere chiunque, parlane con il medico o con uno psicologo."
+      ],
+      "azione": "Scrivi ora a una persona che ti manca e proponi un giorno preciso per sentirvi o vedervi.",
+      "approfondimento": {
+        "paragrafi": [
+          "Come potrebbe funzionare: l'ipotesi che gli autori considerano migliore passa dallo stress. Dopo una giornata difficile, una persona di cui ti fidi aiuta il corpo a tornare alla calma; nell'isolamento l'attivazione può durare di più. È una spiegazione plausibile, non un meccanismo dimostrato fino in fondo. Il sostegno concreto conta anche per altre vie: qualcuno ti accompagna dal medico o nota che qualcosa non va.",
+          "Esempio. Davide vede i colleghi ogni giorno ma non sente il suo amico più caro da un anno. Gli manda un vocale breve, senza scuse lunghe, e propone una camminata domenica. Se va bene, fissano subito la successiva. Se la risposta è fredda o non arriva, non conclude che sia finita: riprova dopo qualche settimana con una proposta semplice, e intanto coltiva un secondo legame, così il suo benessere non dipende da una sola persona.",
+          "Esercizio di 7 giorni. Giorno 1: mappa delle dieci persone. Giorno 2: un messaggio. Giorno 3: una telefonata di quindici minuti. Giorno 4: una domanda in più a qualcuno che vedi sempre, ascoltando la risposta. Giorno 5: chiedi un piccolo favore. Giorno 6: informati su un gruppo ricorrente. Giorno 7: metti in calendario due appuntamenti del mese prossimo."
+        ],
+        "domande": [
+          "Con chi puoi essere in difficoltà senza recitare?",
+          "Quale relazione aspetta sempre che sia l'altro a muoversi?"
+        ],
+        "limiti": "Il campione iniziale dello studio era fatto solo di uomini bianchi di un'area ristretta, poi ampliato: la generalizzazione è limitata. Le relazioni non si possono assegnare a caso, quindi il rapporto di causa non è stabilito: la buona salute può facilitare i legami. Nell'analisi dei 148 studi i risultati variavano molto tra loro e venivano soprattutto da Nord America ed Europa occidentale."
+      },
+      "fonti": [
+        {"titolo": "Harvard Gazette: quanto sei in forma socialmente", "url": "https://news.harvard.edu/gazette/story/2023/02/work-out-daily-ok-but-how-socially-fit-are-you/"},
+        {"titolo": "Holt-Lunstad e altri, PLoS Medicine 2010", "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1000316"},
+        {"titolo": "Greater Good: lo studio più lungo sulla felicità", "url": "https://greatergood.berkeley.edu/article/item/what_the_longest_happiness_study_reveals_about_finding_fulfillment"}
+      ]
+    }
+  ]
+}

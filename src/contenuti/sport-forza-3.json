@@ -1,0 +1,37 @@
+{
+  "area": {"id": "sport", "nome": "Sport"},
+  "skills": [{"id": "forza", "nome": "Forza", "descrizione": "Diventare più forte con progressione, volume e programmazione."}],
+  "pagine": [
+    {
+      "id": "sport-forza-3",
+      "skill": "forza",
+      "livello": 3,
+      "titolo": "Programma a fasi partendo dalla data che conta",
+      "libro": {"titolo": "Periodization: Theory and Methodology of Training", "autore": "Tudor Bompa e Carlo Buzzichelli", "anno": 2019},
+      "paragrafi": [
+        "A un livello avanzato non puoi migliorare tutto insieme e per tutto l'anno. La periodizzazione, di cui Tudor Bompa è uno dei principali sistematizzatori, risponde così: dividi il tempo in blocchi, assegna a ciascuno una priorità e metti i blocchi in un ordine che ti porti in forma quando serve. Il libro, nella sesta edizione scritta con Carlo Buzzichelli, ragiona su più scale.",
+        "Il macrociclo è la stagione o l'anno intero. Al suo interno ci sono i mesocicli, blocchi di alcune settimane dedicati a una qualità, per esempio massa, forza massima o potenza. Il microciclo è di solito la settimana, in cui decidi come alternare giorni duri e giorni leggeri. Ogni livello risponde a una domanda diversa: dove voglio arrivare, che cosa costruisco adesso, che cosa faccio giovedì.",
+        "Le fasi classiche sono tre. La preparazione, la più lunga, parte da un lavoro generale, con volume alto ed esercizi vari, e va verso un lavoro specifico, più vicino al gesto di gara. La fase di competizione riduce il volume e protegge l'intensità, spesso con uno scarico finale per smaltire la fatica prima dell'appuntamento principale. La transizione è un periodo di rigenerazione, con attività leggera, prima di ricominciare.",
+        "Il metodo pratico è lavorare a ritroso. Segni sul calendario la data in cui vuoi esprimere il meglio: una gara, un test sui massimali, la fine di un ciclo. Metti lo scarico nell'ultima settimana, prima ancora il blocco con carichi pesanti e poche ripetizioni, e all'inizio il blocco con più serie. Per ogni blocco definisci un solo indicatore da controllare, così sai se ha fatto il suo lavoro. Le altre qualità non vanno abbandonate: le mantieni con poco volume.",
+        "Il punto più importante per chi si allena senza gare è non scambiare il piano per un orario ferroviario. Malattie, lavoro e notti cattive spostano tutto. Tieni la direzione dei blocchi, ma decidi in anticipo le regole di adattamento: se due sedute di fila vanno chiaramente sotto il previsto, riduci il carico o le serie; se un blocco salta per una settimana, non recuperare accumulando, riparti da dove eri. Un piano serve a rendere esplicite le tue ipotesi. Quando i dati le smentiscono, cambiare il piano è parte della programmazione, non un suo fallimento."
+      ],
+      "azione": "Scegli una data fra dodici settimane, scrivi che cosa misurerai quel giorno e dividi il tempo precedente in tre blocchi più uno scarico.",
+      "approfondimento": {
+        "paragrafi": [
+          "La logica di fondo è che l'allenamento produce insieme forma e fatica. Nei blocchi duri la fatica può nascondere ciò che hai costruito; quando riduci il volume mantenendo alcuni carichi alti, la fatica cala più in fretta della forza e il risultato emerge. È un modello utile, non una misura diretta di quello che accade nel corpo.",
+          "Esempio per un test di squat: quattro settimane di volume (serie da otto, carichi moderati), quattro di forza (serie da cinque, carichi più alti), tre di specificità (da tre a una ripetizione), una di scarico con pochissime serie. Il test cade alla fine della dodicesima settimana.",
+          "Esercizio di 7 giorni: per una settimana annota ogni sera sonno, fatica da 1 a 10 e prestazione nella seduta. Poi scrivi due regole di adattamento nella forma se succede questo allora faccio quello. Mostra il piano a un compagno e chiedigli di trovare il punto in cui un imprevisto lo romperebbe. Correggi solo quel punto. Il settimo giorno rileggi le annotazioni e segna quale valore di sonno o di fatica precede di solito una seduta storta: è la prima soglia personale da inserire nelle regole, da rivedere dopo il primo blocco completo."
+        ],
+        "domande": [
+          "Quale singola qualità, se migliorasse, renderebbe più facili le altre?",
+          "Che dato ti convincerebbe a cambiare il piano a metà strada?"
+        ],
+        "limiti": "La periodizzazione è contestata nelle sue basi. John Kiely (2018) sostiene che si appoggia a un'idea di stress derivata da Selye ormai superata, che tratta la risposta al carico come soprattutto meccanica e prevedibile, mentre contano anche psicologia, contesto e differenze individuali. L'ordine rigido dei blocchi ha prove deboli e negli sport di squadra con stagioni lunghe è difficile da applicare. Usala come struttura di lavoro, non come previsione. I massimali vanno provati con sicurezze e assistenza, e solo se non hai controindicazioni mediche."
+      },
+      "fonti": [
+        {"titolo": "Kiely, Periodization Theory: Confronting an Inconvenient Truth", "url": "https://pure.ul.ie/en/publications/periodization-theory-confronting-an-inconvenient-truth/"},
+        {"titolo": "Wikipedia: Sports periodization", "url": "https://en.wikipedia.org/wiki/Sports_periodization"}
+      ]
+    }
+  ]
+}

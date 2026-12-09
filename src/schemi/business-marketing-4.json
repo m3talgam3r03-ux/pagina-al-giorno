@@ -1,0 +1,24 @@
+{"schemi": [{
+  "id": "business-marketing-4",
+  "mappa": {
+    "centro": "Superare il burrone",
+    "rami": [
+      {"nome": "Il vuoto", "punti": ["Il visionario compra possibilità", "Il pragmatico vuole referenze simili"]},
+      {"nome": "Nicchia", "punti": ["Un solo segmento", "Problema urgente e specifico"]},
+      {"nome": "Prodotto completo", "punti": ["Installazione e formazione", "Partner per i pezzi mancanti"]},
+      {"nome": "Espansione", "punti": ["Prima diventa il riferimento", "Poi un segmento vicino"]}
+    ]
+  },
+  "grafico": {
+    "tipo": "passi",
+    "titolo": "Chi adotta le novità, in ordine",
+    "voci": [
+      {"etichetta": "Appassionati di tecnica"},
+      {"etichetta": "Visionari"},
+      {"etichetta": "Maggioranza pragmatica"},
+      {"etichetta": "Maggioranza prudente"},
+      {"etichetta": "Ritardatari"}
+    ],
+    "dal_testo": "gli appassionati di tecnica, poi i visionari, poi la maggioranza pragmatica, quella prudente e infine i ritardatari"
+  }
+}]}

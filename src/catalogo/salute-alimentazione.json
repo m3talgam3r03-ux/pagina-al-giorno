@@ -1,0 +1,342 @@
+{
+ "area": "salute",
+ "skill": "alimentazione",
+ "libri": [
+  {
+   "titolo": "In Defense of Food",
+   "autore": "Michael Pollan",
+   "anno": 2008,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Una critica al riduzionismo nutrizionale e ai cibi industriali."
+  },
+  {
+   "titolo": "The Omnivore's Dilemma",
+   "autore": "Michael Pollan",
+   "anno": 2006,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Da dove arriva il cibo nelle diverse filiere alimentari."
+  },
+  {
+   "titolo": "Food Rules",
+   "autore": "Michael Pollan",
+   "anno": 2009,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Semplici regole di buon senso per scegliere cosa mangiare."
+  },
+  {
+   "titolo": "Eat, Drink, and Be Healthy",
+   "autore": "Walter C. Willett",
+   "anno": 2001,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Cosa dice l'epidemiologia di Harvard sulle scelte alimentari."
+  },
+  {
+   "titolo": "Food Politics",
+   "autore": "Marion Nestle",
+   "anno": 2002,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Come l'industria alimentare influenza le linee guida."
+  },
+  {
+   "titolo": "What to Eat",
+   "autore": "Marion Nestle",
+   "anno": 2006,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Come leggere scaffali ed etichette del supermercato."
+  },
+  {
+   "titolo": "Salt Sugar Fat",
+   "autore": "Michael Moss",
+   "anno": 2013,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Come le aziende progettano prodotti difficili da smettere di mangiare."
+  },
+  {
+   "titolo": "Ultra-Processed People",
+   "autore": "Chris van Tulleken",
+   "anno": 2023,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Cosa sono i cibi ultraprocessati e perché se ne discute."
+  },
+  {
+   "titolo": "The Diet Myth",
+   "autore": "Tim Spector",
+   "anno": 2015,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Il ruolo del microbiota nelle risposte individuali al cibo."
+  },
+  {
+   "titolo": "Food for Life",
+   "autore": "Tim Spector",
+   "anno": 2022,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Una guida agli alimenti alla luce della ricerca recente."
+  },
+  {
+   "titolo": "Darm mit Charme",
+   "autore": "Giulia Enders",
+   "anno": 2014,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Come funziona l'intestino, spiegato in modo semplice e ironico."
+  },
+  {
+   "titolo": "Gulp",
+   "autore": "Mary Roach",
+   "anno": 2013,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Un viaggio curioso lungo l'apparato digerente."
+  },
+  {
+   "titolo": "First Bite",
+   "autore": "Bee Wilson",
+   "anno": 2015,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Come si imparano gusti e abitudini alimentari."
+  },
+  {
+   "titolo": "The Way We Eat Now",
+   "autore": "Bee Wilson",
+   "anno": 2019,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Come è cambiata l'alimentazione nel mondo in pochi decenni."
+  },
+  {
+   "titolo": "Intuitive Eating",
+   "autore": "Evelyn Tribole",
+   "anno": 1995,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Un approccio al cibo basato sui segnali di fame e sazietà."
+  },
+  {
+   "titolo": "The Hungry Brain",
+   "autore": "Stephan J. Guyenet",
+   "anno": 2017,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Come il cervello regola appetito e quantità di cibo."
+  },
+  {
+   "titolo": "Burn",
+   "autore": "Herman Pontzer",
+   "anno": 2021,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Cosa mostra la ricerca sul consumo energetico umano."
+  },
+  {
+   "titolo": "The End of Overeating",
+   "autore": "David A. Kessler",
+   "anno": 2009,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Perché certi cibi spingono a mangiare oltre la fame."
+  },
+  {
+   "titolo": "Catching Fire",
+   "autore": "Richard Wrangham",
+   "anno": 2009,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "L'ipotesi che la cottura abbia guidato l'evoluzione umana."
+  },
+  {
+   "titolo": "On Food and Cooking",
+   "autore": "Harold McGee",
+   "anno": 1984,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "La chimica e la fisica degli alimenti in cucina."
+  },
+  {
+   "titolo": "Sweetness and Power",
+   "autore": "Sidney W. Mintz",
+   "anno": 1985,
+   "livello": 3,
+   "famoso": true,
+   "cosa_impari": "La storia sociale ed economica dello zucchero."
+  },
+  {
+   "titolo": "Spoon-Fed",
+   "autore": "Tim Spector",
+   "anno": 2020,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Una revisione critica di diffuse convinzioni sul cibo."
+  },
+  {
+   "titolo": "Unsavory Truth",
+   "autore": "Marion Nestle",
+   "anno": 2018,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Come i finanziamenti industriali condizionano la ricerca nutrizionale."
+  },
+  {
+   "titolo": "Soda Politics",
+   "autore": "Marion Nestle",
+   "anno": 2015,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Strategie dell'industria delle bibite e risposte di salute pubblica."
+  },
+  {
+   "titolo": "Gastrophysics",
+   "autore": "Charles Spence",
+   "anno": 2017,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Come i sensi e il contesto cambiano il sapore."
+  },
+  {
+   "titolo": "Neurogastronomy",
+   "autore": "Gordon M. Shepherd",
+   "anno": 2011,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Come il cervello costruisce la percezione del gusto."
+  },
+  {
+   "titolo": "The Dorito Effect",
+   "autore": "Mark Schatzker",
+   "anno": 2015,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Il legame tra aromi industriali e scelte alimentari."
+  },
+  {
+   "titolo": "Anxious Eaters",
+   "autore": "Janet Chrzan",
+   "anno": 2022,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Un'analisi antropologica del fascino delle diete di moda."
+  },
+  {
+   "titolo": "Nutritionism",
+   "autore": "Gyorgy Scrinis",
+   "anno": 2013,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Critica al ridurre il cibo ai singoli nutrienti."
+  },
+  {
+   "titolo": "Stuffed and Starved",
+   "autore": "Raj Patel",
+   "anno": 2007,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Squilibri di potere nel sistema alimentare globale."
+  },
+  {
+   "titolo": "The Gluten Lie",
+   "autore": "Alan Levinovitz",
+   "anno": 2015,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Come nascono paure e miti sugli alimenti."
+  },
+  {
+   "titolo": "Vitamania",
+   "autore": "Catherine Price",
+   "anno": 2015,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Storia delle vitamine e del mercato degli integratori."
+  },
+  {
+   "titolo": "Pane e bugie",
+   "autore": "Dario Bressanini",
+   "anno": 2010,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Verificare con metodo scientifico notizie e allarmi sul cibo."
+  },
+  {
+   "titolo": "Le bugie nel carrello",
+   "autore": "Dario Bressanini",
+   "anno": 2013,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Leggere etichette e pubblicità alimentari con spirito critico."
+  },
+  {
+   "titolo": "Il cibo come cultura",
+   "autore": "Massimo Montanari",
+   "anno": 2004,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Come produrre e mangiare cibo esprima una cultura."
+  },
+  {
+   "titolo": "Food Intelligence",
+   "autore": "Julia Belluz",
+   "anno": 2025,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Cosa dicono gli studi su metabolismo e ambiente alimentare."
+  },
+  {
+   "titolo": "Ravenous",
+   "autore": "Henry Dimbleby",
+   "anno": 2023,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Perché il sistema alimentare pesa su salute e ambiente."
+  },
+  {
+   "titolo": "Eating to Extinction",
+   "autore": "Dan Saladino",
+   "anno": 2021,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Storie di alimenti rari e della biodiversità che scompare."
+  },
+  {
+   "titolo": "The Good Gut",
+   "autore": "Justin Sonnenburg",
+   "anno": 2015,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Il rapporto tra dieta, fibre e microbi intestinali."
+  },
+  {
+   "titolo": "Child of Mine",
+   "autore": "Ellyn Satter",
+   "anno": 1983,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Come gestire il momento dei pasti con i bambini."
+  },
+  {
+   "titolo": "Nutritional Epidemiology",
+   "autore": "Walter Willett",
+   "anno": 1990,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Metodi e limiti degli studi su dieta e malattie."
+  },
+  {
+   "titolo": "Metabolic Regulation",
+   "autore": "Keith N. Frayn",
+   "anno": 1996,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Come l'organismo gestisce i nutrienti tra pasti e digiuno."
+  }
+ ]
+}

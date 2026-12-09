@@ -1,0 +1,37 @@
+{
+  "area": {"id": "business", "nome": "Business e soldi"},
+  "skills": [{"id": "finanza-personale", "nome": "Finanza personale", "descrizione": "Gestire entrate, risparmi e rischio con metodo"}],
+  "pagine": [
+    {
+      "id": "business-finanza-personale-3",
+      "skill": "finanza-personale",
+      "livello": 3,
+      "titolo": "Quanto rischiare conta quanto in che cosa",
+      "libro": {"titolo": "The Missing Billionaires", "autore": "Victor Haghani e James White", "anno": 2023},
+      "paragrafi": [
+        "Se le grandi fortune di un secolo fa fossero state investite con buon senso e spese con moderazione, oggi i loro eredi miliardari sarebbero molti di più. Victor Haghani, tra i fondatori del fondo LTCM poi crollato nel 1998, e James White partono da questa assenza. La loro risposta: non è mancata la scelta degli investimenti, sono mancate decisioni sensate sulla dimensione del rischio e sulla spesa.",
+        "Un esperimento rende l'idea. I partecipanti ricevevano 25 dollari e mezz'ora per puntare su una moneta truccata a loro favore, con testa nel 60 per cento dei lanci, e potevano vincere fino a 250 dollari. Eppure il 28 per cento perse tutto. Un vantaggio non basta: puntando troppo, una serie negativa ti elimina prima che la probabilità lavori per te; puntando pochissimo, lo sprechi. Una puntata costante pari a una frazione moderata del capitale rimasto, tra il 10 e il 20 per cento, funzionava molto meglio dell'istinto.",
+        "Per gli investimenti il libro usa la cosiddetta quota di Merton. La parte da destinare all'attività rischiosa è il rendimento atteso in più rispetto a quella sicura, diviso per il quadrato della volatilità moltiplicato per la tua avversione al rischio. Con numeri ipotetici: 5 per cento di rendimento extra, volatilità del 20 per cento, avversione pari a 2, danno 0,05 diviso 0,08, cioè circa il 62 per cento. Se il rendimento extra atteso scende al 2 per cento, la quota diventa il 25. La volatilità pesa al quadrato: raddoppiare il rischio richiede circa il quadruplo del premio per giustificare la stessa quota.",
+        "Il principio sotto la formula è massimizzare l'utilità attesa, non il patrimonio atteso: perdere metà di ciò che hai fa molto più male di quanto giovi guadagnare la stessa cifra. Per questo un investimento con una media attraente può essere da rifiutare, o da prendere in piccola dose.",
+        "Lo stesso ragionamento vale per la spesa. Prelevare ogni anno una cifra fissa può esaurire il capitale; prelevare una percentuale evita di azzerarlo, ma obbliga a tagliare quando i mercati scendono. E concentrare la ricchezza in una sola azienda, magari quella in cui lavori, di solito è un rischio non compensato: stipendio e risparmi cadrebbero insieme."
+      ],
+      "azione": "Calcola che percentuale del tuo patrimonio dipende da un solo titolo, immobile o datore di lavoro. Scrivi quanto perderesti se si dimezzasse.",
+      "approfondimento": {
+        "paragrafi": [
+          "La formula è utile soprattutto per vedere quanto il risultato cambia con le ipotesi. Nessuno conosce il rendimento futuro: prova tre scenari, per esempio 1, 3 e 5 per cento di premio. Con gli altri numeri invariati ottieni circa 12, 37 e 62 per cento. Questa distanza ti dice che la precisione è apparente e che conviene scegliere con margine.",
+          "Per stimare la tua avversione, immagina perdite concrete in euro, non percentuali astratte: chi ha 50.000 euro accetterebbe di vederne temporaneamente 30.000? Ricorda anche mutuo, lavoro instabile e persone a carico.",
+          "Esercizio di 7 giorni. Giorno 1: elenca attività e debiti. Giorno 2: segna le concentrazioni. Giorno 3: calcola la perdita di uno scenario severo. Giorno 4: scrivi la perdita massima che non ti cambierebbe la vita. Giorno 5: applica la formula nei tre scenari, solo come esercizio. Giorno 6: definisci una regola di spesa e che cosa taglieresti. Giorno 7: annota le domande da portare a un consulente prima di muovere denaro. Conserva i calcoli con le ipotesi usate e la data: quando i mercati si agitano potrai confrontare la paura del momento con ciò che avevi deciso a mente fredda."
+        ],
+        "domande": [
+          "Quale rischio stai correndo senza averlo scelto?",
+          "La tua spesa può scendere se il patrimonio scende?"
+        ],
+        "limiti": "La quota di Merton dipende da stime molto incerte di rendimento, volatilità e preferenze, e assume ipotesi semplificate. Le strategie che variano l'allocazione in base alle valutazioni di mercato si fondano su dati passati e possono deludere a lungo. È materiale educativo, non un consiglio su come investire il tuo denaro."
+      },
+      "fonti": [
+        {"titolo": "Wikipedia, The Missing Billionaires", "url": "https://en.wikipedia.org/wiki/The_Missing_Billionaires"},
+        {"titolo": "Tom Owens, recensione con esempio della quota di Merton", "url": "https://tomowens.substack.com/p/the-missing-billionaires"}
+      ]
+    }
+  ]
+}

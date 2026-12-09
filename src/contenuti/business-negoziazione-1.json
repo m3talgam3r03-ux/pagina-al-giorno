@@ -1,0 +1,34 @@
+{
+  "area": {"id": "business", "nome": "Business e soldi"},
+  "skills": [{"id": "negoziazione", "nome": "Negoziazione", "descrizione": "Arrivare ad accordi buoni senza svendere né rompere i rapporti"}],
+  "pagine": [
+    {
+      "id": "business-negoziazione-1",
+      "skill": "negoziazione",
+      "livello": 1,
+      "titolo": "Tratta sugli interessi, non sulle posizioni",
+      "libro": {"titolo": "Getting to Yes", "autore": "Roger Fisher e William Ury", "anno": 1981},
+      "paragrafi": [
+        "La trattativa più comune è un tiro alla fune: io chiedo 100, tu offri 60, concediamo a fatica e finiamo a metà, un po' irritati. Fisher e Ury, che lavoravano sui negoziati a Harvard, propongono un'altra strada, basata su quattro principi. Non richiede di essere morbidi: chiede di essere fermi sul merito e corretti con le persone.",
+        "Primo: separa le persone dal problema. Chi hai davanti ha orgoglio, timori e fretta. Se attacchi lui, difenderà la sua idea anche quando è debole. Puoi dire che un prezzo non regge senza dire che è un approfittatore. Secondo: guarda gli interessi dietro le posizioni. La posizione è ciò che uno chiede, l'interesse è il motivo. Il padrone di casa vuole 900 euro: forse gli servono per una rata, forse teme inquilini che pagano in ritardo. Nel secondo caso garanzie e puntualità valgono più di cinquanta euro. Lo scopri chiedendo perché quella richiesta è importante, e spiegando anche i tuoi motivi.",
+        "Terzo: inventa più opzioni prima di scegliere. Separa il momento in cui proponi da quello in cui giudichi, altrimenti la prima obiezione chiude tutto. Cerca scambi che costano poco a uno e valgono molto per l'altro: durata del contratto, data di ingresso, lavori a carico di chi, modalità di pagamento. Quarto: pretendi criteri oggettivi. Invece di misurare chi resiste di più, cercate un riferimento accettabile per entrambi: prezzi di zona, listini, precedenti, il parere di un tecnico. È più facile cedere a un buon argomento che a una pressione.",
+        "Poi c'è lo strumento che da solo vale la lettura, il BATNA: la tua migliore alternativa se l'accordo salta. Non è il prezzo che speri, è ciò che farai davvero senza questa intesa: restare dove sei, accettare un'altra offerta, rimandare. Ogni proposta si confronta con quella alternativa. Se è peggiore, la rifiuti; se è migliore, anche se delude i tuoi sogni, merita attenzione. Chi ha un'alternativa solida tratta con più calma, quindi prima di discutere conviene lavorare per migliorarla.",
+        "Chiediti anche quale sia l'alternativa dell'altro. Se per lui l'appartamento vuoto significa tre mesi senza incasso, la tua disponibilità a firmare subito ha un valore che puoi mettere sul tavolo. Preparare questi due scenari richiede un quarto d'ora e cambia il tono di tutta la conversazione."
+      ],
+      "azione": "Per una trattativa in arrivo scrivi la tua migliore alternativa, un'azione per migliorarla e tre interessi probabili dell'altra parte.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il meccanismo: due posizioni opposte spesso nascondono interessi compatibili. Un collaboratore chiede un aumento, il titolare risponde che non ha budget. Discutendo solo la cifra c'è un vincitore e un perdente. Chiedendo i motivi può emergere che il primo vuole poter pagare un corso e avere un orario prevedibile, il secondo teme un costo fisso. Corso pagato, orario concordato e un premio legato a un risultato misurabile diventano opzioni possibili.",
+          "Con le scorrettezze, come urgenze finte o richieste che crescono, non rispondere allo stesso modo: nomina con calma la tattica, chiedi di mettere per iscritto le affermazioni da verificare e riporta il discorso sul criterio.",
+          "Esercizio di 7 giorni. Giorno 1: scegli una questione aperta. Giorni 2-3: scrivi posizioni e interessi di entrambi. Giorno 4: dieci opzioni senza giudicarle. Giorno 5: trova due riferimenti oggettivi. Giorno 6: definisci e rafforza la tua alternativa. Giorno 7: conduci la conversazione iniziando con domande, non con la richiesta. Subito dopo, scrivi quale interesse non avevi previsto, quale opzione ha sbloccato la discussione e se l'esito è davvero migliore della tua alternativa. Queste tre righe, raccolte nel tempo, ti mostrano dove ti prepari male."
+        ],
+        "domande": [
+          "Qual è l'ultima volta che hai difeso una cifra senza spiegare che cosa ti serviva davvero?",
+          "Se la trattativa saltasse domani, che cosa faresti concretamente?"
+        ],
+        "limiti": "Funziona meglio quando ci sono più temi e un rapporto da conservare. In una vendita secca tra sconosciuti, su un solo prezzo, il conflitto sulla spartizione resta e i criteri oggettivi si possono scegliere in modo interessato. Il metodo non cancella le differenze di potere: aiuta il più debole, ma non lo rende forte."
+      },
+      "fonti": [{"titolo": "Beyond Intractability, sintesi di Getting to Yes", "url": "https://www.beyondintractability.org/bksum/fisher-getting"}]
+    }
+  ]
+}

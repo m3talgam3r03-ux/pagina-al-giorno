@@ -1,0 +1,38 @@
+{
+  "area": {"id": "salute", "nome": "Salute"},
+  "skills": [{"id": "stress", "nome": "Stress", "descrizione": "Capire la risposta allo stress e abbassarne il peso quando dura."}],
+  "pagine": [
+    {
+      "id": "salute-stress-1",
+      "skill": "stress",
+      "livello": 1,
+      "titolo": "Perché lo stress non si spegne, e quattro leve per abbassarlo",
+      "libro": {"titolo": "Why Zebras Don't Get Ulcers", "autore": "Robert M. Sapolsky", "anno": 1994},
+      "paragrafi": [
+        "Robert Sapolsky, biologo di Stanford, parte da una zebra inseguita da un leone. In pochi secondi il corpo libera energia, accelera il cuore e rimanda ciò che può aspettare: digestione, riparazione, riproduzione. Se la zebra si salva, il sistema rientra. È una risposta ottima per un'emergenza breve.",
+        "Tu attivi lo stesso sistema pensando a una scadenza, a una rata, a una frase detta dal capo. La minaccia non finisce con una corsa: resta in testa per giorni. Ormoni come i glucocorticoidi, utili nel breve periodo, diventano dannosi quando restano alti a lungo. Il guaio non è provare stress, è non uscirne mai. Per questo l'obiettivo realistico non è una vita senza pressione, ma una vita con momenti veri di rientro.",
+        "Il libro mostra che a parità di problema il carico cambia in base ad alcuni fattori psicologici, e quattro si possono allenare. Il primo è uno sfogo: un'attività in cui scaricare la tensione, come camminare veloce, fare sport, suonare. Lo sfogo non deve essere un'altra persona su cui rifarsi. Il secondo è il sostegno sociale: qualcuno con cui stare, non solo contatti. Il terzo è la prevedibilità: sapere quando arriva il colpo permette di rilassarsi quando non arriva. Il quarto è il senso di controllo: poter agire su una parte della situazione.",
+        "Attenzione alle sfumature, che sono la parte più utile. Un avviso aiuta solo se arriva con il giusto anticipo. Il controllo protegge con problemi piccoli o medi; davanti a una disgrazia enorme, convincerti che avresti potuto evitarla ti schiaccia. In quei casi serve accettare ciò che non dipende da te e cercare vicinanza.",
+        "Per usarlo, prendi il problema che ti occupa di più e disegna quattro caselle, una per fattore. Dove posso scaricare la tensione? Chi può starmi accanto? Che informazione renderebbe più chiaro quando e cosa succede? Qual è la prima azione che dipende da me? Compila e scegli una sola casella da attivare oggi.",
+        "Se insonnia, palpitazioni, dolori, umore nero o consumo di alcol aumentano e durano settimane, non attribuire tutto allo stress: fatti vedere dal medico. Dolore al petto o fiato corto improvviso sono urgenze. Se arrivano pensieri di farti del male, chiedi aiuto subito."
+      ],
+      "azione": "Disegna le quattro caselle (sfogo, sostegno, prevedibilità, controllo) per il problema di questi giorni e completa una sola azione entro stasera.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il meccanismo ha due tempi. Il primo è rapido: il sistema nervoso simpatico prepara il corpo all'azione. Il secondo, più lento, passa dagli ormoni delle ghiandole surrenali. Entrambi spostano risorse dal domani all'adesso. Se l'adesso non finisce, sonno, difese, memoria e pressione ne pagano il prezzo.",
+          "Esempio. Aspetti una riorganizzazione in azienda. Non puoi decidere l'esito. Puoi chiedere quando verrà comunicato, così smetti di aspettarlo ogni ora; aggiornare il curriculum, che dipende da te; fissare una camminata dopo il lavoro; parlare con un collega fidato senza trasformare ogni pausa in un processo. Il problema resta identico, ma non occupa più tutta la giornata: hai dato un confine all'attesa e un compito alla parte di te che vorrebbe fare qualcosa. Se arriva la brutta notizia, le stesse leve ti serviranno ancora.",
+          "Esercizio di 7 giorni. Ogni sera dai un voto da 0 a 10 alla tensione e scrivi che cosa l'ha accesa. Giorni 1 e 2: solo osserva. Giorno 3: 30 minuti di movimento. Giorno 4: chiama o incontra una persona. Giorno 5: chiedi un'informazione che ti manca. Giorno 6: completa un'azione piccola sul problema. Giorno 7: confronta i voti e tieni le due leve che hanno funzionato."
+        ],
+        "domande": [
+          "Quale preoccupazione tratti come un'emergenza anche se non puoi agire adesso?",
+          "Il tuo modo di sfogarti pesa su qualcun altro?"
+        ],
+        "limiti": "Molte dimostrazioni vengono da ratti e babbuini: il passaggio alle persone non è automatico. Il titolo non va preso alla lettera: la maggior parte delle ulcere dipende dal batterio Helicobacter pylori o da farmaci antinfiammatori, e vanno curate dal medico. Povertà, lavoro precario e violenza non si risolvono con quattro caselle."
+      },
+      "fonti": [
+        {"titolo": "Greater Good: How to relieve stress (Sapolsky)", "url": "https://greatergood.berkeley.edu/article/item/how_to_relieve_stress"},
+        {"titolo": "Why Zebras Don't Get Ulcers, Wikipedia", "url": "https://en.wikipedia.org/wiki/Why_Zebras_Don%27t_Get_Ulcers"}
+      ]
+    }
+  ]
+}

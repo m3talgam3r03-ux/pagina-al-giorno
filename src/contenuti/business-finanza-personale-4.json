@@ -1,0 +1,52 @@
+{
+  "area": {
+    "id": "business",
+    "nome": "Business e soldi"
+  },
+  "skills": [
+    {
+      "id": "finanza-personale",
+      "nome": "Finanza personale",
+      "descrizione": "Gestire, risparmiare e far crescere i propri soldi con metodo"
+    }
+  ],
+  "pagine": [
+    {
+      "id": "business-finanza-personale-4",
+      "skill": "finanza-personale",
+      "livello": 2,
+      "titolo": "Quando i soldi mancano, la testa si restringe",
+      "libro": {
+        "titolo": "Scarcity",
+        "autore": "Sendhil Mullainathan e Eldar Shafir",
+        "anno": 2013
+      },
+      "paragrafi": [
+        "Se un amico non riesce a risparmiare, la spiegazione più comoda è che sia poco disciplinato. Sendhil Mullainathan ed Eldar Shafir propongono un'altra lettura: chi ha troppo poco di qualcosa, che sia denaro, tempo o cibo, ragiona in modo diverso. La mancanza occupa la mente e lascia meno spazio a tutto il resto. Per questo comportamenti che sembrano imprudenti possono essere il risultato della situazione, e non di un carattere difettoso.",
+        "Gli autori chiamano questo effetto tassa sulla capacità mentale. Un esperimento su persone avvicinate in un centro commerciale lo mostra. Ai partecipanti si chiedeva di pensare a come affrontare una riparazione dell'auto, prima da 300 dollari e poi da 3.000, e poi di fare un test di ragionamento. Con la spesa piccola, ricchi e poveri se la cavavano allo stesso modo. Con quella grande, i meno abbienti peggioravano nettamente, mentre i più abbienti no. Quando le domande non riguardavano i soldi, la differenza spariva.",
+        "Il secondo studio riguarda i coltivatori di canna da zucchero in India, che incassano quasi tutto il reddito in un'unica volta, al raccolto. Gli stessi agricoltori andavano peggio nei test prima della raccolta e meglio dopo aver ricevuto il pagamento. Poiché il confronto è fatto sulla stessa persona e le date del raccolto variano, la spiegazione più semplice è che a cambiare fossero le preoccupazioni sui soldi, non la persona.",
+        "Cosa farne? Prima di tutto, non giudicarti troppo severamente quando sei sotto pressione: le tue scelte peggiori capitano spesso nei mesi in cui il denaro è più corto. Poi, rendi i soldi meno dipendenti dalla forza di volontà. Meccanismi automatici, scadenze ben spaziate e un margine di sicurezza evitano che un piccolo errore faccia crollare tutto.",
+        "Gli autori applicano la stessa idea ai programmi di aiuto: invece di incolpare chi sbaglia, progettare in modo che gli sbagli perdonino. Un corso in cui perdere una lezione significa essere espulsi punisce chi è più in difficoltà; uno in cui puoi recuperare la settimana dopo lo protegge. Vale anche per le tue regole personali. Anche una piccola riserva di tempo e di denaro, messa da parte prima del bisogno, riduce quella tassa mentale, perché toglie dalla testa una preoccupazione costante."
+      ],
+      "azione": "Scegli il pagamento che ti ha creato più stress negli ultimi mesi e imposta oggi un promemoria o un addebito automatico per non doverci pensare.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il meccanismo. Se una cosa urgente ti assorbe, gran parte dell'attenzione va lì. Risolvi quel problema con più energia, ma trascuri le conseguenze lontane: la bolletta tra due mesi, la polizza, il risparmio. Il restringimento aiuta nell'emergenza e danneggia la pianificazione.",
+          "Esempio. Hai uno stipendio al mese e tre scadenze nello stesso giorno. Non ti basta un buon proposito: sposta due scadenze a date diverse, crea un conto separato per le spese annuali e fai un trasferimento automatico il giorno dopo lo stipendio. Così quando la settimana va male non devi ricordarti nulla.",
+          "Esercizio di 7 giorni. Giorno 1: elenca le scadenze fisse del prossimo trimestre con importi e date. Giorno 2: segna quelle che cadono insieme. Giorno 3: chiedi di spostarne due, dove possibile. Giorno 4: attiva un addebito o un promemoria per ciascuna. Giorno 5: apri un contenitore separato per le spese non mensili. Giorno 6: scrivi una regola che permetta un errore senza conseguenze gravi. Giorno 7: controlla che tutto funzioni senza che tu debba ricordare."
+        ],
+        "domande": [
+          "In quali periodi prendi le decisioni di cui ti penti di più?",
+          "Quale tua regola cade al primo imprevisto e come potresti renderla più tollerante?"
+        ],
+        "limiti": "La tesi che la scarsità peggiori il ragionamento di chiunque ne sia colpito è, come ammettono gli autori, controversa in alcuni ambienti. Gli esperimenti si basano su scenari ipotetici e su gruppi specifici, e il risultato in laboratorio non dice di quanto cambi la vita reale. Il libro non è una guida per uscire dai debiti: se hai difficoltà serie, parlane con un consulente o con un servizio di assistenza ai debitori."
+      },
+      "fonti": [
+        {
+          "titolo": "Harvard Magazine, The Science of Scarcity",
+          "url": "https://www.harvardmagazine.com/2015/05/the-science-of-scarcity"
+        }
+      ]
+    }
+  ]
+}

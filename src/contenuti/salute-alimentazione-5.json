@@ -1,0 +1,39 @@
+{
+  "area": {"id": "salute", "nome": "Salute"},
+  "skills": [{"id": "alimentazione", "nome": "Alimentazione", "descrizione": "Comporre pasti sensati e leggere il cibo senza inseguire mode."}],
+  "pagine": [
+    {
+      "id": "salute-alimentazione-5",
+      "skill": "alimentazione",
+      "livello": 3,
+      "titolo": "Il corpo fa i conti: movimento e cibo hanno compiti diversi",
+      "libro": {"titolo": "Burn", "autore": "Herman Pontzer", "anno": 2021},
+      "paragrafi": [
+        "Herman Pontzer è un antropologo che misura quanta energia consumano esseri umani e altri primati. Andò a studiare gli Hadza, un popolo di cacciatori e raccoglitori della Tanzania, aspettandosi un consumo molto alto: camminano, scavano, trasportano, senza macchine. Usò un metodo che segue nel corpo un'acqua marcata, affidabile per misurare la spesa di giorni interi.",
+        "Il risultato lo sorprese. Tenendo conto di corporatura, grasso ed età, uomini e donne Hadza consumavano ogni giorno più o meno quanto adulti sedentari di Stati Uniti ed Europa. Da qui l'idea centrale di Burn: il dispendio quotidiano non cresce senza limiti con il movimento. Quando ti muovi di più, il corpo risparmia in parte altrove, per esempio in funzioni come immunità, riproduzione e risposta allo stress.",
+        "La maggior parte delle tue calorie, infatti, non serve a muoverti: serve a far funzionare cervello, organi e difese. È un bilancio, e una voce in più può ridurne altre.",
+        "La conseguenza per il peso è scomoda. L'esercizio da solo è uno strumento debole per dimagrire: secondo Pontzer anche un anno di impegno costante porta in media una perdita modesta, di un paio di chili o poco meno. La leva principale è quanto mangi. E il corpo tende a difendere il peso che ha, perciò le diete lampo rimbalzano facilmente.",
+        "Questo non rende inutile muoversi, anzi. Per Pontzer proprio quel risparmio altrove può spiegare parte dei benefici: meno infiammazione, una risposta allo stress più contenuta, ormoni in intervalli più sani, meno rischio di diverse malattie e un aiuto all'umore. Cibo e movimento sono due strumenti per due lavori diversi.",
+        "In pratica: non usare l'allenamento per pagare un pasto e non fidarti troppo delle calorie bruciate che segna l'orologio. Muoviti per salute, forza e testa; guarda ai pasti, con calma, se il tema è il peso. Prima di una dieta o di un programma impegnativo senti un medico, soprattutto con malattie del cuore, diabete, farmaci, gravidanza o una storia di disturbi alimentari."
+      ],
+      "azione": "Scegli oggi una camminata o un'attività che ti piace e scrivi accanto un motivo di salute che non riguarda le calorie.",
+      "approfondimento": {
+        "paragrafi": [
+          "Per capire il meccanismo, confronta due modelli. In quello additivo ogni passo si somma al totale: cammini di più, consumi di più in proporzione. In quello vincolato all'inizio il totale sale, poi cresce sempre meno perché il corpo compensa. In uno studio del 2016 su adulti di cinque popolazioni, Pontzer e colleghi trovarono un legame tra attività e dispendio molto più forte ai livelli bassi di movimento.",
+          "Esempio. Piero ricomincia a correre e si concede ogni volta un dolce abbondante. Dopo due mesi il peso non cambia e pensa di smettere. Cambia criterio: tiene la corsa perché dorme meglio e ha più fiato, e separa la questione del cibo, guardando bevande dolci e spuntini automatici.",
+          "Esercizio di 7 giorni. Ogni giorno muoviti in un modo sostenibile e segna fiato, umore e sonno, non le calorie. In parallelo annota cosa bevi e cosa mangi fuori pasto, senza vietarti nulla. Il settimo giorno scegli una sola abitudine di cibo da modificare e una di movimento da tenere."
+        ],
+        "domande": [
+          "Ti alleni per stare meglio o per rimediare a ciò che hai mangiato?",
+          "Quale beneficio del movimento noti prima di qualsiasi cambiamento sulla bilancia?"
+        ],
+        "limiti": "Il modello del bilancio vincolato è contestato. Alcuni ricercatori giudicano le prove deboli per metodo e statistica, osservano che molti dati sono confronti trasversali e che atleti e contadini possono superare i presunti limiti. In uno studio su anziani il comportamento era vicino al modello additivo in chi mangiava più di quanto consumava e a quello vincolato in chi era in deficit. La compensazione, quando c'è, è parziale e varia tra persone. Il movimento può aiutare a mantenere il peso e fa bene comunque."
+      },
+      "fonti": [
+        {"titolo": "Harvard GSAS: Charting the Economics of Life, intervista a Herman Pontzer", "url": "https://gsas.harvard.edu/news/charting-economics-life"},
+        {"titolo": "Duke School of Medicine: Why exercise doesn't burn more calories", "url": "https://medschool.duke.edu/stories/why-exercise-doesnt-burn-more-calories-and-why-thats-not-point"},
+        {"titolo": "Penguin Random House: Burn, di Herman Pontzer", "url": "https://www.penguinrandomhouse.com/books/603894/burn-by-herman-pontzer-phd/"}
+      ]
+    }
+  ]
+}

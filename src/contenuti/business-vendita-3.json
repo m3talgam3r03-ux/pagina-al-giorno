@@ -1,0 +1,34 @@
+{
+  "area": {"id": "business", "nome": "Business e soldi"},
+  "skills": [{"id": "vendita", "nome": "Vendita", "descrizione": "Capire cosa serve al cliente e aiutarlo a decidere"}],
+  "pagine": [
+    {
+      "id": "business-vendita-3",
+      "skill": "vendita",
+      "livello": 3,
+      "titolo": "Il cliente è convinto ma non decide: cosa fare",
+      "libro": {"titolo": "The JOLT Effect", "autore": "Matthew Dixon e Ted McKenna", "anno": 2022},
+      "paragrafi": [
+        "Hai fatto tutto bene: il cliente riconosce il problema, apprezza la soluzione, dice che vuole procedere. Poi rimanda, chiede un'altra demo, sparisce. Matthew Dixon e Ted McKenna hanno analizzato con strumenti automatici circa due milioni e mezzo di conversazioni commerciali registrate e stimano che tra il 40 e il 60 per cento delle trattative perse finisca così: non vince un concorrente, semplicemente non si decide.",
+        "La loro distinzione è il punto utile. Un cliente può restare fermo perché preferisce la situazione attuale, oppure perché ha paura di commettere un errore. Secondo gli autori la prima causa spiega meno della metà dei casi. La seconda pesa di più: chi non fa nulla difficilmente viene incolpato, chi compra la cosa sbagliata sì. La reazione istintiva del venditore, cioè ripetere quanto si perde a non agire, funziona contro la preferenza per lo stato attuale ma peggiora la paura di sbagliare. Nei loro dati insistere sul timore di perdere un'occasione, quando il cliente è già indeciso, aumenta l'indecisione nella grande maggioranza dei casi.",
+        "La proposta si riassume nella sigla JOLT. J, giudica il livello di indecisione: ascolta i segnali, come il bisogno di altre informazioni senza fine o la fatica a scegliere tra opzioni, e tienine conto anche nelle previsioni di chiusura. O, offri una raccomandazione: invece di chiedere quale versione preferisce, digli quale prenderesti al suo posto e perché. L, limita l'esplorazione: anticipa le obiezioni, rispondi in modo diretto e non alimentare richieste che non cambiano la scelta. T, togli rischio dal tavolo: partenza graduale, obiettivi intermedi scritti, assistenza dedicata nei primi mesi, condizioni di uscita chiare.",
+        "L'ordine mentale è questo: prima si dimostra che cambiare conviene, poi, se il cliente è d'accordo ma immobile, si smette di dimostrarlo e si lavora sulla sicurezza della scelta. Sono due conversazioni diverse e confonderle costa caro.",
+        "In pratica, quando senti «ci devo pensare», non rispondere con un altro vantaggio e non offrire subito uno sconto. Chiedi che cosa lo preoccupa di più: scegliere la configurazione sbagliata, non avere studiato abbastanza, non ottenere il risultato promesso. A ciascuna paura corrisponde una mossa diversa, rispettivamente una raccomandazione netta, un confine alle ricerche, una protezione concreta."
+      ],
+      "azione": "Prendi una trattativa ferma, scrivi quale delle tre paure la blocca e manda a te stesso la raccomandazione in tre righe che gli faresti.",
+      "approfondimento": {
+        "paragrafi": [
+          "Esempio. Un'azienda valuta tre pacchetti di un servizio e da un mese chiede confronti. Versione debole: «Ecco un'altra tabella, fateci sapere». Versione JOLT: «Per le vostre dimensioni partirei dal pacchetto intermedio. Il più grande comprende funzioni che nel primo anno non usereste. Proviamo su una sola sede per due mesi, con due risultati concordati per iscritto; se mancano, ci fermiamo». Hai scelto per quanto ti compete, ridotto le opzioni e reso l'errore reversibile.",
+          "Raccomandare richiede competenza e onestà: se consigli sempre il pacchetto più caro, perdi proprio la fiducia che ti serve. E ogni protezione promessa va poi mantenuta e deve essere sostenibile per i tuoi margini.",
+          "Esercizio di 7 giorni. Giorno 1: elenca le trattative ferme da oltre due settimane. Giorno 2: assegna a ciascuna un livello di indecisione basso, medio o alto, con le frasi che lo giustificano. Giorni 3-5: in tre di esse sostituisci la domanda aperta sulle preferenze con una raccomandazione motivata. Giorno 6: scrivi due modi per ridurre il rischio del primo acquisto. Giorno 7: registra quali clienti hanno fatto un passo concreto. Se uno resta immobile anche così, abbassa la probabilità di chiusura nelle tue previsioni e dedica il tempo alle trattative che si muovono."
+        ],
+        "domande": [
+          "Quando un cliente esita, aggiungi informazioni o ne togli?",
+          "Quale garanzia potresti offrire davvero senza rimetterci?"
+        ],
+        "limiti": "I numeri vengono dagli autori, che offrono consulenza e formazione sul tema: il metodo di analisi e il modo di misurare l'indecisione non sono verificabili in modo indipendente. Il confronto è osservazionale, quindi i venditori migliori potrebbero differire anche per altre ragioni. Nelle vendite semplici o d'impulso il modello serve poco."
+      },
+      "fonti": [{"titolo": "CustomerThink, intervista a Matt Dixon", "url": "https://customerthink.com/the-problem-of-customer-indecision-and-how-to-get-over-it-interview-with-matt-dixon/"}]
+    }
+  ]
+}

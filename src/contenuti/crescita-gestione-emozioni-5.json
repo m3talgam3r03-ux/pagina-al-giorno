@@ -1,0 +1,38 @@
+{
+  "area": {"id": "crescita", "nome": "Crescita personale"},
+  "skills": [{"id": "gestione-emozioni", "nome": "Gestione delle emozioni", "descrizione": "Capire cosa senti e scegliere come muoverti senza farti guidare dall'impulso"}],
+  "pagine": [
+    {
+      "id": "crescita-gestione-emozioni-5",
+      "skill": "gestione-emozioni",
+      "livello": 3,
+      "titolo": "Smetti di inseguire la calma e agisci per ciò che conta",
+      "libro": {"titolo": "The Happiness Trap", "autore": "Russ Harris", "anno": 2007},
+      "paragrafi": [
+        "Russ Harris, medico e formatore, parte da una tesi scomoda: l'idea di dover stare bene in ogni momento è una trappola. La mente umana si è sviluppata per individuare pericoli, confrontarsi con il gruppo e volere sempre qualcosa in più, e oggi quelle abitudini producono preoccupazione, paragoni e desideri senza fine. Quando provi a eliminare a ogni costo ciò che ti pesa, la lotta stessa diventa un secondo problema. Per questo il libro, basato sulla terapia dell'accettazione e dell'impegno, propone di cambiare il rapporto con pensieri e sensazioni invece di cercare di cancellarli.",
+        "Il primo strumento si chiama defusione. Siamo fusi con un pensiero quando lo scambiamo per la realtà: sono un fallimento sembra una constatazione. Defonderti significa guardare il pensiero come una storia che la mente racconta e chiederti se ti serve, non se è vero. Non devi discuterlo né soffocarlo, e non sei obbligato a obbedirgli.",
+        "Il secondo, l'espansione, riguarda il corpo. Individua la sensazione più scomoda e osserva dimensioni, forma, profondità. Respirare verso quel punto, fare spazio attorno e lasciare che resti senza provare a eliminarla sono le mosse indicate. Non serve a stare meglio all'istante: serve a smettere di trattarla come un nemico.",
+        "Il terzo è il contatto con il presente. Usando i sensi riporti l'attenzione a ciò che hai davanti, invece di vivere nel passato o nel futuro. Harris dà tre motivi: la vita è breve, si può agire solo adesso e solo da lì puoi comportarti secondo ciò che ti importa.",
+        "Qui entrano i valori, che non sono obiettivi. Un obiettivo si completa; un valore descrive come vuoi comportarti e non finisce mai: essere un genitore presente, un collega leale. Ti dicono la direzione, poi li traduci in obiettivi con tempi diversi, da oggi ad anni, e in azioni concrete. Metterle in pratica porterà anche pensieri e sentimenti sgradevoli: è il prezzo, e si continua. Se cadi, la caduta non è definitiva: ti chiedi cosa potresti fare adesso di coerente con i tuoi valori."
+      ],
+      "azione": "Scegli un valore, scrivi un'azione di dieci minuti che lo esprime e falla oggi anche se compare un pensiero o una sensazione scomoda.",
+      "approfondimento": {
+        "paragrafi": [
+          "La differenza decisiva è tra stare bene come condizione per agire e agire anche senza stare bene. Se aspetti di sentirti pronto per parlare con tuo figlio o iniziare una tesi, gli sentimenti diventano il padrone. Con questo approccio il disagio può restare nella stanza mentre fai la cosa.",
+          "Esempio: devi chiamare un parente con cui sei in tensione. Il pensiero è andrà a finire male. Lo riconosci come pensiero, senti la stretta allo stomaco e le fai posto, ti riporti ai sensi, ricordi il valore di essere presente per lui e fai la telefonata di cinque minuti.",
+          "Esercizio di 7 giorni. Giorno 1: scegli un ambito e scrivi due valori. Giorno 2: traducili in un obiettivo per questa settimana. Giorni 3-5: ogni giorno una azione piccola, e quando sale un pensiero scomodo annotalo con la formula «sto avendo il pensiero che». Giorno 6: prova l'espansione su una sensazione per un paio di minuti. Giorno 7: segna quante azioni hai fatto, non quanto ti sei sentito bene, e correggi il piano."
+        ],
+        "domande": [
+          "Quale obiettivo stai rimandando in attesa di un sentimento che non arriva?",
+          "Quale valore hai lasciato fuori dalla settimana?"
+        ],
+        "limiti": "La fonte principale consultata è una sintesi divulgativa che segnala alcuni limiti: la defusione può sembrare un mettere in dubbio la propria percezione e non è facile con pensieri molto persistenti, l'impostazione è piuttosto individuale e conviene anche appoggiarsi agli altri. Il libro non sostituisce una terapia: con ansia o umore bassi che durano o limitano la vita quotidiana, o con pensieri di farti del male, rivolgiti a un medico o a uno psicologo, e in urgenza al 112."
+      },
+      "fonti": [
+        {"titolo": "Shortform, panoramica di The Happiness Trap", "url": "https://www.shortform.com/blog/the-happiness-trap-book/"},
+        {"titolo": "Shortform, sintesi di The Happiness Trap", "url": "https://www.shortform.com/pdf/the-happiness-trap-pdf-russ-harris"},
+        {"titolo": "Wikipedia, The Happiness Trap", "url": "https://en.wikipedia.org/wiki/The_Happiness_Trap"}
+      ]
+    }
+  ]
+}

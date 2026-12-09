@@ -1,0 +1,23 @@
+{"schemi": [{
+  "id": "sport-recupero-4",
+  "mappa": {
+    "centro": "Recupero progettato",
+    "rami": [
+      {"nome": "Tre basi", "punti": ["Dormire", "Mangiare adeguatamente", "Gestire lo stress"]},
+      {"nome": "Tecniche sopra", "punti": ["Massaggio, meditazione, yoga", "Distingui effetto reale e marketing"]},
+      {"nome": "Misurare", "punti": ["Sonno e risveglio", "Sensazioni delle gambe"]},
+      {"nome": "Dal medico", "punti": ["Valori bassi per settimane", "Peso che cala, palpitazioni"]}
+    ]
+  },
+  "grafico": {
+    "tipo": "passi",
+    "titolo": "Ordine di priorità del recupero",
+    "voci": [
+      {"etichetta": "Basi: sonno, cibo, stress"},
+      {"etichetta": "Misura il tuo stato"},
+      {"etichetta": "Tecniche mirate"},
+      {"etichetta": "Verifica dopo due settimane"}
+    ],
+    "dal_testo": "Il piano più utile per te è corto, scritto e verificato dopo due settimane."
+  }
+}]}

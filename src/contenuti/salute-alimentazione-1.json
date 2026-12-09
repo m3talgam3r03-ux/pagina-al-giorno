@@ -1,0 +1,38 @@
+{
+  "area": {"id": "salute", "nome": "Salute"},
+  "skills": [{"id": "alimentazione", "nome": "Alimentazione", "descrizione": "Comporre pasti sensati e leggere il cibo senza inseguire mode."}],
+  "pagine": [
+    {
+      "id": "salute-alimentazione-1",
+      "skill": "alimentazione",
+      "livello": 1,
+      "titolo": "Riparti dal cibo, non dai nutrienti",
+      "libro": {"titolo": "In Defense of Food", "autore": "Michael Pollan", "anno": 2008},
+      "paragrafi": [
+        "Michael Pollan, giornalista, parte da un paradosso: più parliamo di nutrienti, più sembra difficile mangiare bene. Chiama nutrizionismo l'idea che un alimento valga solo per le sostanze che contiene. Con questa lente un biscotto con fibre aggiunte può sembrare più sano di una pera, che sull'etichetta non promette niente. La scienza della nutrizione, intanto, cambia bersaglio: un periodo sono i grassi, un altro i carboidrati, un altro le proteine.",
+        "La sua risposta si riassume in tre indicazioni: mangia cibo vero, non troppo, soprattutto vegetale. Cibo vero significa alimenti che riconosci per quello che sono: verdura, frutta, legumi, cereali, uova, pesce, yogurt, carne, olio. Il suo criterio pratico è chiederti se una persona di qualche generazione fa lo avrebbe riconosciuto come cibo. Un prodotto pieno di ingredienti che non terresti in cucina, o coperto di promesse salutistiche, merita un secondo sguardo.",
+        "Soprattutto vegetale non vuol dire obbligatoriamente vegetariano. Vuol dire invertire le proporzioni: la verdura e i legumi occupano il centro del piatto, la carne diventa una parte più piccola. Non troppo riguarda anche il modo: pasti seduti, porzioni scelte prima, più tempo per cucinare e mangiare, meno spuntini fatti davanti a uno schermo.",
+        "Le indicazioni dell'Organizzazione Mondiale della Sanità danno dei numeri utili per controllare la direzione: per un adulto almeno 400 grammi al giorno tra frutta e verdura, almeno 25 grammi di fibre dagli alimenti, meno di 5 grammi di sale, zuccheri liberi sotto il 10 per cento dell'energia quotidiana.",
+        "La competenza da allenare è la spesa, perché in casa mangi quello che hai comprato. Fai una lista con quattro gruppi: due o tre verdure di stagione, frutta, un legume, un cereale integrale. Aggiungi le fonti di proteine che usi di solito. Poi scegli tre cene semplici che sai già preparare. Non ti servono ricette nuove ogni sera: ti serve non arrivare alle otto con il frigorifero vuoto.",
+        "Cambia una cosa alla volta. Sostituire la bibita quotidiana con acqua, o aggiungere una porzione di verdura a pranzo, vale più di una rivoluzione che dura quattro giorni. Se sei incinta, hai diabete, problemi renali o una storia di disturbi alimentari, concorda i cambiamenti con il medico o un dietista."
+      ],
+      "azione": "Al prossimo pasto riempi per prima la metà del piatto con verdura, poi aggiungi il resto.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il meccanismo è soprattutto di ambiente. Le regole semplici resistono quando sei stanco, i calcoli no. Un alimento intero porta con sé acqua e fibre, riempie e si mangia più lentamente; guardare il pasto invece del singolo nutriente ti evita di compensare una scelta scadente con una scritta sulla confezione. Anche la visibilità conta: la frutta lavata sul tavolo viene scelta più facilmente di quella dimenticata in fondo al frigorifero. Prepara quindi la scelta buona in anticipo e rendi un po' più scomoda quella che vuoi ridurre.",
+          "Esempio. Pranzo abituale: panino confezionato, merendina, bibita. Versione nuova senza cucinare: pane integrale, ceci in barattolo sciacquati, pomodori, olio, un frutto, acqua. I ceci in barattolo e le verdure surgelate sono lavorati, ma restano ottimi alleati.",
+          "Esercizio di 7 giorni. Giorno 1: scrivi che cosa hai mangiato, senza giudicare. Giorno 2: fai la spesa con la lista dei quattro gruppi. Giorno 3: una cena con un legume. Giorno 4: solo acqua, caffè o tè non zuccherati. Giorno 5: un pasto intero senza schermi. Giorno 6: cucina doppio e conserva. Giorno 7: conta quante porzioni di frutta e verdura hai mangiato in media e scegli l'abitudine da tenere."
+        ],
+        "domande": [
+          "Quale prodotto compri soprattutto per ciò che promette sulla confezione?",
+          "In quale momento della giornata decidi cosa mangiare quando hai già fame?"
+        ],
+        "limiti": "È un saggio giornalistico, non una linea guida, e la sua visione del sistema alimentare è stata contestata. Il criterio del riconoscimento da parte degli antenati è una scorciatoia: ci sono cibi tradizionali poco salutari e cibi moderni utili. I nutrienti contano quando c'è un bisogno specifico, per esempio vitamina B12 in una dieta vegana o folati in gravidanza. Tempo e denaro per cucinare non sono uguali per tutti."
+      },
+      "fonti": [
+        {"titolo": "In Defense of Food, Wikipedia", "url": "https://en.wikipedia.org/wiki/In_Defense_of_Food"},
+        {"titolo": "OMS: Healthy diet", "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{"schemi": [
+  {
+    "id": "crescita-gestione-emozioni-4",
+    "mappa": {"centro": "Emozione come dato", "rami": [
+      {"nome": "Due trappole", "punti": ["Ingoiare e andare avanti", "Rimuginare senza capire"]},
+      {"nome": "Distanza", "punti": ["Dai un nome preciso", "Ho il pensiero che"]},
+      {"nome": "Messaggio", "punti": ["Un'informazione, non un ordine", "Indica un tuo valore"]},
+      {"nome": "Mossa", "punti": ["Un piccolo ritocco", "Ripetuto nel tempo"]}
+    ]},
+    "grafico": {"tipo": "passi", "titolo": "Dal sentire al ritocco", "voci": [
+      {"etichetta": "Ammetti ciò che senti"},
+      {"etichetta": "Dai un nome preciso"},
+      {"etichetta": "Chiedi quale valore tocca"},
+      {"etichetta": "Fai un ritocco piccolo"}
+    ], "dal_testo": "Il passo finale è piccolo."}
+  }
+]}

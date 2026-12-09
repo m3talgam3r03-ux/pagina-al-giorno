@@ -1,0 +1,34 @@
+{
+  "area": {"id": "sport", "nome": "Sport"},
+  "skills": [{"id": "mentalita-atleta", "nome": "Mentalità da atleta", "descrizione": "Attenzione, gestione degli errori e tenuta sotto pressione."}],
+  "pagine": [
+    {
+      "id": "sport-mentalita-atleta-2",
+      "skill": "mentalita-atleta",
+      "livello": 2,
+      "titolo": "Prepara prima il modo di ritrovare la concentrazione",
+      "libro": {"titolo": "In Pursuit of Excellence", "autore": "Terry Orlick", "anno": 1980},
+      "paragrafi": [
+        "Nessun atleta resta concentrato senza interruzioni. La differenza la fa il tempo che impiega a tornare. Orlick, psicologo dello sport canadese che ha lavorato a lungo con atleti olimpici, mette la concentrazione al centro di un insieme di elementi che comprende impegno, fiducia, preparazione mentale, immagini positive, controllo delle distrazioni e apprendimento continuo. La concentrazione, per lui, è un'abilità che si allena, non un dono.",
+        "Distingue due piani. Il piano di focus serve ad allungare il tempo in cui sei dentro ciò che fai. Il piano di rifocalizzazione serve ad accorciare il tempo in cui sei distratto, arrabbiato o teso. Il primo risponde alla domanda: dove sta la mia attenzione quando rendo al meglio? Il secondo alla domanda: che cosa faccio quando se ne va?",
+        "Per il primo, ripensa a due o tre prestazioni riuscite. A che cosa prestavi attenzione prima e durante? Che cosa ignoravi? Di solito emergono cose concrete: il primo appoggio, la palla, la voce di un compagno, il ritmo. Riducile a un promemoria di poche parole, per esempio guarda e spingi, e provalo in allenamento prima di usarlo in gara.",
+        "Per il secondo, compila quattro colonne. Nella prima elenca le situazioni che ti fanno uscire: una decisione dell'arbitro, un errore, un avversario che provoca, un ritardo. Nella seconda scrivi la tua reazione abituale, senza abbellirla. Nella terza la reazione che preferiresti. Nella quarta il promemoria che ti porta lì. Una riga potrebbe essere: errore al servizio, abbasso la testa e affretto il punto dopo; voglio respirare e scegliere il bersaglio; promemoria: prossimo punto, bersaglio.",
+        "Il principio che tiene insieme tutto è lavorare su ciò che controlli e sul passo successivo. L'arbitro, il meteo e il risultato finale non rispondono alle tue istruzioni; la tua posizione, il tuo sguardo e la prossima azione sì. Il piano va provato come un gesto tecnico: durante l'allenamento crea apposta piccole distrazioni, esegui la reazione scelta e osserva se funziona. Dopo la gara rivedilo. Che cosa ti ha tolto l'attenzione? Quanto ci hai messo a tornare? Il promemoria era abbastanza corto da ricordarlo con il cuore a mille? Cambia una cosa per volta e conserva quelle che hanno retto."
+      ],
+      "azione": "Compila una riga del piano di rifocalizzazione: la distrazione più frequente, la reazione di sempre, quella che vuoi e due parole per arrivarci.",
+      "approfondimento": {
+        "paragrafi": [
+          "Decidere in anticipo toglie lavoro al momento peggiore. Quando sei agitato è difficile inventare una buona risposta; è più facile eseguirne una già provata e agganciata a una situazione precisa. Il promemoria deve indicare un'azione o un punto da guardare, non uno stato d'animo da imporsi.",
+          "Esempio. Corri una gara e al terzo chilometro ti superano in gruppo. Reazione abituale: accelero di colpo. Reazione preferita: controllo il mio passo e aspetto il riferimento che avevo stabilito. Promemoria: il mio ritmo.",
+          "Esercizio di 7 giorni: nei primi due giorni annota ogni calo di attenzione e che cosa l'ha provocato. Il terzo scegli le due situazioni più frequenti e completa le quattro colonne. Dal quarto al sesto provale in allenamento, anche chiedendo a un compagno di disturbarti in modo concordato e sicuro. Il settimo valuta ogni riga da 1 a 10 per facilità di ricordo ed efficacia, poi riscrivi quella con il voto più basso. Tieni il foglio nella borsa e rileggilo durante il riscaldamento: una sola riga alla volta, quella legata alla situazione che oggi ritieni più probabile, così arrivi alla prova con una risposta già pronta e non con un elenco."
+        ],
+        "domande": [
+          "Quale situazione ti toglie più attenzione, e quanto è davvero imprevedibile?",
+          "Il tuo promemoria dice che cosa fare o soltanto che cosa evitare?"
+        ],
+        "limiti": "L'approccio di Orlick nasce soprattutto da interviste e lavoro sul campo con atleti di alto livello, e non è verificato come pacchetto unico. Una meta-analisi del 2024 sugli interventi psicologici (Reinebo e colleghi) trova effetti medi favorevoli, ma quelli dell'allenamento di abilità mentali perdono significatività quando si escludono studi non randomizzati e misure soggettive di prestazione. Trattalo come un esperimento su di te. Non sostituisce un aiuto professionale se ansia, panico o umore basso ti limitano."
+      },
+      "fonti": [{"titolo": "Terry Orlick, Focusing for Excellence (materiale di un seminario CONI, 2016)", "url": "https://abruzzo.coni.it/images/abruzzo/Seminario_CONI_Chieti_07.05.2016_Terry_Orlick.pdf"}]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "area": {"id": "sport", "nome": "Sport"},
+  "skills": [{"id": "mentalita-atleta", "nome": "Mentalità da atleta", "descrizione": "Attenzione, gestione degli errori e tenuta sotto pressione."}],
+  "pagine": [
+    {
+      "id": "sport-mentalita-atleta-1",
+      "skill": "mentalita-atleta",
+      "livello": 1,
+      "titolo": "Osserva il colpo invece di insultarti",
+      "libro": {"titolo": "The Inner Game of Tennis", "autore": "W. Timothy Gallwey", "anno": 1974},
+      "paragrafi": [
+        "Sbagli un colpo facile e in testa parte la telecronaca: sei il solito, piega le ginocchia, non buttarla fuori. Al colpo successivo sei rigido e sbagli di nuovo. Gallwey, maestro di tennis, descrive questa situazione come un rapporto tra due parti di te. La prima, che chiama Self 1, è quella che parla, ordina e giudica. La seconda, Self 2, è il corpo con le sue capacità, che esegue.",
+        "Il problema, secondo lui, non è che la prima parte pensi, ma che non si fidi della seconda. Ripete istruzioni, aggiunge tensione, trasforma ogni errore in un verdetto sulla persona. L'alternativa proposta è osservare senza giudicare. Invece di dire che il tuo rovescio fa schifo, noti che la palla è uscita lunga di mezzo metro e che l'hai colpita vicino al corpo. La prima frase ti descrive come incapace, la seconda ti dà qualcosa da usare.",
+        "Un esercizio famoso del libro serve a tenere occupata la parte che commenta. Dici ad alta voce rimbalzo quando la palla tocca terra e colpo quando viene colpita, da te o dall'avversario. Mentre segui questi due istanti hai meno spazio per rimproverarti e guardi meglio la palla. Fuori dal tennis puoi fare lo stesso con il ritmo del respiro mentre corri, il suono del pallone sul piede o il contatto dei piedi a terra durante uno squat.",
+        "Osservare non significa rinunciare a migliorare, né fingere che tutto vada bene. Significa raccogliere informazioni precise prima di intervenire. Spesso conviene anche formarsi un'immagine chiara di ciò che vuoi ottenere, per esempio la traiettoria della palla, e lasciare che il corpo provi, invece di dirigere ogni articolazione a parole.",
+        "Per allenare questa abilità scegli un solo aspetto per volta. Per dieci tiri guarda soltanto dove arriva la palla. Per altri dieci senti soltanto dove si trova il tuo peso. Non correggere subito: descrivi. Noterai che alcune cose cambiano da sole quando le vedi bene, e che altre richiedono davvero un'istruzione tecnica. Anche questo è un risultato, perché sai che cosa chiedere a un allenatore. Il segnale da riconoscere è la differenza tra una frase che parla dell'azione e una che parla di te. La prima aiuta il prossimo gesto, la seconda quasi mai."
+      ],
+      "azione": "Nel prossimo allenamento, dopo ogni errore, di' una sola frase che descriva che cosa è successo, senza aggettivi su di te.",
+      "approfondimento": {
+        "paragrafi": [
+          "La logica è che l'attenzione è limitata. Se la impieghi per commentare, ne resta meno per la palla, il compagno e le sensazioni. Un compito semplice e legato al gesto la riporta dove serve. Non devi zittire i pensieri con la forza: dai loro meno spazio occupandoti di altro.",
+          "Esempio. Giochi a calcio e sbagli un passaggio. Versione giudicante: non ne azzecco una. Versione osservativa: il passaggio era corto, ho guardato il pallone e non il movimento del compagno. Alla ricezione successiva il tuo unico compito è alzare lo sguardo prima che arrivi il pallone.",
+          "Esercizio di 7 giorni: dopo ogni allenamento scrivi tre fatti osservati e nessun voto. Il quarto giorno prova per dieci minuti il rimbalzo-colpo, o il suo equivalente nel tuo sport. Il settimo rileggi le note e cerca un fatto che ritorna almeno due volte: diventa il tema della settimana successiva. Se un compagno ti sente, chiedigli di segnalarti quando ricominci a parlare di te invece che dell'azione. Non contare quante volte succede per colpevolizzarti: ogni segnalazione è soltanto un invito a tornare sulla palla, sul respiro o sul punto di appoggio, e quel ritorno è precisamente l'abilità che stai allenando."
+        ],
+        "domande": [
+          "Che cosa diresti a un compagno che ha appena fatto il tuo stesso errore?",
+          "Quale istruzione ti ripeti più spesso e che effetto ha sul tuo corpo?"
+        ],
+        "limiti": "Il modello dei due Self è una metafora nata dall'esperienza di un istruttore, non una descrizione del cervello verificata. Chi sta imparando un gesto nuovo può aver bisogno di istruzioni esplicite. La ricerca sull'attenzione rivolta all'effetto esterno anziché al corpo, spesso citata a sostegno di idee simili, è stata ridimensionata: una meta-analisi di McKay e colleghi (2024) trova un vantaggio trascurabile dopo la correzione per la distorsione di pubblicazione. Se ansia o autocritica pesano anche fuori dallo sport, parlane con uno psicologo."
+      },
+      "fonti": [
+        {"titolo": "Tennis.com: bounce-hit", "url": "https://www.tennis.com/news/articles/tip-bounce-hit-to-stay-sharp"},
+        {"titolo": "Shortform: i due Self di Gallwey", "url": "https://www.shortform.com/blog/two-selves/"},
+        {"titolo": "McKay et al., Reporting bias, not external focus", "url": "https://experts.mcmaster.ca/scholarly-works/3486012"}
+      ]
+    }
+  ]
+}

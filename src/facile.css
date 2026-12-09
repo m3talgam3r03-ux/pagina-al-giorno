@@ -1,0 +1,49 @@
+/* Riga guida, voce e "Lettura facile" (attiva di partenza, pensata anche per chi è dislessico). */
+.pg-testo { max-width: 64ch; }
+.pg-frase { border-radius: 4px; cursor: pointer; transition: opacity .2s, background-color .2s; }
+.pg-frase.guida, .pg-frase.parlata { background: color-mix(in srgb, var(--tinta) 34%, transparent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--tinta) 34%, transparent); }
+html[data-concentra="si"] .pg-foglio.con-guida .pg-frase:not(.guida):not(.parlata) { opacity: .38; }
+.pg-attrezzi { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+.pg-par-azioni { gap: 8px; flex-wrap: wrap; }
+.pg-voce-barra { position: fixed; z-index: 18; left: 8px; right: 8px; bottom: calc(var(--nav) + 8px + env(safe-area-inset-bottom)); max-width: 440px; margin: 0 auto; display: flex; gap: 8px; align-items: center; padding: 10px; border-radius: 18px; background: var(--fondo-2); border: 1px solid var(--linea); box-shadow: 0 10px 30px rgba(0,0,0,.45); }
+.pg-voce-barra select { flex: 1; padding: 6px 8px; }
+.pg-voce-barra .pg-btn-pieno { color: #10132a; }
+body.pg-ascolto main { padding-bottom: 180px; }
+body.pg-ascolto .pg-avviso { bottom: calc(var(--nav) + 90px); }
+@media (min-width: 900px) { .pg-voce-barra { bottom: 20px; } body.pg-ascolto .pg-avviso { bottom: 100px; } }
+
+.pg-barra { height: auto; min-height: var(--barra); flex-wrap: wrap; padding-top: 6px; padding-bottom: 6px; }
+.pg-barra-azioni { flex-wrap: wrap; justify-content: flex-end; margin-left: auto; gap: 6px; }
+.pg-strumento[aria-pressed="true"] { background: var(--chiaro); color: var(--fondo); }
+
+/* foglio più largo su desktop: il testo resta in colonna, la mappa si apre */
+@media (min-width: 900px) {
+  .pg-foglio { max-width: 960px; }
+  .pg-testata { padding-left: max(40px, calc(50% - 20rem)); padding-right: max(40px, calc(50% - 20rem)); }
+  .pg-corpo { padding-left: 40px; padding-right: 40px; }
+  .pg-corpo > * { max-width: 40rem; margin-left: auto; margin-right: auto; }
+  .pg-corpo > .pg-mappa { max-width: 100%; }
+  .pg-corpo > .pg-par { margin-left: auto; }
+}
+
+html[data-facile="si"] {
+  --sans: Verdana, Tahoma, "Trebuchet MS", "Segoe UI", Roboto, sans-serif;
+  --serif: Verdana, Tahoma, "Trebuchet MS", "Segoe UI", Roboto, sans-serif;
+}
+html[data-facile="si"] * { font-style: normal !important; text-transform: none !important; hyphens: manual !important; }
+html[data-facile="si"] body { letter-spacing: .02em; word-spacing: .08em; line-height: 1.65; }
+html[data-facile="si"] h1, html[data-facile="si"] h2, html[data-facile="si"] h3 { line-height: 1.3; overflow-wrap: break-word; }
+html[data-facile="si"] h1 { font-size: clamp(1.6rem, 6.6vw, 2.5rem); }
+html[data-facile="si"] .pg-copertina h2 { font-size: clamp(1.5rem, 6.6vw, 2rem); }
+html[data-facile="si"] .pg-vuoto, html[data-facile="si"] .pg-stato, html[data-facile="si"] .pg-centro, html[data-facile="si"] .pg-ramo > strong, html[data-facile="si"] .pg-ancora { text-align: left; }
+html[data-facile="si"] .pg-testo, html[data-facile="si"] .pg-azione p, html[data-facile="si"] .pg-voce blockquote {
+  font-size: max(19px, calc(1.1875rem * var(--scala))); line-height: 1.75; letter-spacing: .05em; word-spacing: .16em; max-width: 56ch; text-align: left; }
+html[data-facile="si"] .pg-frase { display: block; margin-bottom: .85em; }
+html[data-facile="si"] .pg-frase:last-child { margin-bottom: 0; }
+html[data-facile="si"][data-tema="carta"] .pg-foglio { --carta: #fbf3df; --inchiostro: #1d1e30; --grigio: #4d4a55; --riga: #e3d8bb; }
+
+@media (max-width: 480px) {
+  .pg-barra { padding-left: 8px; padding-right: 8px; gap: 4px; }
+  .pg-barra-azioni { gap: 4px; }
+  .pg-strumento { min-width: 40px; padding: 0 8px; font-size: .82rem; letter-spacing: 0; }
+}

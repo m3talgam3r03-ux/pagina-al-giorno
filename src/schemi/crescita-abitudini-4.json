@@ -1,0 +1,17 @@
+{"schemi": [
+  {
+    "id": "crescita-abitudini-4",
+    "mappa": {"centro": "Prove di identità", "rami": [
+      {"nome": "Tre strati", "punti": ["Risultati: cosa ottieni", "Processi: cosa fai", "Identità: chi sei"]},
+      {"nome": "Due mosse", "punti": ["Scegli chi vuoi essere", "Accumula piccole vittorie"]},
+      {"nome": "Quattro leve", "punti": ["Evidente e attraente", "Facile e soddisfacente"]},
+      {"nome": "Costanza", "punti": ["Segna una crocetta", "Mai due salti di fila"]}
+    ]},
+    "grafico": {"tipo": "passi", "titolo": "Il giro di un'abitudine", "voci": [
+      {"etichetta": "Segnale"},
+      {"etichetta": "Desiderio"},
+      {"etichetta": "Risposta"},
+      {"etichetta": "Ricompensa"}
+    ], "dal_testo": "un giro in quattro tempi: segnale, desiderio, risposta, ricompensa"}
+  }
+]}

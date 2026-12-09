@@ -1,0 +1,38 @@
+{
+  "area": {"id": "salute", "nome": "Salute"},
+  "skills": [{"id": "alimentazione", "nome": "Alimentazione", "descrizione": "Comporre pasti sensati e leggere il cibo senza inseguire mode."}],
+  "pagine": [
+    {
+      "id": "salute-alimentazione-4",
+      "skill": "alimentazione",
+      "livello": 2,
+      "titolo": "Cambia la tavola prima di chiedere forza di volontà",
+      "libro": {"titolo": "The Hungry Brain", "autore": "Stephan J. Guyenet", "anno": 2017},
+      "paragrafi": [
+        "Stephan Guyenet, neuroscienziato, parte da una domanda: perché si mangia più del necessario anche quando si vorrebbe fare il contrario? La sua risposta è che molte decisioni sul cibo nascono in circuiti del cervello che lavorano sotto la consapevolezza. Si sono formati quando il cibo ricco di energia era raro e conveniva approfittarne. Oggi è ovunque, e quei circuiti continuano a fare il loro mestiere.",
+        "Il primo è la ricompensa. Cibi molto saporiti, con certe combinazioni di grassi, zuccheri e sale, insegnano al cervello a cercarli di nuovo. Non serve essere deboli: basta averli davanti, pronti e senza fatica.",
+        "Il secondo è la sazietà. Lo stomaco e il cervello valutano un pasto anche dal volume, dalle proteine e dalle fibre. Un cibo che concentra molta energia in poco spazio e ha poca fibra ti riempie meno a parità di calorie. C'entra anche la varietà: davanti a tanti sapori diversi si tende a mangiare di più, perché per ogni novità l'appetito si riaccende.",
+        "Il terzo è un regolatore che Guyenet chiama lipostato: una parte del cervello, l'ipotalamo, controlla le riserve di grasso, anche grazie a un ormone, la leptina. Quando le riserve calano, aumenta la fame. È uno dei motivi per cui dimagrire e poi restare dimagriti è difficile, e non è solo questione di carattere.",
+        "La conseguenza pratica è spostare lo sforzo dal momento della tentazione all'ambiente. Non tenere in vista ciò che mangi senza accorgertene. Fai in modo che la prima cosa a portata di mano richieda di masticare e riempia: frutta, verdura, legumi, cibi poco lavorati. A pasto scegli pochi piatti semplici invece di un assortimento continuo. Rendi un po' scomodo il cibo che ti scappa di mano: comprane la porzione quando lo vuoi, non la scorta.",
+        "Non è una dieta e non promette un peso. Se hai o hai avuto un disturbo alimentare, se perdi o prendi peso senza motivo, se hai diabete o altre malattie, o sei in gravidanza, parlane con un medico o un dietista prima di cambiare il modo di mangiare."
+      ],
+      "azione": "Oggi sposta fuori dalla vista un cibo che prendi per automatismo e metti al suo posto uno semplice e saziante.",
+      "approfondimento": {
+        "paragrafi": [
+          "La differenza utile è tra fame e voglia. La fame arriva piano e si accontenta di cibi diversi. La voglia è precisa, si accende con un odore, un pacchetto aperto o un'ora della giornata, e chiede proprio quella cosa. Riconoscere l'innesco ti permette di agire prima: cambiare percorso, non mangiare davanti al sacchetto, versare una porzione in un piatto e richiudere.",
+          "Esempio. Sara ogni sera apre i salatini mentre guarda una serie. Non si vieta nulla. Li toglie dal mobile del salotto, tiene sul tavolo una ciotola di finocchi o mandarini e, se vuole ancora i salatini, va in cucina e ne mette alcuni in un piattino. La scelta resta sua, ma non è più automatica.",
+          "Esercizio di 7 giorni. Per due giorni annota solo quando mangi fuori pasto, dove eri e cosa avevi davanti. Il terzo scegli l'innesco più frequente. Dal quarto al settimo cambia una sola cosa nell'ambiente e osserva se gli episodi cambiano. Non pesarti per giudicare l'esercizio e non saltare pasti."
+        ],
+        "domande": [
+          "Quale cibo mangi quasi solo perché è lì?",
+          "Quale pasto semplice ti lascia sazio per diverse ore?"
+        ],
+        "limiti": "Il modello unisce ricompensa, sazietà e regolatore del grasso, e anche un recensore favorevole ha notato che non è chiaro come si incastrino. L'idea che certi cibi alterino il punto difeso dal cervello poggia molto su animali, e il recupero con cibi semplici non è dimostrato nelle persone. Genetica, farmaci, sonno, soldi e tempo contano molto. Mangiare apposta cose insipide è difficile da mantenere e per chi ha un rapporto teso con il cibo le restrizioni possono fare danni."
+      },
+      "fonti": [
+        {"titolo": "Slate Star Codex: Book Review, The Hungry Brain", "url": "https://slatestarcodex.com/2017/04/25/book-review-the-hungry-brain/"},
+        {"titolo": "Scott H. Young: The Hungry Brain, recensione", "url": "https://www.scotthyoung.com/blog/2019/04/11/hungry-brain-review"}
+      ]
+    }
+  ]
+}

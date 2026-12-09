@@ -1,0 +1,32 @@
+{"schemi": [
+{"id": "business-negoziazione-1",
+ "mappa": {"centro": "Cerca il perché", "rami": [
+  {"nome": "Persone", "punti": ["Critica il problema, non lui", "Fermo sui fatti, corretto"]},
+  {"nome": "Motivi", "punti": ["Chiedi perché gli importa", "Spiega anche i tuoi"]},
+  {"nome": "Scelte", "punti": ["Prima inventa, poi giudica", "Usa riferimenti validi per entrambi"]},
+  {"nome": "Piano di riserva", "punti": ["Cosa farai senza accordo", "Miglioralo prima di trattare"]}
+ ]},
+ "grafico": {"tipo": "passi", "titolo": "Allenamento per una trattativa", "voci": [
+  {"etichetta": "Scegli una questione aperta"}, {"etichetta": "Scrivi i motivi di entrambi"}, {"etichetta": "Inventa dieci scelte"}, {"etichetta": "Trova due riferimenti oggettivi"}, {"etichetta": "Rafforza il piano di riserva"}, {"etichetta": "Parla iniziando con domande"}],
+  "dal_testo": "Giorno 4: dieci opzioni senza giudicarle. Giorno 5: trova due riferimenti oggettivi."}},
+{"id": "business-negoziazione-2",
+ "mappa": {"centro": "Tre offerte insieme", "rami": [
+  {"nome": "Più temi", "punti": ["Non solo il prezzo", "Tempi, durata, pagamenti"]},
+  {"nome": "Prepara", "punti": ["Cosa fai se salta", "La soglia per rinunciare", "Un obiettivo alto ma difendibile"]},
+  {"nome": "Offri", "punti": ["Parla tu per primo", "Pacchetti diversi, uguali per te", "A voce, non solo scritto"]},
+  {"nome": "Concedi", "punti": ["Su ciò che ti pesa poco", "Chiedi sempre qualcosa in cambio"]}
+ ]},
+ "grafico": {"tipo": "passi", "titolo": "Il percorso della trattativa", "voci": [
+  {"etichetta": "Elenca tutti i temi"}, {"etichetta": "Fissa alternativa, soglia, obiettivo"}, {"etichetta": "Prepara due o tre pacchetti"}, {"etichetta": "Presentali a voce"}, {"etichetta": "Concedi chiedendo in cambio"}],
+  "dal_testo": "Il suo percorso va dalla scelta dei temi fino al modo di concedere"}},
+{"id": "business-negoziazione-3",
+ "mappa": {"centro": "Prepara il campo", "rami": [
+  {"nome": "Tre livelli", "punti": ["Come parli", "Come è fatto l'accordo", "Chi, cosa e in che ordine"]},
+  {"nome": "Le persone", "punti": ["Chi decide e chi influenza", "Chi può bloccare"]},
+  {"nome": "L'ordine", "punti": ["Parti dal sì finale", "Vai indietro fino al primo passo"]},
+  {"nome": "Alternative", "punti": ["Migliora la tua", "Capisci quella dell'altro"]}
+ ]},
+ "grafico": {"tipo": "passi", "titolo": "Esempio: chi convincere, in ordine", "voci": [
+  {"etichetta": "L'analista che valuta"}, {"etichetta": "Il direttore finanziario"}, {"etichetta": "L'amministratore delegato"}],
+  "dal_testo": "lui si affida al direttore finanziario, che a sua volta dipende dall'analista incaricato della valutazione"}}
+]}

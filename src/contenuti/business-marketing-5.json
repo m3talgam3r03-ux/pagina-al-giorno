@@ -1,0 +1,56 @@
+{
+  "area": {
+    "id": "business",
+    "nome": "Business e soldi"
+  },
+  "skills": [
+    {
+      "id": "marketing",
+      "nome": "Marketing",
+      "descrizione": "Farsi scegliere dalle persone giuste"
+    }
+  ],
+  "pagine": [
+    {
+      "id": "business-marketing-5",
+      "skill": "marketing",
+      "livello": 3,
+      "titolo": "Quanto spendere per costruire e quanto per vendere",
+      "libro": {
+        "titolo": "The Long and the Short of It",
+        "autore": "Les Binet e Peter Field",
+        "anno": 2013
+      },
+      "paragrafi": [
+        "Ogni mese chi si occupa di marketing sceglie, di fatto, tra due lavori. Uno è vendere adesso: offerte, annunci mirati, promemoria a chi sta per comprare. L'altro è rendere il marchio più noto e più amato, così che domani più persone lo scelgano senza bisogno di sconti. Les Binet e Peter Field hanno studiato le campagne raccolte nell'archivio dell'associazione britannica dei professionisti della pubblicità, l'IPA, per capire come si combinano.",
+        "La loro conclusione più citata è che le campagne più efficaci, in media, dividono il budget circa 60 per cento sulla costruzione del marchio e 40 per cento sull'attivazione, cioè le azioni che spingono a comprare ora. Gli stessi autori la descrivono come una media, non come una regola fissa. Un'analisi successiva, del 2018, ha trovato un valore vicino, 62 a 38.",
+        "Il motivo per cui servono entrambe è che fanno cose diverse. L'attivazione dà effetti più rapidi e più stretti, con ritorni più piccoli. La costruzione del marchio agisce più lentamente, ma raggiunge più persone e rende di più nel tempo. Per questo, secondo gli autori, i messaggi emotivi tendono a pesare sul lungo periodo: le associazioni emotive durano più dei dati, e le campagne emotive catturano più attenzione.",
+        "C'è poi un avvertimento. Per Field, provare a fare entrambe le cose con lo stesso annuncio rischia di non farne bene nessuna, perché si rivolgono a persone diverse, con mezzi e messaggi diversi. Meglio tenerle distinte e collegarle con elementi riconoscibili comuni, come colori, logo e tono.",
+        "L'allarme che dà il titolo al libro riguarda la fretta. Se misuri solo ciò che accade nei giorni dopo una campagna, ti sembrerà che l'attivazione funzioni sempre meglio e la costruzione del marchio mai. Ma in questo modo prosciughi proprio il serbatoio da cui l'attivazione pesca, e le vendite future diventano più care. Un piccolo imprenditore non deve copiare la cifra: deve chiedersi quale parte del suo denaro lavora sul domani. Per questo il libro funziona meglio come promemoria che come ricetta: serve a ricordarti di dedicare risorse anche a ciò che porta frutti più tardi."
+      ],
+      "azione": "Segna nelle spese di marketing degli ultimi tre mesi quali servivano a vendere subito e quali a farti conoscere, e calcola la tua divisione.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il meccanismo. Chi compra oggi in gran parte ti conosce già. Se pochi ti conoscono, anche l'annuncio più furbo raggiunge pochi interessati. Costruire notorietà e simpatia allarga il numero di persone pronte a rispondere quando arriva l'offerta.",
+          "Esempio. Una piccola cantina spende quasi tutto in annunci con sconti mirati a chi ha già visitato il sito. Le vendite salgono per due mesi, poi si fermano e ogni cliente costa di più. Sposta una parte su racconti ben fatti a un pubblico più ampio della zona e su un elemento visivo sempre uguale. Dopo alcuni mesi controlla se le ricerche del suo nome e i contatti non sollecitati aumentano.",
+          "Esercizio di 7 giorni. Giorno 1: calcola la divisione attuale. Giorno 2: scrivi chi vorresti raggiungere oltre ai clienti già attivi. Giorno 3: stabilisci due segnali di lungo periodo, come le ricerche del tuo nome o i passaparola. Giorno 4: scegli una piccola azione di costruzione e dalle un budget. Giorno 5: separa nel calendario gli annunci di vendita da quelli di notorietà. Giorno 6: scegli gli elementi riconoscibili comuni. Giorno 7: fissa una data tra tre mesi per rivedere i segnali."
+        ],
+        "domande": [
+          "Se domani sospendessi ogni sconto, quante persone saprebbero ancora che esisti?",
+          "Quale risultato ti sta tentando a guardare solo la settimana appena passata?"
+        ],
+        "limiti": "I dati vengono da campagne di imprese britanniche presentate a premi sull'efficacia, e l'efficacia è definita con il numero di effetti molto grandi riportati in quei casi: non sono un campione casuale di tutte le aziende. Il rapporto cambia per settore: nei servizi finanziari è più vicino a 80 a 20, per le organizzazioni benefiche a 40 a 60. Il professor Byron Sharp ha contestato la regola 60 a 40. I dati più recenti precedono molti cambiamenti del mercato, e per una piccola attività con budget minimo il rapporto è un'indicazione, non un obiettivo."
+      },
+      "fonti": [
+        {
+          "titolo": "Irish Times, come bilanciare breve e lungo periodo",
+          "url": "https://www.irishtimes.com/advertising-feature/2023/10/20/how-best-to-balance-the-long-and-the-short-of-marketing"
+        },
+        {
+          "titolo": "IPA, il nuovo capitolo di The Long and the Short of It",
+          "url": "https://ipa.co.uk/knowledge/ipa-blog/the-next-chapter-for-the-long-and-the-short-of-it/"
+        }
+      ]
+    }
+  ]
+}

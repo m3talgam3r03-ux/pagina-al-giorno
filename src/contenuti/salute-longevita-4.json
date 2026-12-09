@@ -1,0 +1,37 @@
+{
+  "area": {"id": "salute", "nome": "Salute"},
+  "skills": [{"id": "longevita", "nome": "Longevità", "descrizione": "Abitudini e controlli che contano per vivere a lungo in buone condizioni."}],
+  "pagine": [
+    {
+      "id": "salute-longevita-4",
+      "skill": "longevita",
+      "livello": 2,
+      "titolo": "Invecchiare bene: tre cose da proteggere, non un voto da prendere",
+      "libro": {"titolo": "Successful Aging", "autore": "John W. Rowe e Robert L. Kahn", "anno": 1998},
+      "paragrafi": [
+        "John Rowe e Robert Kahn, due studiosi di invecchiamento, hanno scritto questo libro per portare al pubblico i risultati di un grande programma di ricerca finanziato dalla fondazione MacArthur, nato per studiare il lato positivo dell'età. La domanda era semplice: perché alcune persone invecchiano meglio di altre, e quanto possiamo influire?",
+        "La loro definizione di invecchiare bene ha tre parti. La prima è una bassa probabilità di malattie e di disabilità legate alle malattie. La seconda è un'alta capacità fisica e mentale, cioè muoversi, ragionare e ricordare in modo efficiente. La terza è restare coinvolti nella vita, con relazioni e attività che hanno uno scopo.",
+        "Il modello le mette in ordine. Evitare le malattie, e i fattori di rischio che le preparano, rende possibile mantenere le funzioni del corpo e della mente. Quelle funzioni, a loro volta, ti permettono di frequentare persone e fare cose che contano. Il messaggio pratico è che l'età non decide tutto: molto dipende da scelte quotidiane su movimento, alimentazione, stimoli mentali e legami.",
+        "Per usare l'idea senza farne un esame, trattala come una mappa di tre aree. Salute: controlli e cure che il medico ti indica, vaccinazioni e screening adatti alla tua età, fumo e alcol da ridurre se è il caso. Funzioni: camminare, salire le scale, tenere la mente allenata con cose nuove. Coinvolgimento: avere almeno qualche persona con cui parlare e un'attività che ti aspetta.",
+        "Il terzo punto è il più trascurato. Spesso si pensa alla longevità come a una questione di analisi, e si dimentica che isolarsi può togliere energia quanto una malattia. Una telefonata fissa, un gruppo di cammino o un impegno volontario sono scelte di salute.",
+        "Non sono una promessa: nessuno controlla tutto, e si può stare bene anche con una malattia cronica. Sentire un medico è importante se noti calo di forza, cadute, perdita di memoria che disturba la vita quotidiana o un umore giù per settimane."
+      ],
+      "azione": "Scrivi un'azione piccola per ciascuna area, salute, funzioni e coinvolgimento, e metti oggi in agenda la prima.",
+      "approfondimento": {
+        "paragrafi": [
+          "Un buon uso del modello è tenere d'occhio la direzione, non lo stato. Se oggi cammini meno di un anno fa, o vedi meno persone, è un segnale utile anche senza malattie. Allo stesso modo, una diagnosi non cancella le altre due aree: puoi lavorare su movimento adatto, relazioni e scopo anche mentre ti curi.",
+          "Esempio. Giulia ha 68 anni, pressione sotto controllo e poca voglia di uscire dopo la pensione. Per le funzioni sceglie una camminata di mezz'ora tre mattine a settimana con una vicina, che diventa anche coinvolgimento. Per la salute prenota la visita di controllo e chiede al medico quali esami e vaccini siano adatti a lei.",
+          "Esercizio di 7 giorni. Giorno 1: scrivi tre cose che sai fare bene e tre che vorresti saper fare ancora tra dieci anni. Giorni 2-4: una persona contattata al giorno, anche con un messaggio. Giorni 5-6: una camminata o attività leggera adatta a te. Giorno 7: segna cosa ti ha dato energia e cosa vuoi tenere."
+        ],
+        "domande": [
+          "Quale delle tre aree stai trascurando di più?",
+          "Chi sentiresti se domani avessi una buona notizia da raccontare?"
+        ],
+        "limiti": "Il modello è molto criticato. Dà molto peso alla responsabilità individuale e poco a soldi, genetica e contesto sociale. Considera il successo come assenza di malattia, mentre molte persone con malattie croniche si sentono in buona salute. Pochi anziani soddisfano tutti i criteri e un modello così rigido può far sentire sbagliato chi non ci rientra. Le misure variano molto: con un semplice giudizio personale la quota di persone classificate come in buona età è molto più alta. Il libro è del 1998."
+      },
+      "fonti": [
+        {"titolo": "Cambridge Core: Successful aging, il modello di Rowe e Kahn e le critiche", "url": "https://www.cambridge.org/core/product/36DF3B8DBFC86445949D23B39D2C6C6A/core-reader"}
+      ]
+    }
+  ]
+}

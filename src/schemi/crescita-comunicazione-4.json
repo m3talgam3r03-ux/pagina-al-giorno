@@ -1,0 +1,17 @@
+{"schemi": [
+  {
+    "id": "crescita-comunicazione-4",
+    "mappa": {"centro": "Chiaro senza attaccare", "rami": [
+      {"nome": "Fatto", "punti": ["Ciò che vedrebbe una telecamera", "Senza sempre e mai"]},
+      {"nome": "Sentimento", "punti": ["Quello che provi tu", "Non quello che fa l'altro"]},
+      {"nome": "Bisogno", "punti": ["Perché ti tocca", "Molte strade per soddisfarlo"]},
+      {"nome": "Richiesta", "punti": ["Azione concreta e positiva", "L'altro può dire no"]}
+    ]},
+    "grafico": {"tipo": "passi", "titolo": "I quattro pezzi del messaggio", "voci": [
+      {"etichetta": "Osservazione"},
+      {"etichetta": "Sentimento"},
+      {"etichetta": "Bisogno"},
+      {"etichetta": "Richiesta"}
+    ], "dal_testo": "quattro pezzi: osservazione, sentimento, bisogno e richiesta"}
+  }
+]}

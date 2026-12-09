@@ -1,0 +1,24 @@
+{"schemi": [{
+  "id": "business-finanza-personale-4",
+  "mappa": {
+    "centro": "Scarsità e mente",
+    "rami": [
+      {"nome": "L'idea", "punti": ["La mancanza occupa la testa", "Meno spazio per il resto"]},
+      {"nome": "Le prove", "punti": ["Esperimento nel centro commerciale", "Agricoltori prima e dopo raccolto"]},
+      {"nome": "Cosa fare", "punti": ["Automatismi e promemoria", "Scadenze ben distanziate"]},
+      {"nome": "Margine", "punti": ["Regole che perdonano", "Un errore non rovina tutto"]}
+    ]
+  },
+  "grafico": {
+    "tipo": "passi",
+    "titolo": "Setta le scadenze in sette giorni",
+    "voci": [
+      {"etichetta": "Elenca le scadenze"},
+      {"etichetta": "Segna quelle insieme"},
+      {"etichetta": "Spostane due"},
+      {"etichetta": "Attiva addebiti o promemoria"},
+      {"etichetta": "Apri un conto per le spese annuali"}
+    ],
+    "dal_testo": "Giorno 1: elenca le scadenze fisse del prossimo trimestre con importi e date. Giorno 2: segna quelle che cadono insieme. Giorno 3: chiedi di spostarne due, dove possibile. Giorno 4: attiva un addebito o un promemoria per ciascuna. Giorno 5: apri un contenitore separato per le spese non mensili."
+  }
+}]}

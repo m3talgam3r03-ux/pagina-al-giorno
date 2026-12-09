@@ -1,0 +1,37 @@
+{
+  "area": {"id": "business", "nome": "Business e soldi"},
+  "skills": [{"id": "vendita", "nome": "Vendita", "descrizione": "Capire cosa serve al cliente e aiutarlo a decidere"}],
+  "pagine": [
+    {
+      "id": "business-vendita-2",
+      "skill": "vendita",
+      "livello": 2,
+      "titolo": "Quattro tipi di domande per le vendite importanti",
+      "libro": {"titolo": "SPIN Selling", "autore": "Neil Rackham", "anno": 1988},
+      "paragrafi": [
+        "Quando la cifra è piccola puoi vendere con una buona presentazione e una spinta finale. Quando è grande, il cliente ci pensa, ne parla con altri e teme di sbagliare. Neil Rackham, con la sua società di ricerca Huthwaite, ha osservato migliaia di trattative (la banca dati citata di solito supera le 35.000 osservazioni) e ha concluso che molte tecniche adatte alle piccole vendite smettono di funzionare quando la posta cresce. La differenza sta soprattutto nelle domande, riassunte nella sigla SPIN.",
+        "Le domande di Situazione raccolgono fatti: quante persone usano il sistema, come funziona oggi. Servono, ma poche: troppe annoiano, quindi informati prima. Le domande di Problema cercano difficoltà e insoddisfazioni: dove si inceppa il lavoro? Le domande di Implicazione fanno emergere le conseguenze: se quel macchinario si ferma, quante ore perdete, chi deve rifare cosa, che effetto ha sulle consegne? Le domande di utilità della soluzione (Need-payoff) chiedono quanto varrebbe risolvere: se i fermi si dimezzassero, che cosa potreste fare con quel tempo?",
+        "La logica è passare da un bisogno implicito a uno esplicito. «La fatturazione è un po' lenta» è un fastidio. «Ci serve chiudere il mese in tre giorni» è una richiesta. Nelle vendite grandi il fastidio da solo raramente giustifica la spesa: va fatto pesare, e il peso deve calcolarlo il cliente. Quando è lui a dire che cosa guadagnerebbe, hai meno da dimostrare e incontri meno resistenza.",
+        "Rackham cambia anche il modo di giudicare un incontro. Nelle vendite complesse la maggior parte delle visite non finisce né con un ordine né con un no. Conta allora distinguere tra un avanzamento e una semplice continuazione. È un avanzamento se il cliente si impegna a fare qualcosa che sposta la trattativa: portare al prossimo incontro il responsabile, mandarti i dati, avviare una prova. È una continuazione se vi salutate con un generico «ci risentiamo». La seconda sembra positiva, ma non ti ha dato nulla.",
+        "Prima di entrare, quindi, definisci un obiettivo che richieda un'azione del cliente e prepara almeno tre domande di Problema e tre di Implicazione. Per chiudere l'incontro, controlla di aver risposto ai dubbi principali, riassumi i vantaggi discussi e proponi il passo successivo più alto che sia realistico."
+      ],
+      "azione": "Per la prossima trattativa scrivi l'avanzamento che vuoi ottenere e tre domande di Implicazione legate a un problema probabile del cliente.",
+      "approfondimento": {
+        "paragrafi": [
+          "Esempio. Un fornitore di software parla con il titolare di un'officina. Situazione: come segnate oggi gli appuntamenti? Problema: capita che due auto arrivino per lo stesso ponte? Implicazione: quando succede, quanto resta fermo il meccanico, e il cliente che aspetta torna la volta dopo? Utilità: se le sovrapposizioni sparissero, quanti lavori in più entrerebbero in una settimana? Solo a questo punto ha senso mostrare il prodotto, e solo le parti che rispondono a ciò che è emerso.",
+          "Il rischio è l'interrogatorio. Le quattro lettere non sono una scaletta da eseguire in ordine: ascolta la risposta e segui quella. Fai anche attenzione a non gonfiare le conseguenze per mettere ansia, perché il cliente se ne accorge.",
+          "Esercizio di 7 giorni. Giorno 1: elenca cinque problemi che il tuo prodotto risolve. Giorno 2: per ognuno scrivi tre conseguenze misurabili. Giorni 3-6: in ogni conversazione commerciale conta le domande di ciascun tipo e classifica l'esito come ordine, avanzamento, continuazione o rifiuto. Giorno 7: confronta gli incontri con avanzamento con gli altri e annota quali domande li distinguono. Tieni la migliore domanda di Implicazione di ogni incontro in un elenco: dopo un mese avrai un repertorio costruito sui tuoi clienti, non su un manuale."
+        ],
+        "domande": [
+          "Quante delle tue trattative aperte sono in realtà continuazioni?",
+          "Il tuo cliente sa quantificare il problema, o lo stai quantificando tu al posto suo?"
+        ],
+        "limiti": "La ricerca è in gran parte raccontata dalla stessa Huthwaite, che vende formazione sul metodo, e le fonti riportano campioni diversi. Non è un esperimento pubblicato e verificato in modo indipendente. I dati risalgono a prima di internet: oggi molti acquirenti arrivano già informati, e approcci successivi come The Challenger Sale contestano l'idea che basti far emergere i bisogni con le domande."
+      },
+      "fonti": [
+        {"titolo": "The Power of Selling, come usare SPIN", "url": "https://saylordotorg.github.io/text_the-power-of-selling/s13-04-how-to-use-spin-selling-in-you.html"},
+        {"titolo": "Rework, storia di SPIN Selling", "url": "https://resources.rework.com/libraries/history-of-sales/history-of-spin-selling"}
+      ]
+    }
+  ]
+}

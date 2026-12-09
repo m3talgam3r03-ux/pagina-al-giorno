@@ -1,0 +1,55 @@
+/* Mappa concettuale */
+.pg-foglio { --fetta-scura: #2b2f55; --fetta-chiara: #e9e2cc; --fetta-segno: #1b1d33; }
+html[data-tema="notte"] .pg-foglio { --fetta-scura: #e6e7f2; --fetta-chiara: #5a5f85; --fetta-segno: #10132a; }
+
+.pg-mappa { margin: 0 0 26px; }
+.pg-mappa summary { cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; list-style: none; }
+.pg-mappa summary::-webkit-details-marker { display: none; }
+.pg-mappa summary::after { content: "Apri"; font: 600 .85rem var(--sans); border: 1.5px solid var(--riga); border-radius: 99px; padding: 6px 14px; }
+.pg-mappa[open] summary::after { content: "Chiudi"; }
+.pg-corpo .pg-mappa h2, .pg-grafico figcaption { margin: 0; font: 700 1.25rem/1.4 var(--serif); }
+.pg-albero { padding-top: 10px; }
+.pg-centro { background: var(--tinta); color: #10132a; font: 700 1.2rem/1.35 var(--serif); border-radius: 16px; padding: 14px 18px; text-align: center; }
+.pg-rami { margin-left: 18px; }
+.pg-ramo { position: relative; padding: 14px 0 0 22px; }
+.pg-ramo::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; border-left: 3px solid var(--tinta); }
+.pg-ramo::after { content: ""; position: absolute; left: 0; top: 40px; width: 22px; border-top: 3px solid var(--tinta); }
+.pg-ramo:last-child::before { bottom: auto; height: 43px; }
+.pg-ramo > strong { display: block; padding: 10px 14px; border: 2.5px solid var(--tinta); border-radius: 12px; background: color-mix(in srgb, var(--tinta) 20%, var(--carta)); line-height: 1.4; }
+.pg-ramo ul { margin: 8px 0 0 6px; }
+.pg-ramo ul li { position: relative; padding: 4px 0 4px 20px; line-height: 1.5; }
+.pg-ramo ul li::before { content: ""; position: absolute; left: 2px; top: .95em; width: 8px; height: 8px; border-radius: 50%; background: var(--segno); }
+
+@media (min-width: 900px) {
+  .pg-centro { width: max-content; max-width: 100%; margin: 0 auto; position: relative; padding: 14px 32px; }
+  .pg-centro::after { content: ""; position: absolute; left: 50%; top: 100%; height: 18px; border-left: 3px solid var(--tinta); }
+  .pg-rami { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); margin: 18px 0 0; }
+  .pg-ramo { padding: 22px 8px 0; }
+  .pg-ramo::before, .pg-ramo:last-child::before { left: 0; right: 0; top: 0; bottom: auto; height: 0; border-left: 0; border-top: 3px solid var(--tinta); }
+  .pg-ramo:first-child::before { left: 50%; }
+  .pg-ramo:last-child::before { right: 50%; }
+  .pg-ramo:only-child::before { display: none; }
+  .pg-ramo::after { left: 50%; top: 0; width: 0; height: 22px; border-top: 0; border-left: 3px solid var(--tinta); }
+  .pg-ramo > strong { text-align: center; }
+}
+
+/* Grafici */
+.pg-grafico { margin: 0 0 30px; padding: 18px; border: 1.5px solid var(--riga); border-radius: 16px; }
+.pg-grafico figcaption { margin-bottom: 14px; }
+.pg-barre li { margin-bottom: 14px; }
+.pg-barre-testa { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.pg-barre-testa strong { white-space: nowrap; }
+.pg-barre-pista { height: 18px; margin-top: 4px; background: var(--riga); border-radius: 4px; overflow: hidden; }
+.pg-barre-pista i { display: block; height: 100%; background: var(--tinta); border-right: 4px solid var(--fetta-segno); }
+.pg-torta { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 20px; }
+.pg-grafico svg.pg-ciambella { width: 200px; height: 200px; }
+.pg-bollo { fill: #fff; stroke: #10132a; stroke-width: 2; }
+.pg-bollo-n { fill: #10132a; font: 700 13px var(--sans); }
+.pg-legenda { list-style: none; flex: 1; min-width: 180px; }
+.pg-legenda li { display: flex; gap: 10px; align-items: flex-start; padding: 6px 0; }
+.pg-legenda svg { width: 22px; height: 22px; margin-top: 2px; }
+.pg-passi { list-style: none; counter-reset: passo; }
+.pg-passi li { counter-increment: passo; position: relative; padding: 6px 0 22px 52px; min-height: 40px; line-height: 1.5; }
+.pg-passi li::before { content: counter(passo); position: absolute; left: 0; top: 0; width: 38px; height: 38px; border-radius: 50%; background: var(--tinta); color: #10132a; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.pg-passi li:not(:last-child)::after { content: ""; position: absolute; left: 17px; top: 40px; bottom: 2px; border-left: 3px solid var(--tinta); }
+.pg-passi li:last-child { padding-bottom: 0; }

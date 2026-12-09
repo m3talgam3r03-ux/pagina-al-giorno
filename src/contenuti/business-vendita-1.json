@@ -1,0 +1,33 @@
+{
+  "area": {"id": "business", "nome": "Business e soldi"},
+  "skills": [{"id": "vendita", "nome": "Vendita", "descrizione": "Capire cosa serve al cliente e aiutarlo a decidere"}],
+  "pagine": [
+    {
+      "id": "business-vendita-1",
+      "skill": "vendita",
+      "livello": 1,
+      "titolo": "Fai domande a cui non si può rispondere per gentilezza",
+      "libro": {"titolo": "The Mom Test", "autore": "Rob Fitzpatrick", "anno": 2013},
+      "paragrafi": [
+        "Prima di imparare a convincere, devi imparare a non farti ingannare. Il problema che Rob Fitzpatrick mette al centro del suo libro è semplice: se racconti la tua idea e poi chiedi un parere, quasi tutti ti diranno qualcosa di incoraggiante. Non per cattiveria, ma perché contraddirti costa fatica e un complimento è gratis. Il nome del metodo viene da qui: una buona domanda deve funzionare anche con tua madre, che ha ogni motivo per darti ragione.",
+        "Le regole sono tre. La prima: parla della vita dell'altro, non del tuo prodotto. La seconda: chiedi fatti specifici già successi, non opinioni sul futuro. La terza: parla poco e ascolta molto. Confronta due domande. «Useresti un'app che organizza i preventivi?» invita a dire di sì. «Come hai preparato l'ultimo preventivo, e quanto ci hai messo?» obbliga a ricordare un episodio vero. Allo stesso modo, invece di chiedere quanto pagherebbe, chiedi quanto gli costa oggi quel problema e che cosa ha già provato per risolverlo. Se non ha mai cercato una soluzione, è difficile che compri la tua.",
+        "Impara anche a riconoscere le risposte che sembrano informazioni e non lo sono. Le generalizzazioni (di solito faccio così, non succede mai), le promesse (lo comprerei sicuramente) e le ipotesi (potrei anche usarlo) vanno riportate a terra con una domanda: quando è capitato l'ultima volta? Che cosa hai fatto? I complimenti vanno semplicemente ignorati. E quando qualcuno chiede una funzione precisa, non segnarla e basta: chiedi che cosa gli permetterebbe di fare.",
+        "La seconda metà del metodo riguarda l'impegno. Un incontro piacevole non vale nulla se non si muove qualcosa. L'interesse vero si paga con una moneta: tempo (un secondo appuntamento fissato, una prova seria), reputazione (una presentazione a un collega o a chi decide) oppure denaro (un acconto, un preordine, una lettera di intenti). Più l'altro è disposto a mettere sul tavolo, più puoi fidarti di quello che dice.",
+        "Per questo ogni conversazione va preparata. Scrivi prima le tre cose che devi scoprire e il passo successivo che chiederai. Un rifiuto non è una sconfitta: ti dice adesso, a poco prezzo, ciò che altrimenti avresti scoperto dopo mesi di lavoro. Il rischio vero è non chiedere mai niente e tornare a casa contento."
+      ],
+      "azione": "Scegli un possibile cliente e fagli tre domande su un episodio recente, senza nominare quello che vendi. Annota le sue parole esatte.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il meccanismo è questo: una domanda sul futuro costringe la persona a immaginare una versione ordinata e diligente di sé, mentre una domanda sul passato la costringe a ricordare. Esempio concreto: vuoi vendere un servizio di gestione dei social a una pizzeria. Non chiedere se le interesserebbe avere più visibilità. Chiedi quando ha pubblicato l'ultima volta, chi se ne occupa, che cosa è successo dopo, se ha già pagato qualcuno e perché ha smesso. Se scopri che non pubblica da un anno e non le è mai mancato, hai un'informazione preziosa: quel dolore, per ora, non c'è.",
+          "Esercizio di 7 giorni. Giorno 1: scrivi dieci domande che faresti di solito e riscrivi al passato quelle ipotetiche. Giorni 2-6: una conversazione di quindici minuti al giorno; alla fine dividi gli appunti in due colonne, fatti da una parte, complimenti e promesse dall'altra, e chiudi sempre chiedendo un piccolo impegno. Giorno 7: conta quanti impegni hai ottenuto e quali problemi sono tornati almeno tre volte. Se ognuno racconta una cosa diversa, il gruppo di persone che hai scelto è troppo largo. In quel caso restringilo per mestiere, dimensione o situazione e ripeti il giro con le stesse domande, così le risposte diventano confrontabili."
+        ],
+        "domande": [
+          "Qual è l'ultimo complimento che hai scambiato per una vendita probabile?",
+          "Che cosa avresti paura di sentirti rispondere, e perché non l'hai ancora chiesto?"
+        ],
+        "limiti": "È un metodo pratico nato dall'esperienza dell'autore con le startup, non il risultato di uno studio controllato. Serve soprattutto a capire se un problema esiste, non a chiudere una trattativa complessa. Con prodotti davvero nuovi il comportamento passato dice meno, perché le persone non hanno ancora avuto occasione di cercare una soluzione."
+      },
+      "fonti": [{"titolo": "Michael Lynch, note su The Mom Test", "url": "https://mtlynch.io/book-reports/the-mom-test/"}]
+    }
+  ]
+}

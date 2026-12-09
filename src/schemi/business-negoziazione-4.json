@@ -1,0 +1,23 @@
+{"schemi": [{
+  "id": "business-negoziazione-4",
+  "mappa": {
+    "centro": "Indaga e prepara",
+    "rami": [
+      {"nome": "Confini", "punti": ["La tua alternativa migliore", "La soglia di uscita", "La zona di accordo"]},
+      {"nome": "Domande", "punti": ["Indirette, non sul limite", "Condividi qualche priorità"]},
+      {"nome": "Prima offerta", "punti": ["Apri se sai abbastanza", "Altrimenti ascolta"]},
+      {"nome": "Pacchetti", "punti": ["Più temi insieme", "Cedi dove costa poco"]}
+    ]
+  },
+  "grafico": {
+    "tipo": "passi",
+    "titolo": "Prepararsi in ordine",
+    "voci": [
+      {"etichetta": "La tua alternativa migliore"},
+      {"etichetta": "La tua soglia di uscita"},
+      {"etichetta": "Alternativa e soglia dell'altro"},
+      {"etichetta": "La zona di accordo"}
+    ],
+    "dal_testo": "Poi fai lo stesso esercizio dalla parte dell'altro, stimando la sua alternativa e la sua soglia. Lo spazio tra le due soglie è la zona in cui un accordo è possibile."
+  }
+}]}

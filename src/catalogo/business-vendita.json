@@ -1,0 +1,342 @@
+{
+ "area": "business",
+ "skill": "vendita",
+ "libri": [
+  {
+   "titolo": "SPIN Selling",
+   "autore": "Neil Rackham",
+   "anno": 1988,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Fare domande che fanno emergere i bisogni nelle vendite complesse"
+  },
+  {
+   "titolo": "The Challenger Sale",
+   "autore": "Matthew Dixon",
+   "anno": 2011,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Insegnare qualcosa al cliente e guidare la trattativa con decisione"
+  },
+  {
+   "titolo": "To Sell Is Human",
+   "autore": "Daniel H. Pink",
+   "anno": 2012,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Perché tutti vendiamo e come persuadere in modo moderno"
+  },
+  {
+   "titolo": "How to Win Friends and Influence People",
+   "autore": "Dale Carnegie",
+   "anno": 1936,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Creare fiducia e simpatia ascoltando davvero le persone"
+  },
+  {
+   "titolo": "The Psychology of Selling",
+   "autore": "Brian Tracy",
+   "anno": 2004,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Lavorare su fiducia, obiettivi e mentalità del venditore"
+  },
+  {
+   "titolo": "How I Raised Myself from Failure to Success in Selling",
+   "autore": "Frank Bettger",
+   "anno": 1949,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Entusiasmo, metodo e domande per risalire dopo gli insuccessi"
+  },
+  {
+   "titolo": "The Greatest Salesman in the World",
+   "autore": "Og Mandino",
+   "anno": 1968,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Abitudini e disciplina del venditore raccontate come una parabola"
+  },
+  {
+   "titolo": "Fanatical Prospecting",
+   "autore": "Jeb Blount",
+   "anno": 2015,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Tenere piena la pipeline cercando clienti ogni giorno"
+  },
+  {
+   "titolo": "Predictable Revenue",
+   "autore": "Aaron Ross",
+   "anno": 2011,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Specializzare i ruoli commerciali per generare contatti con regolarità"
+  },
+  {
+   "titolo": "Gap Selling",
+   "autore": "Keenan",
+   "anno": 2018,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Vendere partendo dalla distanza tra situazione attuale e desiderata"
+  },
+  {
+   "titolo": "Sell or Be Sold",
+   "autore": "Grant Cardone",
+   "anno": 2011,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Atteggiamento insistente e convinzione nel proporre ciò che vendi"
+  },
+  {
+   "titolo": "Little Red Book of Selling",
+   "autore": "Jeffrey Gitomer",
+   "anno": 2004,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Principi pratici per capire perché le persone comprano"
+  },
+  {
+   "titolo": "Secrets of Closing the Sale",
+   "autore": "Zig Ziglar",
+   "anno": 1984,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Tecniche di chiusura e gestione delle obiezioni con esempi"
+  },
+  {
+   "titolo": "New Sales. Simplified.",
+   "autore": "Mike Weinberg",
+   "anno": 2012,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Un metodo semplice per acquisire clienti nuovi"
+  },
+  {
+   "titolo": "Solution Selling",
+   "autore": "Michael T. Bosworth",
+   "anno": 1995,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Vendere soluzioni partendo dai problemi riconosciuti dal compratore"
+  },
+  {
+   "titolo": "The Sales Acceleration Formula",
+   "autore": "Mark Roberge",
+   "anno": 2015,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Assumere, formare e misurare una rete vendita con i dati"
+  },
+  {
+   "titolo": "Way of the Wolf",
+   "autore": "Jordan Belfort",
+   "anno": 2017,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Guidare la conversazione di vendita usando tono e struttura"
+  },
+  {
+   "titolo": "Strategic Selling",
+   "autore": "Robert B. Miller",
+   "anno": 1985,
+   "livello": 3,
+   "famoso": true,
+   "cosa_impari": "Mappare i diversi decisori nelle vendite tra aziende"
+  },
+  {
+   "titolo": "The Ultimate Sales Machine",
+   "autore": "Chet Holmes",
+   "anno": 2007,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Concentrarsi su poche competenze commerciali ripetute con costanza"
+  },
+  {
+   "titolo": "SNAP Selling",
+   "autore": "Jill Konrath",
+   "anno": 2010,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Semplificare la proposta per clienti sommersi di impegni"
+  },
+  {
+   "titolo": "The Challenger Customer",
+   "autore": "Brent Adamson",
+   "anno": 2015,
+   "livello": 3,
+   "famoso": true,
+   "cosa_impari": "Trovare chi dentro l'azienda cliente muove davvero il consenso"
+  },
+  {
+   "titolo": "The JOLT Effect",
+   "autore": "Matthew Dixon",
+   "anno": 2022,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Superare l'indecisione del cliente che rimanda la scelta"
+  },
+  {
+   "titolo": "Let's Get Real or Let's Not Play",
+   "autore": "Mahan Khalsa",
+   "anno": 1999,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Vendere con franchezza qualificando insieme al cliente"
+  },
+  {
+   "titolo": "Major Account Sales Strategy",
+   "autore": "Neil Rackham",
+   "anno": 1989,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Gestire le fasi d'acquisto dei grandi clienti"
+  },
+  {
+   "titolo": "Rethinking the Sales Force",
+   "autore": "Neil Rackham",
+   "anno": 1999,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Scegliere il modello di vendita secondo il valore cercato"
+  },
+  {
+   "titolo": "The Trusted Advisor",
+   "autore": "David H. Maister",
+   "anno": 2000,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Diventare consulente di fiducia nei servizi professionali"
+  },
+  {
+   "titolo": "Baseline Selling",
+   "autore": "Dave Kurlan",
+   "anno": 2005,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Seguire le fasi della vendita con la metafora del baseball"
+  },
+  {
+   "titolo": "You Can't Teach a Kid to Ride a Bike at a Seminar",
+   "autore": "David H. Sandler",
+   "anno": 1995,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Il metodo Sandler per condurre la vendita senza inseguire"
+  },
+  {
+   "titolo": "The Qualified Sales Leader",
+   "autore": "John McMahon",
+   "anno": 2021,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Qualificare le trattative e guidare venditori in aziende software"
+  },
+  {
+   "titolo": "The Sales Development Playbook",
+   "autore": "Trish Bertuzzi",
+   "anno": 2016,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Organizzare il gruppo che genera appuntamenti qualificati"
+  },
+  {
+   "titolo": "Founding Sales",
+   "autore": "Pete Kazanjy",
+   "anno": 2020,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Impostare le prime vendite quando sei il fondatore"
+  },
+  {
+   "titolo": "The Science of Selling",
+   "autore": "David Hoffeld",
+   "anno": 2016,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Applicare ricerche di psicologia alle decisioni d'acquisto"
+  },
+  {
+   "titolo": "Aligning Strategy and Sales",
+   "autore": "Frank V. Cespedes",
+   "anno": 2014,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Collegare le attività della forza vendita alla strategia aziendale"
+  },
+  {
+   "titolo": "Sales Management That Works",
+   "autore": "Frank V. Cespedes",
+   "anno": 2021,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Gestire le vendite con prove invece che con luoghi comuni"
+  },
+  {
+   "titolo": "The Transparency Sale",
+   "autore": "Todd Caponi",
+   "anno": 2018,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Usare l'onestà sui difetti per aumentare la fiducia"
+  },
+  {
+   "titolo": "Mastering the Complex Sale",
+   "autore": "Jeff Thull",
+   "anno": 2003,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Diagnosticare prima di proporre nelle vendite ad alto rischio"
+  },
+  {
+   "titolo": "Value Merchants",
+   "autore": "James C. Anderson",
+   "anno": 2007,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Dimostrare e farsi pagare il valore nei mercati industriali"
+  },
+  {
+   "titolo": "Selling to VITO",
+   "autore": "Anthony Parinello",
+   "anno": 1994,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Rivolgersi direttamente ai massimi decisori aziendali"
+  },
+  {
+   "titolo": "Birth of a Salesman",
+   "autore": "Walter A. Friedman",
+   "anno": 2004,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Come è nata in America la vendita come professione"
+  },
+  {
+   "titolo": "The Art of the Sale",
+   "autore": "Philip Delves Broughton",
+   "anno": 2012,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Cosa insegnano venditori di tutto il mondo sul mestiere"
+  },
+  {
+   "titolo": "The Psychology of Selling and Advertising",
+   "autore": "Edward K. Strong",
+   "anno": 1925,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Le prime basi psicologiche di vendita e pubblicità"
+  },
+  {
+   "titolo": "Influencing Men in Business",
+   "autore": "Walter Dill Scott",
+   "anno": 1911,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Argomentazione e suggestione negli affari secondo un pioniere"
+  }
+ ]
+}

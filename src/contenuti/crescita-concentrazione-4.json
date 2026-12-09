@@ -1,0 +1,39 @@
+{
+  "area": {"id": "crescita", "nome": "Crescita personale"},
+  "skills": [{"id": "concentrazione", "nome": "Concentrazione", "descrizione": "Proteggere l'attenzione e finire un lavoro che richiede testa"}],
+  "pagine": [
+    {
+      "id": "crescita-concentrazione-4",
+      "skill": "concentrazione",
+      "livello": 2,
+      "titolo": "La distrazione comincia da un fastidio",
+      "libro": {"titolo": "Indistractable", "autore": "Nir Eyal", "anno": 2019},
+      "paragrafi": [
+        "Nir Eyal parte da una distinzione. Un'azione è trazione se ti porta verso qualcosa che hai deciso e a cui tieni, è distrazione se ti allontana. Non conta l'attività in sé: guardare una serie alle nove di sera, se l'avevi previsto, è trazione; riordinare la posta nell'ora riservata a un progetto è distrazione, anche se somiglia al lavoro. Ne segue che senza un piano non puoi nemmeno dire da cosa ti stai distraendo.",
+        "La seconda idea è che la spinta parte spesso da dentro. Noia, ansia, frustrazione, la sensazione di non essere all'altezza: il telefono o la scheda nuova sono la via di fuga più vicina. Per questo, prima di prendertela con le notifiche, Eyal ti chiede di notare il fastidio che precede il gesto e di scriverlo: ora, cosa stavi facendo, come ti sentivi. Poi osservalo con curiosità, senza disprezzarti. Quando la voglia di staccare arriva, puoi usare la regola dei dieci minuti: ti concedi di farlo, ma tra dieci minuti. Spesso nel frattempo l'urgenza si abbassa. Se resta, sei libero.",
+        "La terza mossa è dare un posto alle cose nel calendario, a blocchi. Parti da ciò che per te conta, per esempio salute, relazioni e lavoro, e decidi quanto tempo merita ciascuno. Non serve un orario perfetto: serve un impegno che puoi confrontare con quello che è successo davvero e correggere a fine settimana.",
+        "Solo adesso si passa ai richiami esterni: notifiche, chat, riunioni, colleghi che passano, icone sulla scrivania. Per ognuno chiediti se ti serve o se serve a qualcun altro. Quelli che non ti aiutano si spengono, si spostano o si raggruppano in un momento stabilito.",
+        "L'ultima difesa è un patto preso a mente fredda. Può aggiungere fatica, come un blocco ai siti o un compagno di lavoro che ti vede. Può avere un prezzo, come una somma che perdi se non rispetti l'impegno. Oppure riguarda l'identità: ti presenti come una persona che in quell'ora non risponde. I patti vengono per ultimi, perché da soli non risolvono il fastidio che ti spingeva a scappare."
+      ],
+      "azione": "Blocca sul calendario di oggi un solo intervallo per una cosa che conta e, a ogni voglia di staccare, scrivi cosa provi e aspetta dieci minuti.",
+      "approfondimento": {
+        "paragrafi": [
+          "Le quattro mosse hanno un ordine: gestire i richiami interni, fare tempo per la trazione, ridurre i richiami esterni, usare i patti. Se salti alla fine, per esempio installando un blocco mentre il compito ti spaventa, troverai un'altra uscita.",
+          "Attenzione ai passaggi tra un'attività e l'altra, come l'attesa di un file che si carica o il tragitto verso una riunione. Sembrano momenti vuoti e innocui, ma è lì che uno sguardo di un attimo può diventare mezz'ora.",
+          "Esempio: devi preparare un preventivo e continui ad aprire le notizie. Il registro mostra che succede quando devi decidere il prezzo. Il fastidio è l'incertezza, non la mancanza di disciplina: ti serve un confronto con qualcuno, oltre al telefono lontano.",
+          "Esercizio di 7 giorni. Giorni 1 e 2: tieni il registro delle fughe. Giorno 3: scrivi il calendario a blocchi. Giorno 4: spegni i richiami che non ti servono. Giorni 5 e 6: prova la regola dei dieci minuti e un solo patto di fatica. Giorno 7: confronta piano e realtà e cambia il calendario, non il giudizio su di te."
+        ],
+        "domande": [
+          "Quale emozione compare più spesso un attimo prima di prendere il telefono?",
+          "Quali interruzioni dipendono da accordi di lavoro che potresti ridiscutere?"
+        ],
+        "limiti": "È un metodo pratico di un autore che si occupa di comportamento, non una terapia, e le fonti consultate non riportano studi sul modello nel suo insieme. Riempire ogni ora del calendario pesa a chi ha turni, figli piccoli o un lavoro fatto di emergenze. Non tutto dipende da te: molte distrazioni nascono dall'organizzazione. Difficoltà di attenzione forti e durature meritano il parere di un medico."
+      },
+      "fonti": [
+        {"titolo": "Nir Eyal, come gestire i richiami interni", "url": "https://www.nirandfar.com/internal-triggers/"},
+        {"titolo": "Shortform, sintesi di Indistractable", "url": "https://www.shortform.com/pdf/indistractable-pdf-nir-eyal"},
+        {"titolo": "Stanford GSB, intervista a Nir Eyal", "url": "https://gsb.stanford.edu/insights/super-power-tomorrow-being-indistractable"}
+      ]
+    }
+  ]
+}

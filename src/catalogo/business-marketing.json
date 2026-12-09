@@ -1,0 +1,342 @@
+{
+ "area": "business",
+ "skill": "marketing",
+ "libri": [
+  {
+   "titolo": "Positioning",
+   "autore": "Al Ries",
+   "anno": 1981,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Occupare un posto preciso nella mente del cliente"
+  },
+  {
+   "titolo": "The 22 Immutable Laws of Marketing",
+   "autore": "Al Ries",
+   "anno": 1993,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Regole sintetiche su categorie, primato e concentrazione del marchio"
+  },
+  {
+   "titolo": "Purple Cow",
+   "autore": "Seth Godin",
+   "anno": 2003,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Creare un prodotto così notevole da far parlare"
+  },
+  {
+   "titolo": "This Is Marketing",
+   "autore": "Seth Godin",
+   "anno": 2018,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Servire un pubblico ristretto con empatia e coerenza"
+  },
+  {
+   "titolo": "Permission Marketing",
+   "autore": "Seth Godin",
+   "anno": 1999,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Ottenere il consenso del cliente prima di comunicare"
+  },
+  {
+   "titolo": "Made to Stick",
+   "autore": "Chip Heath",
+   "anno": 2007,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Rendere le idee semplici, concrete e memorabili"
+  },
+  {
+   "titolo": "Contagious",
+   "autore": "Jonah Berger",
+   "anno": 2013,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "I fattori che fanno condividere prodotti e idee"
+  },
+  {
+   "titolo": "Building a StoryBrand",
+   "autore": "Donald Miller",
+   "anno": 2017,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Raccontare il marchio mettendo il cliente come protagonista"
+  },
+  {
+   "titolo": "Ogilvy on Advertising",
+   "autore": "David Ogilvy",
+   "anno": 1983,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Scrivere pubblicità che vende partendo dalla ricerca"
+  },
+  {
+   "titolo": "Scientific Advertising",
+   "autore": "Claude C. Hopkins",
+   "anno": 1923,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Misurare e testare gli annunci invece di indovinare"
+  },
+  {
+   "titolo": "Breakthrough Advertising",
+   "autore": "Eugene M. Schwartz",
+   "anno": 1966,
+   "livello": 3,
+   "famoso": true,
+   "cosa_impari": "Adattare il messaggio al livello di consapevolezza del mercato"
+  },
+  {
+   "titolo": "Marketing Management",
+   "autore": "Philip Kotler",
+   "anno": 1967,
+   "livello": 3,
+   "famoso": true,
+   "cosa_impari": "Il quadro completo di analisi, strategia e leve di marketing"
+  },
+  {
+   "titolo": "Crossing the Chasm",
+   "autore": "Geoffrey A. Moore",
+   "anno": 1991,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Portare un prodotto tecnologico dagli entusiasti al grande mercato"
+  },
+  {
+   "titolo": "Blue Ocean Strategy",
+   "autore": "W. Chan Kim",
+   "anno": 2005,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Aprire spazi di mercato dove la concorrenza conta poco"
+  },
+  {
+   "titolo": "Hooked",
+   "autore": "Nir Eyal",
+   "anno": 2014,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Il ciclo che porta gli utenti a tornare per abitudine"
+  },
+  {
+   "titolo": "$100M Offers",
+   "autore": "Alex Hormozi",
+   "anno": 2021,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Costruire un'offerta così conveniente da essere difficile rifiutare"
+  },
+  {
+   "titolo": "DotCom Secrets",
+   "autore": "Russell Brunson",
+   "anno": 2015,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Progettare funnel di vendita online passo dopo passo"
+  },
+  {
+   "titolo": "Jab, Jab, Jab, Right Hook",
+   "autore": "Gary Vaynerchuk",
+   "anno": 2013,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Dare valore sui social prima di chiedere l'acquisto"
+  },
+  {
+   "titolo": "Alchemy",
+   "autore": "Rory Sutherland",
+   "anno": 2019,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Sfruttare la psicologia dove la logica pura non funziona"
+  },
+  {
+   "titolo": "How Brands Grow",
+   "autore": "Byron Sharp",
+   "anno": 2010,
+   "livello": 3,
+   "famoso": true,
+   "cosa_impari": "Crescere con più acquirenti, disponibilità mentale e fisica"
+  },
+  {
+   "titolo": "Obviously Awesome",
+   "autore": "April Dunford",
+   "anno": 2019,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Un processo pratico per posizionare il prodotto"
+  },
+  {
+   "titolo": "Eating the Big Fish",
+   "autore": "Adam Morgan",
+   "anno": 1999,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Strategie dei marchi sfidanti contro i leader"
+  },
+  {
+   "titolo": "The Choice Factory",
+   "autore": "Richard Shotton",
+   "anno": 2018,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Usare i bias comportamentali nelle campagne"
+  },
+  {
+   "titolo": "The Long and the Short of It",
+   "autore": "Les Binet",
+   "anno": 2013,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Dividere il budget tra marca e risultati immediati"
+  },
+  {
+   "titolo": "Reality in Advertising",
+   "autore": "Rosser Reeves",
+   "anno": 1961,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "La proposta unica di vendita spiegata dal suo ideatore"
+  },
+  {
+   "titolo": "Tested Advertising Methods",
+   "autore": "John Caples",
+   "anno": 1932,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Titoli e annunci migliorati con prove misurate"
+  },
+  {
+   "titolo": "A Technique for Producing Ideas",
+   "autore": "James Webb Young",
+   "anno": 1940,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Un procedimento in cinque passi per trovare idee"
+  },
+  {
+   "titolo": "Distinctive Brand Assets",
+   "autore": "Jenni Romaniuk",
+   "anno": 2018,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Costruire e misurare i segni che rendono riconoscibile la marca"
+  },
+  {
+   "titolo": "The Anatomy of Humbug",
+   "autore": "Paul Feldwick",
+   "anno": 2015,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Confrontare le diverse teorie su come funziona la pubblicità"
+  },
+  {
+   "titolo": "Decoded",
+   "autore": "Phil Barden",
+   "anno": 2013,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Le neuroscienze applicate alle scelte di marca"
+  },
+  {
+   "titolo": "Les marques, capital de l'entreprise",
+   "autore": "Jean-Noël Kapferer",
+   "anno": 1991,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Gestire la marca come patrimonio e identità nel tempo"
+  },
+  {
+   "titolo": "Societing",
+   "autore": "Giampaolo Fabris",
+   "anno": 2008,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Ripensare il marketing nella società postmoderna"
+  },
+  {
+   "titolo": "Marketing non-convenzionale",
+   "autore": "Bernard Cova",
+   "anno": 2007,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Viral, guerrilla e marketing tribale spiegati con casi"
+  },
+  {
+   "titolo": "The Hidden Persuaders",
+   "autore": "Vance Packard",
+   "anno": 1957,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Come la pubblicità usa motivazioni inconsce, con sguardo critico"
+  },
+  {
+   "titolo": "Lemon",
+   "autore": "Orlando Wood",
+   "anno": 2019,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Perché la creatività pubblicitaria recente è diventata meno efficace"
+  },
+  {
+   "titolo": "Look Out",
+   "autore": "Orlando Wood",
+   "anno": 2021,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Creare pubblicità che cattura un'attenzione più ampia"
+  },
+  {
+   "titolo": "Truth, Lies and Advertising",
+   "autore": "Jon Steel",
+   "anno": 1998,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "L'arte dell'account planning e dell'ascolto del consumatore"
+  },
+  {
+   "titolo": "The Illusion of Choice",
+   "autore": "Richard Shotton",
+   "anno": 2023,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Altri meccanismi psicologici che orientano gli acquisti"
+  },
+  {
+   "titolo": "Confessions of the Pricing Man",
+   "autore": "Hermann Simon",
+   "anno": 2015,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Come il prezzo influenza profitti e comportamento dei clienti"
+  },
+  {
+   "titolo": "Building Strong Brands",
+   "autore": "David A. Aaker",
+   "anno": 1996,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Progettare identità e valore di marca"
+  },
+  {
+   "titolo": "The Mirror Makers",
+   "autore": "Stephen Fox",
+   "anno": 1984,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Storia della pubblicità americana e dei suoi protagonisti"
+  },
+  {
+   "titolo": "Better Brand Health",
+   "autore": "Jenni Romaniuk",
+   "anno": 2023,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Misurare la salute di marca in modo corretto"
+  }
+ ]
+}

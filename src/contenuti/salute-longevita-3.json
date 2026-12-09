@@ -1,0 +1,38 @@
+{
+  "area": {"id": "salute", "nome": "Salute"},
+  "skills": [{"id": "longevita", "nome": "Longevità", "descrizione": "Abitudini e controlli che contano per vivere a lungo in buone condizioni."}],
+  "pagine": [
+    {
+      "id": "salute-longevita-3",
+      "skill": "longevita",
+      "livello": 3,
+      "titolo": "Progetta all'indietro i tuoi ultimi dieci anni",
+      "libro": {"titolo": "Outlive", "autore": "Peter Attia", "anno": 2023},
+      "paragrafi": [
+        "Peter Attia, medico, sposta l'obiettivo dagli anni di vita agli anni vissuti in buone condizioni. La sua critica è che spesso la medicina interviene quando la malattia è già evidente, mentre le principali cause di morte e disabilità si preparano per decenni. Ne indica quattro famiglie: malattie cardiovascolari, tumori, malattie neurodegenerative, diabete di tipo 2 con i problemi metabolici collegati. Per ognuna invita a ragionare presto, sul tuo rischio personale. Prevenire, in questo senso, non vuol dire vivere in allarme: vuol dire sapere dove sei oggi e scegliere poche azioni che puoi sostenere per anni.",
+        "L'idea più utile per chi non è medico è un esercizio di progettazione all'indietro. Immagina l'ultimo decennio della tua vita e scrivi dieci cose fisiche che vorresti ancora saper fare: alzarti da terra, portare la spesa su per le scale, camminare su un sentiero in salita, sollevare un bambino, mettere una valigia nella cappelliera. Attia lo chiama il decathlon del centenario.",
+        "Poi traduci ogni voce in una capacità: forza, equilibrio e stabilità, resistenza aerobica di base, capacità di sostenere sforzi intensi. Con l'età queste doti calano, quindi oggi ti serve un margine: se a ottant'anni vuoi salire tre piani con le borse, adesso deve risultarti facile, non appena possibile. Scegli la capacità più debole e dedicale uno spazio fisso nella settimana, con una progressione lenta.",
+        "Accanto all'allenamento costruisci una scheda del rischio: familiarità per infarto, ictus, tumori, diabete e demenza; pressione; glicemia; colesterolo e altri grassi del sangue; fumo, alcol, peso, sonno. Portala al medico e chiedi tre cose: quali controlli sono indicati per età e storia, quali valori vanno seguiti nel tempo, quale intervento avrebbe l'effetto maggiore nel tuo caso. Aderisci agli screening pubblici previsti. Se fumi, smettere è di norma la prima voce da affrontare, e il medico può aiutarti.",
+        "Qui serve spirito critico. Fare più esami non è sempre meglio: possono dare falsi allarmi, procedure inutili e ansia. Alcune proposte del libro vanno oltre le linee guida e le prove disponibili. Non fissarti da solo obiettivi su esami o proteine, e non chiedere farmaci perché li hai letti. Il libro è utile come mappa di domande, non come prescrizione. Prima di iniziare allenamenti intensi o con carichi, soprattutto con sintomi o malattie note, fatti valutare."
+      ],
+      "azione": "Scrivi le dieci attività che vuoi conservare in vecchiaia e cerchia quella che oggi ti riesce peggio.",
+      "approfondimento": {
+        "paragrafi": [
+          "La logica è partire dal risultato. Un obiettivo come stare in forma non dice che cosa allenare; portare due borse per cinque isolati sì. Ogni attività ha richieste riconoscibili e puoi misurare se ti avvicini o ti allontani. La revisione periodica, per esempio ogni cinque anni, serve ad adattare la lista a ciò che il corpo e la vita nel frattempo diventano.",
+          "Esempio. Elena, 45 anni, vuole continuare a fare gite in montagna. Scopre che il suo punto debole è l'equilibrio. Aggiunge pochi minuti su una gamba sola vicino a un appoggio, due sedute di forza per le gambe e una camminata lunga nel weekend. Annota la durata e la fatica percepita.",
+          "Esercizio di 7 giorni. Giorno 1: lista delle dieci attività. Giorno 2: collega ciascuna a una capacità. Giorno 3: prova in sicurezza due gesti, per esempio alzarti da terra o fare le scale, e annota come va. Giorno 4: raccogli la storia familiare. Giorno 5: recupera gli ultimi esami e la pressione. Giorno 6: scrivi le domande per il medico. Giorno 7: fissa la visita e la prima seduta settimanale."
+        ],
+        "domande": [
+          "Quale autonomia ti dispiacerebbe di più perdere?",
+          "Quale controllo stai rimandando perché temi la risposta?"
+        ],
+        "limiti": "Red Pen Reviews giudica il libro in parte ben sostenuto ma segnala errori nelle citazioni, indicazioni sulle proteine più alte di quanto dica la fonte usata e obiettivi per il colesterolo LDL molto più bassi della maggior parte delle linee guida. Per tumori e demenza le prove sulla prevenzione intensiva sono più deboli che per il cuore. Il programma presuppone tempo, denaro e accesso alle cure, e si adatta meno a chi è molto anziano o ha disabilità."
+      },
+      "fonti": [
+        {"titolo": "Stanford Lifestyle Medicine: il Centenarian Decathlon", "url": "https://lifestylemedicine.stanford.edu/?p=46084"},
+        {"titolo": "Red Pen Reviews: Outlive", "url": "https://www.redpenreviews.org/reviews/outlive/"},
+        {"titolo": "Petrie-Flom Center, Harvard: recensione di Outlive", "url": "http://petrieflom.law.harvard.edu/2024/03/05/outlive-by-peter-attia-a-book-review/"}
+      ]
+    }
+  ]
+}

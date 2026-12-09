@@ -1,0 +1,34 @@
+{
+  "area": {"id": "sport", "nome": "Sport"},
+  "skills": [{"id": "recupero", "nome": "Recupero", "descrizione": "Riposare in modo che l'allenamento diventi adattamento."}],
+  "pagine": [
+    {
+      "id": "sport-recupero-1",
+      "skill": "recupero",
+      "livello": 1,
+      "titolo": "Prima il riposo, poi i gadget",
+      "libro": {"titolo": "Good to Go", "autore": "Christie Aschwanden", "anno": 2019},
+      "paragrafi": [
+        "Calze compressive, pistole massaggianti, crioterapia, bevande per il recupero: sembra che riposare sia diventato un secondo lavoro, e costoso. Aschwanden, giornalista scientifica e atleta, ha controllato che cosa c'è dietro queste promesse e in qualche caso ha messo alla prova le idee di persona, compresa quella che la birra aiuti i corridori. La sua conclusione è sobria: recuperare significa tornare pronti ad allenarsi, e lo abbiamo complicato molto più del necessario.",
+        "Molti prodotti poggiano su studi piccoli, poco controllati o difficili da interpretare. Spesso chi prova un metodo sa di riceverlo, si aspetta di stare meglio e in effetti si sente meglio. Questo effetto placebo non è per forza inutile: un rituale piacevole che ti rilassa può avere un valore. Diventa un problema quando lo paghi caro, quando credi che compensi il sonno perso o quando ti spinge ad allenarti con un fastidio che dovresti ascoltare.",
+        "Che cosa conta di più? Il riposo, e in particolare il sonno, che l'autrice considera lo strumento di recupero più potente. Poi mangiare abbastanza, bere secondo bisogno e lasciare al corpo il tempo di fare il suo lavoro. Nessuno di questi si compra in una confezione lucida, ed è forse per questo che vengono trascurati.",
+        "L'altra abilità è ascoltarti con un minimo di metodo. Ogni mattina chiediti come hai dormito, quanto ti senti stanco, se hai dolori e quanta voglia hai di allenarti. Bastano quattro voti e meno di un minuto. Un giorno storto non dice molto; diversi giorni in cui tutto peggiora, insieme a prestazioni in calo, suggeriscono di alleggerire. Gli orologi e le app possono aiutare, ma il numero sullo schermo non vale più di quello che senti.",
+        "Davanti a un nuovo metodo usa tre domande. Che problema preciso dovrebbe risolvere? Che prova esiste, su persone simili a te e confrontata con un trattamento credibile? Che cosa ti costa in soldi, tempo e attenzione? Se la risposta è incerta ma il metodo è innocuo, economico e ti piace, puoi tenerlo come piacere, sapendo che è tale. Se per usarlo accorci la notte, hai invertito le priorità: spegni prima lo schermo, anticipa l'orario di letto e lascia sul comodino il resto."
+      ],
+      "azione": "Stasera fissa un orario per spegnere gli schermi e domattina dai un voto da 1 a 5 a sonno, stanchezza, dolori e voglia di allenarti.",
+      "approfondimento": {
+        "paragrafi": [
+          "L'adattamento avviene dopo lo stimolo. La seduta apre un lavoro di riparazione che richiede tempo, energia e materiali. I metodi accessori possono cambiare le sensazioni, ma non è detto che cambino la velocità con cui torni a rendere. Distingui sempre tra sentirti meglio ed essere pronto.",
+          "Esempio. Ti alleni la sera, ceni tardi e poi passi mezz'ora con la pistola massaggiante guardando video. La notte si accorcia. Una versione più utile: cena, doccia, qualche minuto di calma e letto all'orario scelto. Costa zero e agisce sul fattore principale.",
+          "Esercizio di 7 giorni: compila ogni mattina i quattro voti e segna l'ora in cui sei andato a letto e quella della sveglia. Tieni stabile l'allenamento e non introdurre prodotti nuovi. Alla fine confronta le giornate dopo notti più lunghe e più corte. Poi scegli una sola abitudine da mantenere la settimana successiva e un acquisto o rituale da sospendere per vedere se ti manca davvero. Una settimana non dimostra un rapporto di causa, perché lavoro, stress e allenamento si mescolano: prendila come un primo indizio e ripeti la rilevazione dopo un mese, con le stesse quattro domande, prima di trarre conclusioni."
+        ],
+        "domande": [
+          "Quale rimedio stai usando per coprire un riposo insufficiente?",
+          "Quanto spenderesti per un metodo se sapessi che agisce soprattutto perché ci credi?"
+        ],
+        "limiti": "Prove deboli non significano che un metodo sia certamente inutile: spesso vuol dire che non lo sappiamo. Il libro è del 2019 e la ricerca è andata avanti. I voti soggettivi sono utili per le tendenze, non diagnosticano il sovrallenamento. Stanchezza che dura settimane, calo marcato e inspiegato, insonnia, russamento con pause del respiro, mestruazioni che si alterano o scompaiono, perdita di peso non voluta o dolore persistente richiedono una visita medica."
+      },
+      "fonti": [{"titolo": "Science News: Good to Go tackles the real science of sports recovery", "url": "https://www.sciencenews.org/article/new-book-tackles-real-science-sports-recovery"}]
+    }
+  ]
+}

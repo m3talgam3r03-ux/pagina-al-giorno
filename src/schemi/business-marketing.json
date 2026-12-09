@@ -1,0 +1,29 @@
+{"schemi": [
+{"id": "business-marketing-1",
+ "mappa": {"centro": "Cosa sei, per chi", "rami": [
+  {"nome": "Alternative", "punti": ["Cosa farebbe senza di te", "Anche non fare niente"]},
+  {"nome": "Valore", "punti": ["Cosa hai solo tu", "Cosa ottiene il cliente", "Porta una prova"]},
+  {"nome": "Clienti giusti", "punti": ["Parti da quelli entusiasti", "Tengono molto a quel valore"]},
+  {"nome": "Categoria", "punti": ["Si sceglie per ultima", "La nicchia aiuta i piccoli"]}
+ ]},
+ "grafico": {"tipo": "passi", "titolo": "I cinque passi, in ordine", "voci": [
+  {"etichetta": "Alternative del cliente"}, {"etichetta": "Cosa hai solo tu"}, {"etichetta": "Che valore dà"}, {"etichetta": "Chi ci tiene molto"}, {"etichetta": "In che categoria stai"}],
+  "dal_testo": "Il metodo ha cinque componenti, da affrontare in un ordine preciso."}},
+{"id": "business-marketing-2",
+ "mappa": {"centro": "Più persone comprano", "rami": [
+  {"nome": "I dati", "punti": ["Marche piccole: meno clienti", "E un po' meno fedeli", "Chi compra di rado conta"]},
+  {"nome": "Farti ricordare", "punti": ["Vieni in mente al bisogno", "Colore e simbolo sempre uguali"]},
+  {"nome": "Farti comprare", "punti": ["Orari giusti", "Facile prenotare e pagare"]},
+  {"nome": "Costanza", "punti": ["Parla a tutta la zona", "Ripeti nel tempo"]}
+ ]}},
+{"id": "business-marketing-3",
+ "mappa": {"centro": "Prove di cui fidarti", "rami": [
+  {"nome": "A caso", "punti": ["Dividi le persone a sorte", "Due versioni, stesso periodo"]},
+  {"nome": "Misure", "punti": ["Scegli prima quella principale", "Controlla resi e reclami"]},
+  {"nome": "Controlli", "punti": ["Gruppi sbilanciati: non usare", "Numero strano: cerca l'errore"]},
+  {"nome": "Numeri", "punti": ["Servono migliaia di persone", "Fissa la fine prima"]}
+ ]},
+ "grafico": {"tipo": "passi", "titolo": "Come preparare una prova", "voci": [
+  {"etichetta": "Scegli la misura principale"}, {"etichetta": "Verifica che venga registrata"}, {"etichetta": "Calcola quante persone servono"}, {"etichetta": "Prova due versioni identiche"}, {"etichetta": "Prepara la versione nuova"}, {"etichetta": "Avvia e segna la fine"}],
+  "dal_testo": "Giorno 1: scegli la misura principale. Giorno 2: verifica che venga registrata correttamente. Giorno 3: calcola il campione."}}
+]}

@@ -1,0 +1,60 @@
+{
+  "area": {
+    "id": "business",
+    "nome": "Business e soldi"
+  },
+  "skills": [
+    {
+      "id": "negoziazione",
+      "nome": "Negoziazione",
+      "descrizione": "Raggiungere accordi migliori senza rompere i rapporti"
+    }
+  ],
+  "pagine": [
+    {
+      "id": "business-negoziazione-5",
+      "skill": "negoziazione",
+      "livello": 3,
+      "titolo": "Tre tensioni che non si eliminano",
+      "libro": {
+        "titolo": "Beyond Winning",
+        "autore": "Robert H. Mnookin, Scott R. Peppet e Andrew S. Tulumello",
+        "anno": 2000
+      },
+      "paragrafi": [
+        "Molti consigli sulla trattativa promettono una soluzione pulita: collabora, oppure sii duro. Robert Mnookin, Scott Peppet e Andrew Tulumello, partendo dalle trattative gestite da avvocati, dicono una cosa meno comoda: dentro ogni negoziato ci sono tensioni che non spariscono, per quanto tu sia bravo. Puoi solo gestirle.",
+        "La prima è tra creare valore e dividerlo. Per trovare scambi vantaggiosi devi dire che cosa ti interessa davvero. Ma ciò che riveli può essere usato contro di te quando arriva il momento di spartire. Se taci tutto, proteggi la tua fetta e lasci la torta piccola; se dici tutto subito, rischi di allargarla per gli altri. La via pratica è scoprire le carte per gradi: condividi un'informazione utile ma poco rischiosa, guarda se l'altro ricambia, poi procedi.",
+        "La seconda è tra empatia e assertività. Empatia qui non vuol dire dare ragione: vuol dire mostrare che hai capito il punto di vista dell'altro. Assertività vuol dire esporre e sostenere con chiarezza i tuoi interessi. Di solito una persona pende verso un lato: c'è chi capisce tutti e torna a casa a mani vuote, e chi si fa valere ma non ascolta. Gli autori sostengono che i negoziatori più efficaci allenino entrambe le capacità, perché chi si sente compreso ascolta meglio anche le tue richieste.",
+        "La terza riguarda chi tratta per conto di un altro: l'avvocato e il cliente, l'agente e l'artista, il commerciale e la sua azienda. I due non vogliono sempre la stessa cosa. Chi è pagato a ore può non avere fretta, chi è pagato a percentuale può spingere per chiudere. Le informazioni si deformano passando di mano e nascono blocchi che le parti, da sole, forse non avrebbero.",
+        "L'atteggiamento che propongono è la risoluzione del problema: cercare scambi che lascino entrambi meglio, allargare gli interessi in discussione, curare la comunicazione e ridurre i costi del litigio, senza rinunciare a difendere la propria parte. Riconoscere quale tensione ti sta bloccando è già metà del lavoro, perché ognuna chiede una mossa diversa e confonderle porta a insistere dove servirebbe ascoltare. Un buon segnale che stai gestendo bene la tensione è che, a fine incontro, entrambe le parti sanno che cosa l'altra voleva davvero, anche se non l'hanno ottenuto tutto."
+      ],
+      "azione": "Pensa a una trattativa aperta e scrivi quale delle tre tensioni pesa di più, con una mossa piccola per gestirla.",
+      "approfondimento": {
+        "paragrafi": [
+          "Esempio. Due soci si separano. Uno vuole il marchio, l'altro liquidità in fretta. Finché discutono solo sul prezzo delle quote, ogni euro è una battaglia. Se uno dice che gli preme il nome e l'altro che gli servono soldi entro sei mesi, si può scambiare: marchio a uno, pagamento anticipato all'altro. Resta da decidere quanto, e lì torna la divisione del valore.",
+          "Con chi ti rappresenta conviene chiarire all'inizio quattro cose: qual è il tuo obiettivo, come viene pagato, quali decisioni restano a te e con quale frequenza ti aggiorna. Non è sfiducia, è rendere visibili gli incentivi prima che producano danni.",
+          "Esercizio di 7 giorni. Giorno 1: ripensa all'ultimo disaccordo e segna se hai ascoltato o solo risposto. Giorni 2-3: in una conversazione riassumi la posizione dell'altro finché la riconosce, poi esponi la tua senza ammorbidirla. Giorno 4: elenca che cosa puoi rivelare senza rischio e che cosa no. Giorno 5: prova lo scambio graduale di una informazione. Giorno 6: se hai un intermediario, discuti i quattro punti. Giorno 7: valuta quale lato ti viene più difficile."
+        ],
+        "domande": [
+          "Tendi a capire troppo o a insistere troppo?",
+          "Che cosa guadagna davvero chi tratta per te se si chiude subito, o se si va per le lunghe?"
+        ],
+        "limiti": "Il libro guarda soprattutto agli avvocati e al sistema legale degli Stati Uniti: regole, costi e abitudini altrove sono diversi. Descrive tensioni da gestire più che una procedura da applicare, e un recensore lo ha giudicato meno incisivo di altri lavori della scuola di Harvard. La collaborazione graduale non protegge da chi finge di ricambiare. In dispute serie o con obblighi legali serve un professionista."
+      },
+      "fonti": [
+        {
+          "titolo": "Times Higher Education, recensione di Beyond Winning",
+          "url": "https://www.timeshighereducation.com/books/ill-see-you-in-the-negotiating-room/155122.article"
+        },
+        {
+          "titolo": "Harvard Law School, The Tension Between Empathy and Assertiveness",
+          "url": "https://hls.harvard.edu/bibliography/the-tension-between-empathy-and-assertiveness"
+        },
+        {
+          "titolo": "Program on Negotiation, scheda di Beyond Winning",
+          "url": "https://www.pon.harvard.edu/shop/beyond-winning-negotiating-to-create-value-in-deals-and-disputes/"
+        }
+      ]
+    }
+  ]
+}

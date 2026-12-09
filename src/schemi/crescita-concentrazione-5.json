@@ -1,0 +1,11 @@
+{"schemi": [
+  {
+    "id": "crescita-concentrazione-5",
+    "mappa": {"centro": "Perché salti compito", "rami": [
+      {"nome": "Limiti", "punti": ["Attenzione per poche cose", "Cambiare compito costa"]},
+      {"nome": "Come cercare cibo", "punti": ["Resti finché rende", "Tragitto breve, parti prima"]},
+      {"nome": "Spinte interne", "punti": ["Noia del compito lento", "Ansia di perdere qualcosa"]},
+      {"nome": "Rimedi", "punti": ["Allontana le altre fonti", "Concorda quando risponderai", "Spezza il compito"]}
+    ]}
+  }
+]}

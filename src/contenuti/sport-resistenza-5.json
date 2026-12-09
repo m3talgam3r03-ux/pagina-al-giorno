@@ -1,0 +1,37 @@
+{
+  "area": {"id": "sport", "nome": "Sport"},
+  "skills": [{"id": "resistenza", "nome": "Resistenza", "descrizione": "Durare di più allenando il motore con pazienza."}],
+  "pagine": [
+    {
+      "id": "sport-resistenza-5",
+      "skill": "resistenza",
+      "livello": 3,
+      "titolo": "Prima allarghi la base, poi la sfrutti",
+      "libro": {"titolo": "Training for the Uphill Athlete", "autore": "Steve House, Scott Johnston e Kílian Jornet", "anno": 2019},
+      "paragrafi": [
+        "Il libro nasce per chi corre in montagna e per lo scialpinismo, ma il suo ragionamento riguarda ogni sforzo lungo. House, Johnston e Jornet distinguono due lavori. L'allenamento di capacità allarga il tuo potenziale: richiede tempo, rende piano e può perfino lasciarti meno brillante nel breve. L'allenamento di utilizzo ti insegna a sfruttare ciò che hai in vista di una gara: agisce più in fretta, ma i guadagni durano poco e, senza lavoro di capacità, erodono la base.",
+        "La capacità che mettono al primo posto è quella aerobica. Il riferimento è la soglia aerobica, un'intensità ancora tranquilla che si può tenere per ore. Spostarla in avanti significa andare più veloce, o salire di più, restando in quella fascia. Secondo gli autori è il traguardo principale di chi fa sport di resistenza, e non si raggiunge con le uscite del solo fine settimana: occorre continuità, diversi giorni a settimana, per molti mesi.",
+        "Usano anche l'espressione carenza aerobica per descrivere un motore di base poco sviluppato, per vita sedentaria o per troppi allenamenti intensi. È un termine da allenatori, non una diagnosi medica. Chi si trova in questa condizione può dover rallentare molto, fino a camminare in salita. Non è comodo per l'orgoglio, soprattutto se ti alleni in gruppo, ma è il punto da cui ripartire.",
+        "Nella fase di base indicano quindi di passare almeno il novanta per cento del tempo di allenamento aerobico a intensità facile e il resto più forte. La percentuale si riferisce al tempo, non al numero di uscite. Chi ha la carenza descritta sopra, per loro, deve prima costruire il facile. La parte intensa, con salite e lavori che imitano la gara, cresce più avanti.",
+        "La base non è fatta solo di corsa lenta. C'è la forza generale, utile anche a sopportare i colpi ripetuti, e c'è la resistenza muscolare: la capacità delle gambe di ripetere spinte impegnative a lungo, che in salita spesso cede prima del fiato. La lezione è di ordine: decidi in quale periodo sei, scegli lo scopo e non chiedere a ogni uscita di dimostrare la tua forma."
+      ],
+      "azione": "Segna accanto a ogni uscita delle ultime due settimane se allargava la base o preparava la gara, poi somma i minuti delle due colonne.",
+      "approfondimento": {
+        "paragrafi": [
+          "Perché gli sforzi forti ingannano? Migliorano in fretta le sensazioni e i tempi, quindi sembrano la strada giusta. Il lavoro tranquillo agisce lentamente e dà poca soddisfazione il giorno stesso. Se guardi solo la settimana, scegli sempre il primo; se guardi la stagione, ti serve il secondo.",
+          "Per orientarti puoi ripetere ogni qualche settimana lo stesso percorso senza discese, alla stessa frequenza cardiaca tranquilla, in condizioni simili. Se a parità di battiti impieghi meno, la base si sta muovendo. Caldo, sonno, farmaci e sensore possono falsare il numero, perciò conta la tendenza, non il singolo valore. Le soglie si misurano con più precisione in un centro di medicina dello sport.",
+          "Esercizio di 7 giorni: fai tre o quattro uscite facili, fermando il ritmo appena non riesci più a parlare a frasi intere. In salita cammina senza imbarazzo. Annota durata, percorso e sforzo da 1 a 10. Non aggiungere minuti perché ti senti fresco. Dolore al petto, capogiri, palpitazioni o affanno anomalo richiedono di fermarti e consultare un medico; prima di grandi volumi o di salire in quota, una visita è prudente."
+        ],
+        "domande": [
+          "Riesci a stare davvero piano quando ti alleni con altri?",
+          "In che periodo della stagione sei, e le tue uscite lo rispettano?"
+        ],
+        "limiti": "La soglia stimata sul campo è approssimativa e le zone cambiano da un metodo all'altro. La preferenza per tanto lavoro facile è diffusa, ma una revisione con meta-analisi del 2024 (Oliveira e colleghi) ha trovato un vantaggio della distribuzione polarizzata rispetto ad altre per il consumo massimo di ossigeno, non per le altre misure di prestazione esaminate. Chi ha poche ore a settimana può aver bisogno di proporzioni diverse. Il volume pensato per atleti di montagna non va copiato da un amatore."
+      },
+      "fonti": [
+        {"titolo": "Uphill Athlete: How to Train for Trail Running", "url": "https://uphillathlete.com/trail-running/training-for-trail-running/"},
+        {"titolo": "TrainingPeaks: Training for the Uphill Athlete, capacity vs utilization", "url": "https://trainingpeaks.com/blog/training-for-the-uphill-athlete-capacity-vs-utilization-training"}
+      ]
+    }
+  ]
+}

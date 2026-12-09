@@ -1,0 +1,342 @@
+{
+ "area": "business",
+ "skill": "negoziazione",
+ "libri": [
+  {
+   "titolo": "Getting to Yes",
+   "autore": "Roger Fisher",
+   "anno": 1981,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Negoziare sugli interessi invece che sulle posizioni"
+  },
+  {
+   "titolo": "Never Split the Difference",
+   "autore": "Chris Voss",
+   "anno": 2016,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Tecniche da negoziatore di ostaggi: ascolto, etichette, domande calibrate"
+  },
+  {
+   "titolo": "Influence",
+   "autore": "Robert B. Cialdini",
+   "anno": 1984,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "I principi che spingono le persone a dire sì"
+  },
+  {
+   "titolo": "Getting Past No",
+   "autore": "William Ury",
+   "anno": 1991,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Trattare con chi rifiuta, attacca o fa ostruzione"
+  },
+  {
+   "titolo": "Difficult Conversations",
+   "autore": "Douglas Stone",
+   "anno": 1999,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Affrontare discussioni delicate separando fatti, emozioni e identità"
+  },
+  {
+   "titolo": "Crucial Conversations",
+   "autore": "Kerry Patterson",
+   "anno": 2002,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Dialogare bene quando la posta e le emozioni sono alte"
+  },
+  {
+   "titolo": "Bargaining for Advantage",
+   "autore": "G. Richard Shell",
+   "anno": 1999,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Preparare la trattativa conoscendo il proprio stile negoziale"
+  },
+  {
+   "titolo": "Negotiation Genius",
+   "autore": "Deepak Malhotra",
+   "anno": 2007,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Creare valore ed evitare errori cognitivi al tavolo"
+  },
+  {
+   "titolo": "Getting More",
+   "autore": "Stuart Diamond",
+   "anno": 2010,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Ottenere di più capendo la mente dell'altra parte"
+  },
+  {
+   "titolo": "Start with No",
+   "autore": "Jim Camp",
+   "anno": 2002,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Usare il no per trattare senza cedere per ansia"
+  },
+  {
+   "titolo": "Pre-Suasion",
+   "autore": "Robert B. Cialdini",
+   "anno": 2016,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Preparare l'attenzione prima ancora di fare la richiesta"
+  },
+  {
+   "titolo": "The Art and Science of Negotiation",
+   "autore": "Howard Raiffa",
+   "anno": 1982,
+   "livello": 3,
+   "famoso": true,
+   "cosa_impari": "Analizzare le trattative con gli strumenti della teoria delle decisioni"
+  },
+  {
+   "titolo": "The Strategy of Conflict",
+   "autore": "Thomas C. Schelling",
+   "anno": 1960,
+   "livello": 3,
+   "famoso": true,
+   "cosa_impari": "Minacce, impegni credibili e coordinamento nei conflitti"
+  },
+  {
+   "titolo": "Beyond Reason",
+   "autore": "Roger Fisher",
+   "anno": 2005,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Gestire le emozioni al tavolo rispondendo ai bisogni fondamentali"
+  },
+  {
+   "titolo": "The Power of a Positive No",
+   "autore": "William Ury",
+   "anno": 2007,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Dire di no proteggendo interessi e relazione"
+  },
+  {
+   "titolo": "You Can Negotiate Anything",
+   "autore": "Herb Cohen",
+   "anno": 1980,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Riconoscere il peso di potere, tempo e informazioni"
+  },
+  {
+   "titolo": "Ask for It",
+   "autore": "Linda Babcock",
+   "anno": 2008,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Chiedere stipendio e opportunità con una preparazione concreta"
+  },
+  {
+   "titolo": "Women Don't Ask",
+   "autore": "Linda Babcock",
+   "anno": 2003,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Perché molte donne chiedono meno e quanto costa"
+  },
+  {
+   "titolo": "Secrets of Power Negotiating",
+   "autore": "Roger Dawson",
+   "anno": 1987,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Mosse e contromosse tipiche della trattativa commerciale"
+  },
+  {
+   "titolo": "3-d Negotiation",
+   "autore": "David A. Lax",
+   "anno": 2006,
+   "livello": 3,
+   "famoso": true,
+   "cosa_impari": "Agire su tattiche, struttura dell'accordo e contesto"
+  },
+  {
+   "titolo": "Negotiating the Impossible",
+   "autore": "Deepak Malhotra",
+   "anno": 2016,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Sbloccare stalli senza avere soldi né forza"
+  },
+  {
+   "titolo": "The Manager as Negotiator",
+   "autore": "David A. Lax",
+   "anno": 1986,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Bilanciare creazione e spartizione del valore nel lavoro manageriale"
+  },
+  {
+   "titolo": "The Mind and Heart of the Negotiator",
+   "autore": "Leigh Thompson",
+   "anno": 1998,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "La ricerca psicologica sulla negoziazione organizzata in manuale"
+  },
+  {
+   "titolo": "A Behavioral Theory of Labor Negotiations",
+   "autore": "Richard E. Walton",
+   "anno": 1965,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Distinguere contrattazione distributiva e integrativa nelle relazioni di lavoro"
+  },
+  {
+   "titolo": "Negotiating Rationally",
+   "autore": "Max H. Bazerman",
+   "anno": 1992,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Riconoscere le distorsioni che peggiorano gli accordi"
+  },
+  {
+   "titolo": "Beyond Winning",
+   "autore": "Robert H. Mnookin",
+   "anno": 2000,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Negoziare accordi e controversie legali creando valore"
+  },
+  {
+   "titolo": "How Nations Negotiate",
+   "autore": "Fred Charles Iklé",
+   "anno": 1964,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Le logiche e le mosse della diplomazia tra Stati"
+  },
+  {
+   "titolo": "De la manière de négocier avec les souverains",
+   "autore": "François de Callières",
+   "anno": 1716,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Le qualità del buon negoziatore nella diplomazia classica"
+  },
+  {
+   "titolo": "Fights, Games, and Debates",
+   "autore": "Anatol Rapoport",
+   "anno": 1960,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Distinguere scontri, giochi strategici e dibattiti"
+  },
+  {
+   "titolo": "The Practical Negotiator",
+   "autore": "I. William Zartman",
+   "anno": 1982,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Passare dalla diagnosi alla formula e ai dettagli"
+  },
+  {
+   "titolo": "Everything Is Negotiable",
+   "autore": "Gavin Kennedy",
+   "anno": 1982,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Evitare le concessioni gratuite nelle trattative di ogni giorno"
+  },
+  {
+   "titolo": "Negotiating at Work",
+   "autore": "Deborah M. Kolb",
+   "anno": 2015,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Trasformare piccole richieste di lavoro in cambiamenti utili"
+  },
+  {
+   "titolo": "Friend and Foe",
+   "autore": "Adam Galinsky",
+   "anno": 2015,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Quando conviene cooperare e quando competere"
+  },
+  {
+   "titolo": "Good for You, Great for Me",
+   "autore": "Lawrence Susskind",
+   "anno": 2014,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Creare valore e poi ottenerne la parte maggiore"
+  },
+  {
+   "titolo": "Negotiating the Nonnegotiable",
+   "autore": "Daniel Shapiro",
+   "anno": 2016,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Risolvere conflitti carichi di identità ed emozioni"
+  },
+  {
+   "titolo": "The Art of Negotiation",
+   "autore": "Michael Wheeler",
+   "anno": 2013,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Improvvisare e adattare la strategia mentre la trattativa cambia"
+  },
+  {
+   "titolo": "Splitting the Pie",
+   "autore": "Barry Nalebuff",
+   "anno": 2022,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Dividere in modo equo il valore creato dall'accordo"
+  },
+  {
+   "titolo": "Negotiate Without Fear",
+   "autore": "Victoria Medvec",
+   "anno": 2021,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Preparare obiettivi e offerte multiple per trattare senza paura"
+  },
+  {
+   "titolo": "Ask for More",
+   "autore": "Alexandra Carter",
+   "anno": 2020,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Dieci domande per chiarire cosa vuoi tu e l'altro"
+  },
+  {
+   "titolo": "L'arte di ascoltare e mondi possibili",
+   "autore": "Marianella Sclavi",
+   "anno": 2000,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Ascolto attivo e gestione creativa dei conflitti"
+  },
+  {
+   "titolo": "La negoziazione",
+   "autore": "Rino Rumiati",
+   "anno": 2001,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "La psicologia della trattativa spiegata da studiosi italiani"
+  },
+  {
+   "titolo": "Méthode de négociation",
+   "autore": "Alain Pekar Lempereur",
+   "anno": 2004,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Un metodo francese per preparare e condurre trattative"
+  }
+ ]
+}

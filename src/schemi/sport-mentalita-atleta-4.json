@@ -1,0 +1,23 @@
+{"schemi": [{
+  "id": "sport-mentalita-atleta-4",
+  "mappa": {
+    "centro": "Ripassa il giusto",
+    "rami": [
+      {"nome": "Tre parti", "punti": ["Pensiero: una cosa per volta", "Gesti diventati automatici", "L'idea che hai di te"]},
+      {"nome": "Dopo l'errore", "punti": ["Ricava una sola correzione", "Torna sui gesti riusciti"]},
+      {"nome": "Immaginare", "punti": ["Scena completa, nell'ordine giusto", "Affianca il campo, non sostituisce"]},
+      {"nome": "In gara", "punti": ["Segui la tua sequenza", "Lascia stare il punteggio"]}
+    ]
+  },
+  "grafico": {
+    "tipo": "passi",
+    "titolo": "Dopo un errore",
+    "voci": [
+      {"etichetta": "Un respiro"},
+      {"etichetta": "Nomina la causa"},
+      {"etichetta": "Immagina il gesto riuscito"},
+      {"etichetta": "Ricomincia la tua sequenza"}
+    ],
+    "dal_testo": "Si concede un respiro per nominare la causa, rilascio anticipato, poi ripassa con gli occhi chiusi un rilascio ben fatto e ricomincia la sua sequenza dall'appoggio dei piedi."
+  }
+}]}

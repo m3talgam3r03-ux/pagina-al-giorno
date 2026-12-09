@@ -1,0 +1,56 @@
+{
+  "area": {
+    "id": "crescita",
+    "nome": "Crescita personale"
+  },
+  "skills": [
+    {
+      "id": "abitudini",
+      "nome": "Abitudini",
+      "descrizione": "Costruire comportamenti che partono senza doverti convincere ogni volta"
+    }
+  ],
+  "pagine": [
+    {
+      "id": "crescita-abitudini-2",
+      "skill": "abitudini",
+      "livello": 2,
+      "titolo": "Cambia l'attrito, non il carattere",
+      "libro": {
+        "titolo": "Good Habits, Bad Habits",
+        "autore": "Wendy Wood",
+        "anno": 2019
+      },
+      "paragrafi": [
+        "Wendy Wood studia le abitudini da decenni e parte da un dato scomodo: una larga fetta di quello che fai in un giorno, circa il 43 per cento secondo il libro, si ripete in modo quasi automatico. Su quella fetta le informazioni, i buoni propositi e la forza di volontà contano meno di quanto credi. Sapere che dovresti muoverti di più non sposta il gesto che compi senza pensarci appena entri in casa.",
+        "Un'abitudine si forma quando ripeti un'azione nello stesso contesto e ne ricavi qualcosa di piacevole. Dopo molte volte basta il contesto (un luogo, un orario, ciò che hai appena fatto) per richiamare l'azione. Non devi più decidere. È il motivo per cui puoi volere sinceramente una cosa e continuare a farne un'altra: l'intenzione è cambiata, i segnali intorno a te no. Per questo conviene lavorare su ciò che precede il gesto, prima ancora che sul gesto.",
+        "La leva più sottovalutata è l'attrito, cioè tutto quello che rende un'azione più lunga, lontana o faticosa. Un esempio classico: in un edificio rallentarono di 16 secondi la chiusura delle porte dell'ascensore, e più persone presero le scale. Nessuna campagna, nessuna predica. Lo stesso vale per te. Il telefono in un'altra stanza, l'app tolta dalla prima schermata, la frutta già lavata davanti in frigo: aggiungi passaggi a ciò che vuoi ridurre e toglili a ciò che vuoi ripetere.",
+        "Conta anche quando arriva la ricompensa. Per costruire l'automatismo serve un piacere che si senta mentre agisci o subito dopo, non un premio lontano. Se ascolti un podcast che ami solo mentre cammini, camminare diventa gradevole in sé. La promessa di stare meglio tra un anno è un buon motivo per cominciare, ma è un pessimo carburante per la ripetizione.",
+        "Questo cambia anche l'idea di autocontrollo. Le persone che sembrano molto disciplinate, osserva Wood, spesso non resistono di più: hanno organizzato la vita in modo da incontrare meno tentazioni e da fare le cose utili in automatico. Non puoi copiare il loro sforzo perché in buona parte non c'è. Puoi copiare la loro disposizione dei pezzi: stesso posto, stesso momento, strada libera per il gesto giusto e un piccolo ostacolo davanti a quello sbagliato. È un lavoro di progettazione che fai una volta e che poi continua ad aiutarti."
+      ],
+      "azione": "Scegli un'abitudine da ridurre e aggiungile oggi due passaggi fisici o digitali; scegline una da rafforzare e togline almeno uno.",
+      "approfondimento": {
+        "paragrafi": [
+          "C'è un momento in cui cambiare è più facile: quando il contesto cambia da solo. Un trasloco, un lavoro nuovo, un orario diverso spezzano i segnali che attivavano le vecchie abitudini, e per un po' torni a scegliere di proposito. Se hai in vista un cambiamento del genere, decidi prima quali gesti vuoi installare nella nuova situazione. Senza traslocare puoi creare una versione ridotta dello stesso effetto: sposta la scrivania, cambia tragitto, riorganizza il ripiano che apri la sera.",
+          "Esempio: ogni sera finisci sul divano con il telefono. Il contesto è divano, telefono in tasca, cena appena finita. Metti il caricatore in cucina, lascia un libro sul posto dove ti siedi e prepara una tisana che ti piace.",
+          "Esercizio di 7 giorni. Giorni 1-2: ogni volta che compare l'abitudine da cambiare, annota dove sei, che ora è, con chi e cosa hai fatto un minuto prima. Giorno 3: individua il segnale ricorrente e modifica l'ambiente. Giorni 4-6: ripeti l'alternativa nello stesso momento, con una ricompensa immediata. Giorno 7: conta quante volte la vecchia azione è partita rispetto ai primi due giorni."
+        ],
+        "domande": [
+          "Che cosa nel tuo ambiente rende facile proprio il gesto che vorresti smettere?",
+          "Quale ricompensa immediata potresti legare all'abitudine che ti pesa?"
+        ],
+        "limiti": "La quota di comportamenti abituali è una stima che dipende da come si definisce e si rileva l'abitudine, in parte con quello che le persone riferiscono di sé: prendila come ordine di grandezza. Non tutto l'attrito è sotto il tuo controllo, per esempio con turni, figli piccoli o case condivise. Fumo, alcol, gioco o abuso di sostanze non si risolvono spostando oggetti: in quei casi parlane con un medico."
+      },
+      "fonti": [
+        {
+          "titolo": "USC, pagina del libro Good Habits, Bad Habits",
+          "url": "https://dornsife.usc.edu/wendy-wood/good-habits-bad-habits/"
+        },
+        {
+          "titolo": "Wikipedia, Wendy Wood (psychologist)",
+          "url": "https://en.wikipedia.org/wiki/Wendy_Wood_(psychologist)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "area": {
+    "id": "business",
+    "nome": "Business e soldi"
+  },
+  "skills": [
+    {
+      "id": "finanza-personale",
+      "nome": "Finanza personale",
+      "descrizione": "Gestire, risparmiare e far crescere i propri soldi con metodo"
+    }
+  ],
+  "pagine": [
+    {
+      "id": "business-finanza-personale-5",
+      "skill": "finanza-personale",
+      "livello": 3,
+      "titolo": "Prima ciò che deve essere pagato, poi il resto",
+      "libro": {
+        "titolo": "Risk Less and Prosper",
+        "autore": "Zvi Bodie e Rachelle Taqqu",
+        "anno": 2011
+      },
+      "paragrafi": [
+        "Di solito si descrive il rischio come quanto oscilla il valore degli investimenti. Zvi Bodie e Rachelle Taqqu propongono una definizione più vicina alla vita: il rischio è la possibilità di non raggiungere i tuoi obiettivi, e le conseguenze di quel fallimento. Un investimento che oscilla molto ma serve per un desiderio facoltativo è meno pericoloso di uno più tranquillo da cui dipende la pensione.",
+        "Da qui discende un metodo in due passi. Prima distingui le spese essenziali, quelle che devi poter sostenere comunque, come casa, cibo, cure e bollette, da quelle discrezionali, come viaggi, regali e il lusso di lasciare qualcosa ai figli. Poi copri le prime con strumenti il più possibile sicuri, e lasci la parte rischiosa del patrimonio per le seconde. Se il mercato va male, perdi un sogno e non la tranquillità.",
+        "Per la parte sicura gli autori indicano soprattutto titoli di Stato indicizzati all'inflazione, che negli Stati Uniti sono i TIPS e gli I Bond, e rendite vitalizie che crescono con i prezzi. Il pericolo che vogliono evitare è doppio: perdere capitale e vedere il potere d'acquisto eroso lentamente. Una cifra fissa che oggi sembra sufficiente può non coprire più il carrello della spesa tra vent'anni.",
+        "Un'altra tesi controcorrente riguarda il tempo. Secondo Bodie, le azioni non diventano più sicure se le tengi a lungo: l'intervallo dei risultati possibili si allarga con l'orizzonte, come il cono di incertezza di un uragano. Con più anni hai più possibilità di recuperare un calo, ma anche più spazio per risultati lontani dalle attese.",
+        "Il tono del libro è prudente: meglio prendere il minor rischio necessario per raggiungere ciò che ti serve, perché evitare il disastro conta più che ottenere un grande successo. Non propone una formula magica. La composizione del portafoglio deve emergere dagli obiettivi di ciascuno, con un ordine chiaro tra ciò che è indispensabile e ciò che è un extra. Ricorda che la sicurezza ha un costo, perché rinunci a parte del possibile guadagno: la scelta sta nel decidere quanto sei disposto a pagarlo per dormire tranquillo."
+      ],
+      "azione": "Elenca le tue spese essenziali annuali e quelle facoltative, poi scrivi con quali risorse sono coperte le prime oggi.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il meccanismo. Mettere insieme tutto in un unico portafoglio nasconde una domanda importante: che cosa succede alle tue spese vitali se il portafoglio perde un terzo del valore? Separare i due gruppi trasforma un rischio vago in una regola: ciò che è essenziale deve avere una copertura che non dipenda dall'umore del mercato.",
+          "Esempio semplice, con numeri inventati. Spese essenziali: 1.500 al mese. Reddito sicuro già previsto, come una pensione: 900. Il vuoto da coprire con risorse sicure è 600 al mese. Quanto serve accantonare per quella somma dipende dai rendimenti disponibili e dalla durata, e ti conviene calcolarlo con un professionista indipendente. Il resto del patrimonio può accettare oscillazioni, perché serve a obiettivi che puoi rimandare.",
+          "Esercizio di 7 giorni. Giorno 1: elenca le spese essenziali mensili. Giorno 2: elenca le entrate sicure e durature. Giorno 3: calcola il vuoto. Giorno 4: classifica ogni tuo risparmio come sicuro o rischioso e scrivi a quale spesa serve. Giorno 5: segna le spese facoltative in ordine di importanza. Giorno 6: scrivi che cosa faresti se il valore della parte rischiosa scendesse di un terzo. Giorno 7: se i conti sono importanti, prenota un confronto con un consulente che non guadagni sui prodotti che propone. Rivedi la classificazione una volta all'anno o quando cambia la tua situazione."
+        ],
+        "domande": [
+          "Quale delle tue spese non potresti sospendere nemmeno in un anno difficile?",
+          "Se la parte rischiosa dimezzasse, la tua vita cambierebbe o solo i tuoi progetti?"
+        ],
+        "limiti": "Questa è una sintesi di un libro, non una consulenza: strumenti, tasse e norme cambiano da paese a paese e i titoli citati sono statunitensi. Chi ha recensito il libro lo ha trovato poco originale per chi già conosce questi temi, e ha notato che i clienti d'esempio finiscono con portafogli vicini a mix più tradizionali. Altri osservatori fanno notare che gli strumenti sicuri rendono poco e richiedono un patrimonio più grande, e che i titoli indicizzati hanno rischi propri, come la difficoltà di venderli. La tesi sulle azioni nel lungo periodo è discussa tra gli economisti."
+      },
+      "fonti": [
+        {
+          "titolo": "The White Coat Investor, recensione di Risk Less and Prosper",
+          "url": "https://www.whitecoatinvestor.com/risk-less-and-prosper-a-review/?print=pdf"
+        }
+      ]
+    }
+  ]
+}

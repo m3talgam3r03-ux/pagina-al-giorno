@@ -1,0 +1,43 @@
+{"schemi": [
+  {
+    "id": "crescita-abitudini-1",
+    "mappa": {"centro": "Parti in piccolo", "rami": [
+      {"nome": "Tre pezzi", "punti": ["La voglia", "Un gesto facile", "Un segnale"]},
+      {"nome": "Gesto minuscolo", "punti": ["Una flessione", "Una riga di diario"]},
+      {"nome": "Segnale", "punti": ["Dopo una cosa che fai già", "Un momento preciso"]},
+      {"nome": "Dopo", "punti": ["Festeggia subito", "Se salta, cambia la ricetta"]}
+    ]},
+    "grafico": {"tipo": "passi", "titolo": "La tua ricetta", "voci": [
+      {"etichetta": "Scegli il momento di aggancio"},
+      {"etichetta": "Fai un gesto minuscolo"},
+      {"etichetta": "Festeggia subito"}
+    ], "dal_testo": "scrivi aggancio, gesto minimo e festeggiamento"}
+  },
+  {
+    "id": "crescita-abitudini-2",
+    "mappa": {"centro": "Cambia l'attrito", "rami": [
+      {"nome": "Come nasce", "punti": ["Stesso gesto, stesso posto", "Ti dà qualcosa di piacevole"]},
+      {"nome": "Gesto da ridurre", "punti": ["Aggiungi passaggi", "Telefono in un'altra stanza"]},
+      {"nome": "Gesto da ripetere", "punti": ["Togli passaggi", "Frutta già lavata in frigo"]},
+      {"nome": "Premio", "punti": ["Subito, non tra un anno", "Podcast solo mentre cammini"]}
+    ]},
+    "grafico": {"tipo": "ciambella", "titolo": "Cosa fai in un giorno", "unita": "%", "voci": [
+      {"etichetta": "Quasi in automatico", "valore": 43},
+      {"etichetta": "Il resto", "valore": 57}
+    ], "dal_testo": "circa il 43 per cento secondo il libro, si ripete in modo quasi automatico"}
+  },
+  {
+    "id": "crescita-abitudini-3",
+    "mappa": {"centro": "Trova l'ostacolo", "rami": [
+      {"nome": "Dimentichi", "punti": ["Decidi giorno, ora e luogo", "Dillo a qualcuno"]},
+      {"nome": "Ti annoia", "punti": ["Unisci un piacere", "Quel piacere solo lì"]},
+      {"nome": "Cedi all'impulso", "punti": ["Metti un vincolo prima", "Soldi che perdi se salti"]},
+      {"nome": "Non ci credi", "punti": ["Dai un consiglio a un altro", "Copia chi ci è riuscito"]}
+    ]},
+    "grafico": {"tipo": "passi", "titolo": "Come sbloccare un obiettivo", "voci": [
+      {"etichetta": "Scegli un obiettivo fermo"},
+      {"etichetta": "Scrivi cosa lo blocca"},
+      {"etichetta": "Usa solo lo strumento adatto"}
+    ], "dal_testo": "Prendi un obiettivo fermo da settimane, scrivi in una frase quale ostacolo lo blocca (dimenticanza, noia, impulso o sfiducia) e applica solo lo strumento corrispondente."}
+  }
+]}

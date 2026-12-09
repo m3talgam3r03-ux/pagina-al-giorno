@@ -1,0 +1,185 @@
+{
+ "schemi": [
+  {
+   "id": "sport-forza-1",
+   "mappa": {
+    "centro": "Poco peso in più",
+    "rami": [
+     {
+      "nome": "Esercizi",
+      "punti": [
+       "Squat, panca, spinta, stacco",
+       "Circa tre volte a settimana"
+      ]
+     },
+     {
+      "nome": "Come salire",
+      "punti": [
+       "Parti leggero",
+       "Tecnica buona, poi aggiungi peso",
+       "Scrivi tutto su un quaderno"
+      ]
+     },
+     {
+      "nome": "Se ti blocchi",
+      "punti": [
+       "Controlla sonno, cibo, pause, tecnica",
+       "Scendi un poco e risali"
+      ]
+     },
+     {
+      "nome": "Attenzione",
+      "punti": [
+       "Cuore, pressione, ernie: prima medico",
+       "Dolori o gravidanza: prima medico",
+       "Stop: dolore acuto, petto, vertigini"
+      ]
+     }
+    ]
+   },
+   "grafico": {
+    "tipo": "passi",
+    "titolo": "Come far salire il peso",
+    "voci": [
+     {
+      "etichetta": "Parti leggero"
+     },
+     {
+      "etichetta": "Fai le serie con buona tecnica"
+     },
+     {
+      "etichetta": "La volta dopo aggiungi poco peso"
+     },
+     {
+      "etichetta": "Se ti blocchi, controlla il recupero"
+     },
+     {
+      "etichetta": "Scendi un poco e risali"
+     }
+    ],
+    "dal_testo": "Se completi le serie previste con una tecnica solida, la volta dopo aggiungi un piccolo carico"
+   }
+  },
+  {
+   "id": "sport-forza-2",
+   "mappa": {
+    "centro": "Conta le ripetizioni rimaste",
+    "rami": [
+     {
+      "nome": "Prima di tutto",
+      "punti": [
+       "Un programma che riesci a seguire",
+       "Poi quantità di lavoro e peso"
+      ]
+     },
+     {
+      "nome": "Fatica",
+      "punti": [
+       "Quante ripetizioni potevi ancora fare?",
+       "È una stima, non precisa"
+      ]
+     },
+     {
+      "nome": "Lavoro",
+      "punti": [
+       "Per la massa: 10-20 serie",
+       "Per muscolo, ogni settimana",
+       "Dividi le serie in più giorni"
+      ]
+     },
+     {
+      "nome": "Attenzione",
+      "punti": [
+       "Niente limite senza sicurezze o aiuto",
+       "Dolori o cuore: chiedi al medico"
+      ]
+     }
+    ]
+   },
+   "grafico": {
+    "tipo": "passi",
+    "titolo": "Prima le ripetizioni, poi il peso",
+    "voci": [
+     {
+      "etichetta": "Scegli da 6 a 8 ripetizioni"
+     },
+     {
+      "etichetta": "Tieni lo stesso peso"
+     },
+     {
+      "etichetta": "Arriva a 8 con margine"
+     },
+     {
+      "etichetta": "Aumenta il peso"
+     },
+     {
+      "etichetta": "Torna verso 6 e ricomincia"
+     }
+    ],
+    "dal_testo": "Tieni lo stesso carico finché nella prima serie arrivi a otto rispettando la riserva prevista. Solo allora aumenti il peso, torni verso sei e ricominci."
+   }
+  },
+  {
+   "id": "sport-forza-3",
+   "mappa": {
+    "centro": "Programma a blocchi",
+    "rami": [
+     {
+      "nome": "Parti dalla data",
+      "punti": [
+       "Scegli il giorno che conta",
+       "Pianifica andando all'indietro"
+      ]
+     },
+     {
+      "nome": "Blocchi",
+      "punti": [
+       "Ogni blocco ha una priorità",
+       "Controlla un solo risultato"
+      ]
+     },
+     {
+      "nome": "Imprevisti",
+      "punti": [
+       "Due sedute storte: alleggerisci",
+       "Settimana saltata: non accumulare",
+       "Il piano può cambiare"
+      ]
+     },
+     {
+      "nome": "Attenzione",
+      "punti": [
+       "Le prove a favore sono deboli",
+       "Massimali solo con sicurezze e aiuto",
+       "Solo se il medico non vieta"
+      ]
+     }
+    ]
+   },
+   "grafico": {
+    "tipo": "barre",
+    "titolo": "Esempio: 12 settimane per lo squat",
+    "unita": "settimane",
+    "voci": [
+     {
+      "etichetta": "Tante serie",
+      "valore": 4
+     },
+     {
+      "etichetta": "Forza",
+      "valore": 4
+     },
+     {
+      "etichetta": "Quasi gara",
+      "valore": 3
+     },
+     {
+      "etichetta": "Scarico",
+      "valore": 1
+     }
+    ],
+    "dal_testo": "quattro settimane di volume (serie da otto, carichi moderati), quattro di forza (serie da cinque, carichi più alti), tre di specificità (da tre a una ripetizione), una di scarico con pochissime serie"
+   }
+  }
+ ]
+}

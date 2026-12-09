@@ -1,0 +1,17 @@
+{"schemi": [
+  {
+    "id": "crescita-gestione-emozioni-5",
+    "mappa": {"centro": "Agire per i valori", "rami": [
+      {"nome": "La trappola", "punti": ["Voler stare sempre bene", "Lottare è un altro problema"]},
+      {"nome": "Pensieri e corpo", "punti": ["Vedi il pensiero come storia", "Fai spazio alla sensazione"]},
+      {"nome": "Presente", "punti": ["Usa i cinque sensi", "Solo ora puoi agire"]},
+      {"nome": "Valori", "punti": ["Non si completano mai", "Diventano piccole azioni"]}
+    ]},
+    "grafico": {"tipo": "passi", "titolo": "Fare spazio alla sensazione", "voci": [
+      {"etichetta": "Trova la sensazione più scomoda"},
+      {"etichetta": "Osserva forma e dimensioni"},
+      {"etichetta": "Respira verso quel punto"},
+      {"etichetta": "Lasciala restare"}
+    ], "dal_testo": "Individua la sensazione più scomoda e osserva dimensioni, forma, profondità."}
+  }
+]}

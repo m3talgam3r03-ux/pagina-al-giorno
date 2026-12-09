@@ -1,0 +1,38 @@
+{
+  "area": {"id": "salute", "nome": "Salute"},
+  "skills": [{"id": "sonno", "nome": "Sonno", "descrizione": "Dormire abbastanza, a orari sensati, e sapere quando farsi aiutare."}],
+  "pagine": [
+    {
+      "id": "salute-sonno-2",
+      "skill": "sonno",
+      "livello": 2,
+      "titolo": "Trova il tuo cronotipo e riduci il jet lag sociale",
+      "libro": {"titolo": "Internal Time", "autore": "Till Roenneberg", "anno": 2012},
+      "paragrafi": [
+        "Till Roenneberg, cronobiologo, sposta la domanda: non solo quante ore dormi, ma quando il tuo corpo vorrebbe dormirle. Ognuno ha un orologio interno che si regola in modo diverso. Qualcuno è pronto a letto alle 22, qualcuno alle 2. In mezzo c'è la maggior parte delle persone. Questa posizione si chiama cronotipo e dipende molto dalla biologia: non è una misura di disciplina.",
+        "Puoi stimarlo con un calcolo. Prendi i giorni liberi, senza sveglia. Segna quando ti addormenti e quando ti svegli, poi trova il punto a metà. Se dormi da mezzanotte e mezza alle 8.30, il tuo centro del sonno è alle 4.30. Più è tardi, più sei un tipo serale.",
+        "Ora fai lo stesso con i giorni di lavoro. Se ti addormenti alle 23.30 e ti alzi alle 6.30, il centro è alle 3. La differenza, un'ora e mezza, è ciò che Roenneberg chiama jet lag sociale: ogni lunedì è come se cambiassi fuso, e ogni venerdì torni indietro. A differenza di un viaggio, però, non finisce mai.",
+        "La leva principale è la luce. È il segnale che rimette l'orologio ogni giorno. La luce del mattino tende ad anticiparlo, quella intensa la sera a ritardarlo. Dentro casa o in ufficio la luce è molto più debole che all'aperto, anche in una giornata coperta: per questo chi vive sempre al chiuso riceve un segnale fiacco e tende a scivolare più tardi.",
+        "In pratica: esci al mattino, anche venti minuti a piedi per andare al lavoro; fai le pause vicino a una finestra o fuori; la sera abbassa le luci e riduci gli schermi luminosi. Tieni gli orari del weekend vicini a quelli feriali: dormire due o tre ore in più la domenica mattina ti consola, ma sposta in avanti l'orologio e rende duro il lunedì.",
+        "Se invece sei molto serale e hai margine di scelta, usalo: metti il lavoro che richiede testa nelle ore in cui sei davvero sveglio e lascia le attività meccaniche al resto. E smetti di giudicare gli altri dall'ora in cui si alzano. Negli adolescenti l'orologio si sposta più tardi per natura. Se non riesci proprio a dormire a orari compatibili con la tua vita, nonostante luce e regolarità, parlane con un medico o un centro del sonno."
+      ],
+      "azione": "Calcola oggi il tuo jet lag sociale: centro del sonno nell'ultima notte libera meno centro del sonno in una notte di lavoro.",
+      "approfondimento": {
+        "paragrafi": [
+          "Un dettaglio che migliora la stima: se in settimana accumuli debito, nel giorno libero dormi più a lungo e il centro si sposta in avanti per quel motivo, non per il cronotipo. Roenneberg e colleghi propongono una correzione: togli dal centro del giorno libero metà delle ore dormite in più rispetto alla media. Per le notti di lavoro conta quando ti addormenti davvero, non quando entri nel letto.",
+          "Esempio. Luca ha il centro alle 5 nel weekend e alle 3 in settimana: due ore di scarto. Non può cambiare turno. Per tre settimane fa colazione sul balcone, va al lavoro a piedi per l'ultimo tratto, dopo le 22 usa solo una lampada bassa e il sabato si alza al massimo un'ora più tardi del solito. Poi rifà il calcolo.",
+          "Esercizio di 7 giorni. Giorni 1 e 2: annota addormentamento e risveglio. Giorni 3, 4 e 5: almeno 20 minuti all'aperto entro le due ore dopo la sveglia. Giorni 3-7: luci basse nell'ultima ora. Giorni 6 e 7: sveglia non più di un'ora dopo quella feriale. Alla fine confronta i due centri del sonno e la fatica del lunedì."
+        ],
+        "domande": [
+          "Quale orario della tua giornata dipende da un'abitudine e non da un obbligo reale?",
+          "Quanta luce naturale ricevi in un giorno lavorativo normale?"
+        ],
+        "limiti": "In una revisione autocritica del 2019 gli autori ammettono che il jet lag sociale può essere troppo semplice, che è difficile separare il disallineamento dell'orologio dalla pura mancanza di sonno e che molti studi sono trasversali: i legami con la salute restano incoerenti. Il calcolo presuppone giorni di lavoro e liberi ben distinti, quindi vale poco per chi fa turni. Non è un test clinico."
+      },
+      "fonti": [
+        {"titolo": "Roenneberg e altri, Chronotype and Social Jetlag: A (Self-) Critical Review", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6784249/"},
+        {"titolo": "The Marginalian: Internal Time", "url": "https://www.themarginalian.org/2012/05/11/internal-time-till-roenneber/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "area": {"id": "salute", "nome": "Salute"},
+  "skills": [{"id": "stress", "nome": "Stress", "descrizione": "Capire la risposta allo stress e abbassarne il peso quando dura."}],
+  "pagine": [
+    {
+      "id": "salute-stress-3",
+      "skill": "stress",
+      "livello": 3,
+      "titolo": "Usare l'attivazione: leggere lo stress come sfida",
+      "libro": {"titolo": "The Upside of Stress", "autore": "Kelly McGonigal", "anno": 2015},
+      "paragrafi": [
+        "Kelly McGonigal, psicologa di Stanford, aggiunge un passaggio a ciò che di solito si dice sullo stress: ridurlo non è sempre possibile né desiderabile, perché spesso arriva insieme alle cose a cui tieni. Un figlio, un lavoro che conta, un esame, una persona malata da assistere portano pressione e significato nello stesso pacco. La sua proposta è cambiare il rapporto con quell'attivazione quando non è un pericolo ma una richiesta di impegno.",
+        "Il libro distingue risposte diverse. Nella risposta di minaccia ti chiudi e pensi soprattutto a proteggerti. In quella di sfida senti il cuore accelerare, ma l'energia va verso il compito: concentrazione, presa di decisione, apprendimento. C'è poi la risposta che spinge a cercare e dare sostegno: occuparsi di qualcuno o chiedere aiuto cambia il modo in cui attraversi un periodo duro. Nessuna delle tre è un interruttore che scegli a piacere: puoi però preparare le condizioni che favoriscono le ultime due.",
+        "Per passare dalla minaccia alla sfida conta il bilancio che fai tra richieste e risorse. Prima di un momento difficile scrivi tre cose. Le risorse: che preparazione hai, quale situazione simile hai già superato, chi può aiutarti. Il valore: perché questa cosa ti importa. Il segnale: il battito, il fiato e le mani calde sono il corpo che si prepara, non la prova che stai per fallire. Poi dillo in modo credibile: sono attivato e mi serve per questo passaggio.",
+        "Non forzare l'ottimismo. Una situazione può essere ingiusta o faticosa, e riconoscerlo fa parte del lavoro. La domanda utile non è se lo stress ti faccia bene, ma che cosa puoi farne adesso. A volte la risposta è prepararti, a volte chiedere una mano, a volte dire di no.",
+        "La competenza avanzata è distinguere. Una prova con un inizio e una fine si presta a questa lettura. Mesi di sovraccarico senza recupero, maltrattamenti o lutti non vanno riformulati come occasioni: richiedono cambiamenti, protezione e sostegno. Se hai attacchi di panico, insonnia persistente, uso crescente di alcol o farmaci, o non riesci più a svolgere le attività normali, rivolgiti al medico o a uno psicologo. Un cambio di prospettiva può accompagnare una cura, non sostituirla."
+      ],
+      "azione": "Prima del prossimo momento teso, scrivi in tre righe risorse, motivo per cui ti importa e primo passo concreto.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il meccanismo ipotizzato è la valutazione: la stessa attivazione viene interpretata in modi diversi, e l'interpretazione orienta attenzione e comportamento. Se leggi il battito come un allarme, controlli te stesso invece di guardare il compito. Se lo leggi come carburante, torni su ciò che devi fare.",
+          "Esempio. Devi presentare un progetto. Invece di ripeterti di stare calmo, rivedi i primi due minuti, elenca due domande probabili, ricorda una riunione andata bene e chiedi a un collega di sostenerti sul punto tecnico. Prima di entrare nomina l'agitazione come energia disponibile. Dopo, qualunque sia l'esito, segna che cosa ha funzionato e che cosa prepareresti meglio: è così che la prossima volta avrai una risorsa in più da mettere sul piatto, concreta e verificata da te.",
+          "Esercizio di 7 giorni. Ogni giorno scegli un momento di tensione moderata. Giorni 1 e 2: annota segnali del corpo e primo pensiero. Giorni 3 e 4: aggiungi risorse e valore. Giorno 5: chiedi un aiuto preciso. Giorno 6: offri un aiuto piccolo a qualcuno e osserva come cambia il tuo stato. Giorno 7: dividi i tuoi stressori in tre colonne: sfide da affrontare, carichi da ridurre, situazioni per cui serve supporto."
+        ],
+        "domande": [
+          "Quale stress della tua vita è legato a qualcosa che sceglieresti di nuovo?",
+          "Dove stai chiamando sfida un carico che andrebbe semplicemente ridotto?"
+        ],
+        "limiti": "Il libro è stato criticato per eccesso di sicurezza. Lo studio del 2012 da cui prende le mosse, secondo cui chi crede che lo stress faccia male muore di più se è molto stressato, è correlazionale: può essere la cattiva salute a creare quella convinzione. Un recensore di Scientific American contesta anche la generalizzazione dei risultati. La rilettura aiuta alcune persone, non tutte, e non annulla i danni dello stress cronico. Le spiegazioni ormonali sono semplificate."
+      },
+      "fonti": [
+        {"titolo": "Scientific American Mind: recensione di The Upside of Stress", "url": "https://www.scientificamerican.com/article/mind-reviews-the-upside-of-stress/"},
+        {"titolo": "Shortform: The Upside of Stress, panoramica", "url": "https://www.shortform.com/blog/the-upside-of-stress-by-kelly-mcgonigal/"}
+      ]
+    }
+  ]
+}

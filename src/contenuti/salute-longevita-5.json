@@ -1,0 +1,38 @@
+{
+  "area": {"id": "salute", "nome": "Salute"},
+  "skills": [{"id": "longevita", "nome": "Longevità", "descrizione": "Abitudini e controlli che contano per vivere a lungo in buone condizioni."}],
+  "pagine": [
+    {
+      "id": "salute-longevita-5",
+      "skill": "longevita",
+      "livello": 3,
+      "titolo": "Perché invecchiamo e perché nessuna pillola è ancora la risposta",
+      "libro": {"titolo": "Why We Die", "autore": "Venki Ramakrishnan", "anno": 2024},
+      "paragrafi": [
+        "Venki Ramakrishnan, biologo premio Nobel per la chimica, ha scritto un libro sull'invecchiamento che non vende promesse. Racconta cosa sappiamo, cosa no, e smonta una parte dell'entusiasmo che circonda l'industria della longevità. La sua tesi di fondo è che invecchiare non sia una malattia con una causa unica, ma il risultato di molti processi che si sommano.",
+        "Parte dall'evoluzione. La selezione naturale premia chi riesce a trasmettere i geni, e dà poco peso a ciò che accade tardi nella vita. Per questo il declino dopo la riproduzione viene contrastato poco. In più, molti meccanismi che ci mantengono vivi da giovani sono gli stessi che, con gli anni, contribuiscono a logorarci.",
+        "Poi il danno nelle cellule. Il DNA subisce alterazioni e la capacità di ripararle cala. Alcune proteine funzionano male, e questo viene collegato a malattie come la demenza. I telomeri, i cappucci protettivi dei cromosomi, si accorciano a ogni divisione. I mitocondri, che producono energia, accumulano difetti. Alcune cellule danneggiate smettono di dividersi ma non muoiono, e rilasciano sostanze che alimentano infiammazione.",
+        "Le strategie in studio puntano proprio qui, e il libro le guarda con prudenza. Ridurre molto le calorie rallenta l'invecchiamento in diverse specie, ma Ramakrishnan nota che vivere con il minimo indispensabile non è un obiettivo pratico. Un farmaco come la rapamicina imita in parte quell'effetto, ma finora non è stato dimostrato in studi sull'uomo come terapia anti-invecchiamento, e interventi sui telomeri o sulle cellule staminali portano rischi di tumori.",
+        "Intanto l'industria corre: più di 700 aziende hanno investito miliardi nella ricerca sull'invecchiamento, mentre i progressi concreti nel fermarlo restano scarsi. La durata massima della vita umana è rimasta intorno ai 120 anni, e quello che è cresciuto è soprattutto quante persone arrivano a vecchiaia.",
+        "Per te questo significa tenere i piedi per terra. Le misure che il libro indica come le migliori sono antiche: mangiare bene, muoversi, dormire, avere una vita sociale. Diffida di integratori, plasma di giovani o cure costose che promettono di fermare il tempo. Prima di farmaci sperimentali o test del tipo età biologica, parlane con il tuo medico."
+      ],
+      "azione": "Scegli uno solo dei quattro pilastri, cibo, movimento, sonno o relazioni, e fissa oggi un'azione verificabile per i prossimi sette giorni.",
+      "approfondimento": {
+        "paragrafi": [
+          "Un trucco per leggere le notizie sulla longevità è chiedersi in quale specie e in quale fase è stato provato. Un effetto in topi o cellule in provetta è un'ipotesi, non una cura. Tra i risultati più discussi ci sono esperimenti in cui sangue di animali giovani giova a quelli vecchi: quali fattori contino non è chiaro, e vendere trattamenti simili a persone è un'altra faccenda.",
+          "Esempio. Roberto vede un annuncio di una clinica che promette di rallentare l'età biologica con infusioni. Prima di prenotare chiede quali studi sull'uomo esistano, con quanti partecipanti, per quanto tempo e con quali effetti collaterali. Poi ne parla con il medico e intanto sistema ciò che dipende da lui: sonno regolare e camminata quotidiana.",
+          "Esercizio di 7 giorni. Giorno 1: scegli il pilastro. Giorni 2-6: una azione al giorno, per esempio una cena senza schermi, venti minuti a piedi, un caffè con un amico. Giorno 7: annota cosa è stato semplice, cosa no e cosa cambierai. Se compri qualcosa che promette di allungare la vita, scrivi prima la prova che hai trovato."
+        ],
+        "domande": [
+          "Quale promessa di longevità ti ha attirato di recente e che prova aveva?",
+          "Quale dei quattro pilastri è oggi il più fragile per motivi che non dipendono dalla tua volontà?"
+        ],
+        "limiti": "Il libro è una sintesi per il grande pubblico e un recensore nota che a tratti si perde nei dettagli cellulari, mentre un altro avrebbe voluto più evoluzione. Le teorie sulle cause dell'invecchiamento sono ancora in discussione e nessun farmaco anti-età ha dimostrato efficacia negli studi clinici. Lo stile di vita sano non garantisce nulla e per molti è più difficile da seguire per reddito o lavoro: Ramakrishnan stesso avverte che nuove cure potrebbero allargare le disuguaglianze nella durata della vita."
+      },
+      "fonti": [
+        {"titolo": "Undark: recensione di Why We Die", "url": "https://undark.org/2024/04/19/book-review-why-we-die/"},
+        {"titolo": "University of Chicago: Why we die and how we can live longer, con Venki Ramakrishnan", "url": "https://news.uchicago.edu/why-we-die-and-how-we-can-live-longer-nobel-laureate-venki-ramakrishnan-ep-134"}
+      ]
+    }
+  ]
+}

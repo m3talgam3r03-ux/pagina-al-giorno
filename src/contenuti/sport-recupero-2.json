@@ -1,0 +1,37 @@
+{
+  "area": {"id": "sport", "nome": "Sport"},
+  "skills": [{"id": "recupero", "nome": "Recupero", "descrizione": "Riposare in modo che l'allenamento diventi adattamento."}],
+  "pagine": [
+    {
+      "id": "sport-recupero-2",
+      "skill": "recupero",
+      "livello": 2,
+      "titolo": "Alterna carico e scarico di proposito",
+      "libro": {"titolo": "Peak Performance", "autore": "Brad Stulberg e Steve Magness", "anno": 2017},
+      "paragrafi": [
+        "Chi si impegna molto commette spesso un errore preciso: considera il riposo ciò che resta quando non c'è altro da fare. Stulberg e Magness lo trattano invece come metà del lavoro. La loro formula è che la crescita nasce da stress più riposo. Uno stimolo senza recupero porta a logorarsi; il recupero senza uno stimolo adeguato non fa migliorare. Gli autori la applicano allo sport e anche al lavoro creativo e intellettuale.",
+        "La prima conseguenza riguarda lo stimolo. Deve stare appena oltre ciò che ti viene comodo: se è troppo facile non chiede adattamento, se è troppo grande perdi tecnica e concentrazione. E va affrontato con attenzione piena, in blocchi limitati, anziché trascinarlo per ore con la testa altrove. Per il lavoro mentale suggeriscono periodi nell'ordine dell'ora, per esempio circa cinquanta minuti seguiti da una pausa.",
+        "La seconda riguarda il recupero, che puoi rendere attivo e programmato. Dormire è la parte principale. Durante la giornata aiutano una breve camminata, qualche minuto di meditazione o respiro tranquillo, un momento senza richieste. Non occorre riempire la pausa con un altro compito, né con una raffica di notifiche che tiene la mente in tensione.",
+        "Tradotto nello sport, il principio si applica a tre scale. Dentro la seduta decidi quanto dura il recupero tra le serie, in base allo scopo. Nella settimana separi i giorni duri con giorni leggeri, invece di fare ogni giorno un allenamento medio. Nei mesi inserisci settimane di scarico, con meno volume, e un periodo più tranquillo dopo un obiettivo importante. Ogni scala ha un criterio: torni a eseguire bene il lavoro successivo?",
+        "Gli autori danno valore anche alle routine prima della prestazione e a uno scopo che vada oltre il risultato personale, perché aiutano a tenere l'impegno nel tempo. Ma la mossa più utile da cui partire è scrivere il riposo sul calendario con la stessa precisione delle sedute. Un giorno di scarico non pianificato viene facilmente riempito, soprattutto quando ti senti bene e hai voglia di fare. Proprio allora conviene rispettare il piano. E se il lavoro o la famiglia aggiungono stress, il totale conta: nelle settimane pesanti fuori dalla palestra puoi ridurre il carico dentro senza considerarlo un cedimento."
+      ],
+      "azione": "Apri il calendario di questa settimana e segna con nome e orario un giorno leggero e una pausa di dieci minuti senza telefono dopo l'impegno più duro.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il motivo per cui conviene polarizzare i giorni è che una fatica moderata ma continua lascia poco spazio sia agli stimoli forti sia alla ripresa. Giorni chiaramente diversi permettono di spingere quando serve e di abbassare davvero quando è il momento.",
+          "Esempio. Prima: cinque allenamenti medi, sempre con la stessa stanchezza. Dopo: martedì e venerdì impegnativi, lunedì e giovedì tecnica leggera, domenica un'uscita tranquilla, mercoledì e sabato liberi. Ogni quarta settimana, circa, togli una parte delle serie se la fatica si è accumulata: la frequenza va adattata alla persona.",
+          "Esercizio di 7 giorni: classifica in anticipo ogni giornata come dura, leggera o riposo. La sera scrivi com'è andata davvero e quanto è stato lo stress fuori dallo sport, da 1 a 10. Conta i giorni leggeri diventati duri per entusiasmo o per compagnia. Per la settimana successiva prepara una frase con cui rifiutare quella deviazione e una versione ridotta della seduta per le giornate difficili. Decidi in anticipo anche il segnale che attiva la versione ridotta, per esempio una notte molto corta insieme a una giornata di lavoro pesante: scegliere prima evita di trattare con te stesso quando sei già in tuta."
+        ],
+        "domande": [
+          "Quale tuo giorno leggero non è mai davvero leggero?",
+          "Che cosa fai nelle pause: recuperi o aggiungi altro carico?"
+        ],
+        "limiti": "La formula è un'immagine efficace, non una legge misurabile: non dice quanto stress né quanto riposo. Si appoggia a un'idea semplice di stress e adattamento che alcuni studiosi, come Kiely a proposito della periodizzazione, considerano superata perché la risposta dipende anche da contesto e psicologia. Molti esempi vengono da persone di grande successo, scelte a posteriori, e la durata dei blocchi non vale per tutti. Se il riposo non ripristina energia e prestazioni dopo settimane, consulta un medico."
+      },
+      "fonti": [
+        {"titolo": "Shortform: Peak Performance, idee principali", "url": "https://www.shortform.com/blog/peak-performance-book/"},
+        {"titolo": "Kiely, Periodization Theory: Confronting an Inconvenient Truth", "url": "https://pure.ul.ie/en/publications/periodization-theory-confronting-an-inconvenient-truth/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+/* Ripasso e pratica in Oggi. */
+.pg-ripasso, .pg-pratica { max-width: 40rem; margin-left: auto; margin-right: auto; }
+.pg-blocco p.pg-ripasso-cue { font-family: var(--serif); font-size: 1.2rem; font-weight: 700; line-height: 1.3; margin: 8px 0; color: var(--chiaro); }
+.pg-blocco p.pg-ripasso-idea { color: var(--chiaro); font-size: max(19px, 1.1rem); line-height: 1.6; margin: 8px 0 14px; }
+.pg-ripasso .pg-segmenti, .pg-pratica .pg-segmenti { margin-bottom: 10px; }
+html[data-facile="si"] .pg-blocco p.pg-ripasso-idea { letter-spacing: .04em; word-spacing: .14em; line-height: 1.7; }
+label[for="pg-ora"] { display: flex; align-items: center; gap: 14px; font-weight: 600; margin: 10px 0 14px; }
+#pg-ora { font: inherit; font-size: 1.15rem; min-height: 46px; padding: 6px 12px; border-radius: 12px; border: 1.5px solid var(--linea); background: var(--fondo-2); color: var(--chiaro); }

@@ -1,0 +1,38 @@
+{
+  "area": {"id": "sport", "nome": "Sport"},
+  "skills": [{"id": "forza", "nome": "Forza", "descrizione": "Diventare più forte con metodo e progressione."}],
+  "pagine": [
+    {
+      "id": "sport-forza-5",
+      "skill": "forza",
+      "livello": 3,
+      "titolo": "Tre modi di produrre forza, e il conto della fatica",
+      "libro": {"titolo": "Science and Practice of Strength Training", "autore": "Vladimir M. Zatsiorsky", "anno": 1995},
+      "paragrafi": [
+        "Zatsiorsky, studioso di biomeccanica che ha lavorato a lungo con la preparazione olimpica sovietica, invita a smettere di chiedersi quale sia la scheda migliore. Le edizioni successive, scritte con altri autori, insistono sul punto: nessun programma funziona per tutti e in ogni momento. Conviene capire che cosa chiede ciascuno stimolo, e quando.",
+        "La parte più nota riguarda tre modi di portare il muscolo a esprimere molta tensione. Nello sforzo massimale sollevi un carico vicino al tuo limite: il bilanciere si muove piano e ti alleni soprattutto a coordinare e reclutare le fibre. Nello sforzo ripetuto usi un carico non massimale per molte ripetizioni, fino a una fatica marcata: le ultime sono dure, e il metodo si presta a costruire massa. Nello sforzo dinamico muovi un carico non massimale alla massima velocità possibile: serve a produrre forza in fretta, più che ad alzare il tetto.",
+        "La seconda idea è il modello a due fattori. Ogni seduta lascia insieme due effetti: un guadagno di capacità, modesto ma duraturo, e una fatica, più grande ma breve. Quello che riesci a fare oggi, che il libro chiama preparazione, è la differenza tra i due. Per questo puoi essere migliorato e non vederlo ancora: la fatica copre il guadagno. Alleggerendo prima di un appuntamento, la fatica cala più in fretta di quanto cali la forma.",
+        "La terza è l'assuefazione: se ripeti a lungo lo stesso stimolo, la risposta diminuisce. La soluzione non è cambiare tutto a ogni seduta, altrimenti non sai più che cosa stai misurando. Puoi tenere stabili le alzate che vuoi migliorare e far ruotare con criterio carichi, volumi o varianti.",
+        "Messe insieme, queste idee danno una domanda per ogni esercizio: stai allenando il picco, la quantità di muscolo o la velocità? E una per ogni settimana: quanta fatica stai portando con te? Non servono formule per rispondere. Servono un diario, qualche serie di riferimento ripetuta nelle stesse condizioni e la pazienza di leggere le tendenze invece dei singoli giorni."
+      ],
+      "azione": "Prendi l'ultima scheda e scrivi accanto a ogni esercizio una lettera: M per carico quasi massimale, R per molte ripetizioni, D per velocità. Guarda quale manca.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il meccanismo del secondo modello spiega un fatto comune: dopo un periodo duro ti senti più debole, riposi qualche giorno e superi il tuo riferimento. Non sei diventato forte durante il riposo dal nulla: hai tolto ciò che nascondeva il lavoro già fatto. Il contrario vale per soste lunghe, in cui anche la forma comincia a scendere.",
+          "Esempio. Chi gioca a pallavolo e allena le gambe può tenere lo squat come esercizio stabile, dedicare un giorno a carichi alti con poche ripetizioni e un altro a salti o alzate rapide con carichi moderati. Il lavoro a molte ripetizioni resta per i muscoli di supporto, lontano dalla partita.",
+          "Esercizio di 7 giorni: scegli una prova di riferimento semplice e sicura, per esempio tre salti da fermo. Ripetila a inizio seduta, nelle stesse condizioni, e annota il risultato insieme al sonno. Segna accanto che tipo di sforzo hai fatto il giorno prima. Alla fine cerca quale stimolo ti lascia la fatica più lunga e spostalo più lontano dall'impegno che conta. I carichi quasi massimali richiedono tecnica solida e assistenza: se sei agli inizi, non improvvisarli."
+        ],
+        "domande": [
+          "Quale dei tre tipi di sforzo eviti, e per quale motivo?",
+          "Quando è stata l'ultima volta che hai valutato la tua forza da riposato?"
+        ],
+        "limiti": "Il modello a due fattori è una semplificazione. I modelli matematici di forma e fatica derivati da Banister, studiati per esempio sui nuotatori da Hellard e colleghi, hanno parametri imprecisi e difficili da interpretare: non permettono di calcolare con sicurezza il giorno del picco. La divisione in tre sforzi ha confini sfumati, e parte dell'impianto nasce dall'esperienza con atleti d'élite. Qui è riassunto da fonti secondarie: non sostituisce la lettura del libro né un tecnico che ti osservi. Con patologie cardiovascolari o dolori, serve il parere del medico."
+      },
+      "fonti": [
+        {"titolo": "Westside Barbell: Science and Practice of Strength Training", "url": "https://www.westside-barbell.com/a/blog/science-and-practice-of-strength-training"},
+        {"titolo": "CLU Center for Performance Excellence: Two-Factor Theory", "url": "https://clucpe.tumblr.com/post/31534010362/two-factor-theory-fitness-fatigue-theory/amp"},
+        {"titolo": "Hellard et al., Assessing the limitations of the Banister model", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1974899/"}
+      ]
+    }
+  ]
+}

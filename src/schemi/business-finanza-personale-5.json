@@ -1,0 +1,24 @@
+{"schemi": [{
+  "id": "business-finanza-personale-5",
+  "mappa": {
+    "centro": "Rischio e obiettivi",
+    "rami": [
+      {"nome": "Definizione", "punti": ["Rischio è mancare l'obiettivo", "Non solo oscillazioni"]},
+      {"nome": "Due gruppi", "punti": ["Spese essenziali", "Spese facoltative"]},
+      {"nome": "Parte sicura", "punti": ["Titoli indicizzati all'inflazione", "Rendite che seguono i prezzi"]},
+      {"nome": "Tempo", "punti": ["Le azioni non diventano sicure", "Risultati più larghi nel tempo"]}
+    ]
+  },
+  "grafico": {
+    "tipo": "passi",
+    "titolo": "Come ordinare le priorità",
+    "voci": [
+      {"etichetta": "Elenca spese essenziali"},
+      {"etichetta": "Elenca entrate sicure"},
+      {"etichetta": "Calcola il vuoto"},
+      {"etichetta": "Classifica i risparmi"},
+      {"etichetta": "Ordina le spese facoltative"}
+    ],
+    "dal_testo": "Giorno 1: elenca le spese essenziali mensili. Giorno 2: elenca le entrate sicure e durature. Giorno 3: calcola il vuoto. Giorno 4: classifica ogni tuo risparmio come sicuro o rischioso e scrivi a quale spesa serve. Giorno 5: segna le spese facoltative in ordine di importanza."
+  }
+}]}

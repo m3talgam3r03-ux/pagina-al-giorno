@@ -1,0 +1,48 @@
+{"schemi": [
+ {
+  "id": "salute-stress-1",
+  "mappa": {"centro": "Stress che resta", "rami": [
+   {"nome": "Problema", "punti": ["Utile se dura poco", "Dannoso se non finisce mai"]},
+   {"nome": "Sfogo e sostegno", "punti": ["Muoviti, fai sport o suona", "Stai con qualcuno"]},
+   {"nome": "Sapere e agire", "punti": ["Chiedi quando succederà", "Fai ciò che dipende da te"]},
+   {"nome": "Medico", "punti": ["Se i disturbi durano settimane", "Dolore al petto, fiato corto: urgenza", "Pensieri di farti male: aiuto subito"]}
+  ]},
+  "grafico": {"tipo": "passi", "titolo": "Nella zebra lo stress finisce", "voci": [
+   {"etichetta": "Arriva il leone"},
+   {"etichetta": "Il corpo si attiva"},
+   {"etichetta": "La zebra si salva"},
+   {"etichetta": "Il corpo rientra"}
+  ], "dal_testo": "In pochi secondi il corpo libera energia, accelera il cuore e rimanda ciò che può aspettare: digestione, riparazione, riproduzione. Se la zebra si salva, il sistema rientra."}
+ },
+ {
+  "id": "salute-stress-2",
+  "mappa": {"centro": "Nota, poi rispondi", "rami": [
+   {"nome": "Idea", "punti": ["Fai attenzione a ora", "Non giudicare subito"]},
+   {"nome": "Allenamento", "punti": ["Segui il respiro", "Ascolta il corpo", "Dieci minuti al giorno"]},
+   {"nome": "Limiti", "punti": ["Non sostituisce una cura", "Alcuni si sentono peggio"]},
+   {"nome": "Chiedi aiuto", "punti": ["Se stai peggio, interrompi", "Parlane con un professionista", "Attenzione con traumi o depressione"]}
+  ]},
+  "grafico": {"tipo": "passi", "titolo": "Nei momenti caldi", "voci": [
+   {"etichetta": "Fermati"},
+   {"etichetta": "Senti i piedi a terra"},
+   {"etichetta": "Fai tre respiri"},
+   {"etichetta": "Chiediti cosa serve adesso"},
+   {"etichetta": "Agisci"}
+  ], "dal_testo": "fermati, senti i piedi a terra, fai tre respiri seguendoli, chiediti che cosa serve adesso, poi agisci"}
+ },
+ {
+  "id": "salute-stress-3",
+  "mappa": {"centro": "Stress come sfida", "rami": [
+   {"nome": "Quando vale", "punti": ["Prova con inizio e fine", "Non per abusi, lutti, sovraccarico"]},
+   {"nome": "Prepara", "punti": ["Scrivi le tue risorse", "Scrivi perché ti importa"]},
+   {"nome": "Sostegno", "punti": ["Chiedi aiuto", "Aiuta qualcuno"]},
+   {"nome": "Medico o psicologo", "punti": ["Panico o insonnia che dura", "Più alcol o farmaci", "Non riesci a fare le cose"]}
+  ]},
+  "grafico": {"tipo": "passi", "titolo": "Prima di un momento difficile", "voci": [
+   {"etichetta": "Scrivi le tue risorse"},
+   {"etichetta": "Scrivi perché ti importa"},
+   {"etichetta": "Il battito: il corpo si prepara"},
+   {"etichetta": "Dillo in modo credibile"}
+  ], "dal_testo": "Prima di un momento difficile scrivi tre cose."}
+ }
+]}

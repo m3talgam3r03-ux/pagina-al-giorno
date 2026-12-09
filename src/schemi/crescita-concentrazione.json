@@ -1,0 +1,46 @@
+{"schemi": [
+  {
+    "id": "crescita-concentrazione-1",
+    "mappa": {"centro": "Lavoro profondo", "rami": [
+      {"nome": "Cos'è", "punti": ["Lavoro difficile senza distrazioni", "Studiare, scrivere, risolvere problemi"]},
+      {"nome": "Quando", "punti": ["Deciso prima, in agenda", "Meglio la stessa ora ogni giorno"]},
+      {"nome": "Rituale", "punti": ["Un posto e una durata", "Niente telefono né posta"]},
+      {"nome": "Progressi", "punti": ["Conta le ore della settimana", "La sera stacca davvero"]}
+    ]},
+    "grafico": {"tipo": "passi", "titolo": "Chiudere la giornata", "voci": [
+      {"etichetta": "Guarda cosa è rimasto aperto"},
+      {"etichetta": "Scrivi il prossimo passo"},
+      {"etichetta": "Controlla l'agenda di domani"},
+      {"etichetta": "Spegni"}
+    ], "dal_testo": "Guarda ciò che è rimasto aperto, assegna a ogni cosa un prossimo passo o un posto dove la ritroverai, controlla l'agenda di domani e spegni."}
+  },
+  {
+    "id": "crescita-concentrazione-2",
+    "mappa": {"centro": "Ritmo dell'attenzione", "rami": [
+      {"nome": "Ogni salto", "punti": ["Costa attenzione", "Spesso ti interrompi da solo"]},
+      {"nome": "Ore buone", "punti": ["Lì il lavoro difficile", "La posta nelle ore fiacche"]},
+      {"nome": "Pause", "punti": ["Falle prima di crollare", "Decidi quando rientri"]},
+      {"nome": "Accorgiti", "punti": ["Prendi il telefono? Fermati", "Chiediti cosa cerchi"]}
+    ]},
+    "grafico": {"tipo": "barre", "titolo": "Tempo su una schermata prima di cambiare", "unita": "secondi", "voci": [
+      {"etichetta": "2003", "valore": 150},
+      {"etichetta": "2012", "valore": 75},
+      {"etichetta": "Più di recente", "valore": 47}
+    ], "dal_testo": "era di circa due minuti e mezzo nel 2003, di circa 75 secondi nel 2012 e di circa 47 secondi nelle rilevazioni più recenti"}
+  },
+  {
+    "id": "crescita-concentrazione-3",
+    "mappa": {"centro": "Accorgiti e torna", "rami": [
+      {"nome": "Torcia", "punti": ["Illumina una cosa sola", "La riga che leggi"]},
+      {"nome": "Faro largo", "punti": ["Resta all'erta", "Nota cosa succede ora"]},
+      {"nome": "Giocoliere", "punti": ["Controlla le tue azioni", "Le tiene sullo scopo"]},
+      {"nome": "Allenamento", "punti": ["12 minuti al giorno", "5 giorni a settimana", "Almeno 4 settimane"]}
+    ]},
+    "grafico": {"tipo": "passi", "titolo": "Il giro che allena", "voci": [
+      {"etichetta": "Segui il respiro"},
+      {"etichetta": "La testa va altrove"},
+      {"etichetta": "Te ne accorgi"},
+      {"etichetta": "Torni al respiro"}
+    ], "dal_testo": "Prima o poi scivolerà. Quando te ne accorgi, nota dove sei finito e riportala sul respiro, senza commentare."}
+  }
+]}

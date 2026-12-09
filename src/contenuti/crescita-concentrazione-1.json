@@ -1,0 +1,52 @@
+{
+  "area": {
+    "id": "crescita",
+    "nome": "Crescita personale"
+  },
+  "skills": [
+    {
+      "id": "concentrazione",
+      "nome": "Concentrazione",
+      "descrizione": "Tenere l'attenzione su ciò che conta e recuperarla quando scappa"
+    }
+  ],
+  "pagine": [
+    {
+      "id": "crescita-concentrazione-1",
+      "skill": "concentrazione",
+      "livello": 1,
+      "titolo": "Dai al lavoro difficile un posto in agenda",
+      "libro": {
+        "titolo": "Deep Work",
+        "autore": "Cal Newport",
+        "anno": 2016
+      },
+      "paragrafi": [
+        "Cal Newport, professore di informatica, divide il lavoro in due categorie. Quello profondo si fa senza distrazioni, impegna le tue capacità al limite, produce valore ed è difficile da imitare: studiare un argomento nuovo, scrivere un progetto, risolvere un problema complicato. Quello superficiale è logistica: rispondere, inoltrare, aggiornare. Serve, ma tende a occupare tutta la giornata perché è facile e dà l'impressione di essere produttivi. La prova per distinguerli è chiederti quanto tempo servirebbe a un'altra persona, senza la tua preparazione, per imparare a fare lo stesso.",
+        "Il problema non è solo il tempo che le interruzioni rubano. Newport si appoggia agli studi di Sophie Leroy sul residuo di attenzione: quando passi da un'attività a un'altra, una parte della testa resta sulla prima e peggiora il rendimento nella seconda. Un'occhiata alla posta di mezzo minuto può quindi costare molto più di mezzo minuto.",
+        "La soluzione non è sperare di avere voglia di concentrarti. La forza di volontà si consuma, nella lettura di Newport, quindi conviene decidere prima quando e come lavorerai in profondità. Lui descrive quattro modi: isolarti quasi sempre dal resto; alternare periodi lunghi di immersione e periodi normali; fissare ogni giorno la stessa fascia; infilare sessioni nei buchi che si aprono. Per la maggior parte delle persone il terzo è il più semplice. Il quarto richiede allenamento, perché devi entrare in concentrazione a comando. Scegline uno in base alla vita che hai, non a quella che vorresti.",
+        "Poi costruisci un piccolo rituale: dove ti siedi, quanto dura la sessione, che cosa è vietato (telefono, posta, navigazione), che cosa deve essere già pronto. Se oggi reggi un quarto d'ora, parti da lì e allunga. Per misurare i progressi conta le ore di lavoro profondo fatte nella settimana, non solo i risultati finali: le ore dipendono da te e le vedi subito, i risultati arrivano tardi.",
+        "Alla fine della giornata chiudi davvero. Guarda ciò che è rimasto aperto, assegna a ogni cosa un prossimo passo o un posto dove la ritroverai, controlla l'agenda di domani e spegni. Serve a non portarti dietro per tutta la sera i compiti sospesi. Il riposo fa parte del metodo: un'attenzione che non stacca mai arriva logora alla sessione successiva."
+      ],
+      "azione": "Blocca adesso in agenda 45 minuti di domani per un solo compito difficile, scrivi quale e lascia il telefono fuori dalla stanza.",
+      "approfondimento": {
+        "paragrafi": [
+          "Un altro principio del libro è allenare la tolleranza alla noia. Se tiri fuori il telefono a ogni fila e a ogni semaforo, insegni alla testa che appena manca uno stimolo ne arriva un altro. Poi le chiedi di restare due ore su un testo arido. Un rimedio è decidere in anticipo quando userai internet e, fuori da quei momenti, reggere il vuoto.",
+          "Esempio: devi preparare un esame. Invece di studiare tutto il pomeriggio con le notifiche attive, fai due blocchi da 50 minuti alle 9 e alle 11, con un foglio accanto su cui parcheggiare ogni pensiero estraneo. I messaggi li guardi tra un blocco e l'altro. Se arriva un'idea utile ma fuori tema, resta sul foglio fino alla pausa.",
+          "Esercizio di 7 giorni. Giorno 1: segna quanto lavoro senza interruzioni fai oggi, senza cambiare nulla. Giorno 2: scegli fascia, luogo e regole. Giorni 3-6: una sessione al giorno, aggiungendo cinque minuti se la precedente è andata liscia, e chiudi la giornata con il riepilogo dei compiti aperti. Una volta al giorno aspetta in coda senza guardare lo schermo. Giorno 7: somma le ore e confrontale con il primo giorno."
+        ],
+        "domande": [
+          "Quale lavoro importante rimandi perché richiede più di dieci minuti di testa libera?",
+          "Quali interruzioni dipendono davvero dagli altri e quali le cerchi tu?"
+        ],
+        "limiti": "Il libro poggia molto su esempi di accademici, scrittori e professionisti con ampia autonomia. Chi fa assistenza, vendita o turni ha margini più stretti e deve negoziare le fasce con colleghi e responsabili. L'idea che la volontà si esaurisca come un serbatoio è contestata: diversi tentativi di replica hanno trovato effetti deboli o assenti. Il consiglio di programmare in anticipo resta comunque praticabile."
+      },
+      "fonti": [
+        {
+          "titolo": "Todoist, guida a Deep Work",
+          "url": "https://todoist.com/inspiration/deep-work"
+        }
+      ]
+    }
+  ]
+}

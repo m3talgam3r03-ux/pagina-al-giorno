@@ -1,0 +1,38 @@
+{
+  "area": {"id": "crescita", "nome": "Crescita personale"},
+  "skills": [{"id": "abitudini", "nome": "Abitudini", "descrizione": "Costruire comportamenti che partono senza doverti convincere ogni volta"}],
+  "pagine": [
+    {
+      "id": "crescita-abitudini-5",
+      "skill": "abitudini",
+      "livello": 3,
+      "titolo": "Guarda con curiosità cosa ti dà davvero",
+      "libro": {"titolo": "The Craving Mind", "autore": "Judson Brewer", "anno": 2017},
+      "paragrafi": [
+        "Judson Brewer è uno psichiatra e neuroscienziato che studia le dipendenze. In questo libro mette sullo stesso schema la sigaretta, lo smartphone e altre cose da cui ci sentiamo agganciati. Lo schema è l'apprendimento per ricompensa: arriva un innesco, fai un gesto, ricevi qualcosa. Sei teso, apri un'applicazione, per un attimo la tensione si abbassa. Il cervello registra il collegamento e la volta dopo, davanti allo stesso innesco, la spinta a ripetere si presenta prima ancora che tu abbia deciso.",
+        "La risposta abituale è la forza: mi vieto il gesto e stringo i denti. Brewer propone un'altra strada, che usa lo stesso meccanismo di apprendimento invece di combatterlo. Mentre fai il comportamento che vuoi cambiare, presta attenzione piena a cosa produce. Che sapore ha il terzo biscotto? Come stanno testa e spalle dopo venti minuti di scorrimento? Il sollievo c'è stato, e quanto è durato? Se la ricompensa reale è più povera di quella promessa, vederlo da vicino può togliere forza alla spinta.",
+        "Lo stesso vale nel momento della voglia. Invece di scacciarla, osservala come un fenomeno: dove la senti nel corpo, se è calda o stretta, se cresce o cala. La curiosità cambia la posizione da cui guardi. Non sei più soltanto trascinato, sei anche quello che sta studiando il trascinamento. Brewer arriva a proporla come una ricompensa alternativa, più aperta e tranquilla dell'eccitazione che lascia con la voglia di averne ancora.",
+        "Per i momenti difficili riprende una pratica di consapevolezza in quattro passi, chiamata RAIN dalle iniziali inglesi. Riconosci che la voglia è arrivata e rilassati. Lascia che ci sia, senza litigarci. Indaga le sensazioni nel corpo. Annota con parole semplici quello che noti, momento per momento: calore, pressione, irrequietezza.",
+        "Non aspettarti che la voglia sparisca al primo tentativo. L'allenamento consiste nell'accorgerti che una spinta sale, cambia e passa anche quando non le obbedisci. Se cedi, hai comunque un dato: puoi guardare con la stessa curiosità cosa hai ricevuto in cambio, senza aggiungere il rimprovero. Il rimprovero è un altro disagio, e il disagio può fare da nuovo innesco."
+      ],
+      "azione": "Oggi scegli un gesto automatico poco dannoso e, mentre lo fai, annota su un foglio cosa senti prima, durante e dieci minuti dopo.",
+      "approfondimento": {
+        "paragrafi": [
+          "La pratica è stata provata sul fumo. In uno studio pilota con 88 fumatori, guidato da Brewer e pubblicato nel 2011, un corso di consapevolezza è stato confrontato con un programma antifumo dell'American Lung Association. A fine corso risultava astinente il 36 per cento contro il 15, una differenza che non raggiungeva la significatività statistica. Alla settimana 17 era il 31 per cento contro il 6. È un segnale interessante, non una prova definitiva: la maggioranza, in entrambi i gruppi, non risultava astinente.",
+          "Esempio: ti accorgi che controlli la posta ogni volta che un compito si fa difficile. L'innesco è la fatica, il gesto è aprire la casella, la ricompensa è una pausa mascherata da lavoro.",
+          "Esercizio di 7 giorni. Giorni 1 e 2: segna solo gli inneschi, senza cambiare nulla. Giorni 3 e 4: durante il gesto osserva cosa ricevi davvero. Giorni 5 e 6: quando sale la voglia, riconoscila, lasciala stare, indagala nel corpo e annota. Giorno 7: rileggi gli appunti e scrivi se la ricompensa ti appare diversa da come la immaginavi."
+        ],
+        "domande": [
+          "Quale disagio spegni più spesso con il tuo gesto automatico?",
+          "Che cosa ti promette quel gesto, e che cosa ti consegna?"
+        ],
+        "limiti": "Lo studio citato è piccolo, svolto in una sola sede, con un seguito più breve dei sei mesi usati di solito nel settore, e gli autori chiedevano repliche. Riguarda il fumo, non ogni abitudine. Per fumo, alcol, sostanze, gioco d'azzardo o problemi con il cibo rivolgiti a un medico o a un servizio specializzato. Se hai una storia di traumi o un momento psicologico instabile, l'attenzione alle sensazioni può aumentare il malessere: fermati e parlane con un professionista."
+      },
+      "fonti": [
+        {"titolo": "Greater Good, come affrontare le voglie con la consapevolezza", "url": "https://greatergood.berkeley.edu/article/item/how_to_tackle_your_cravings_with_mindfulness"},
+        {"titolo": "Shortform, sintesi di The Craving Mind", "url": "https://www.shortform.com/pdf/the-craving-mind-pbp18613-b-pdf-judson-brewer"},
+        {"titolo": "Brewer e colleghi, studio sul fumo (PMC)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3191261"}
+      ]
+    }
+  ]
+}

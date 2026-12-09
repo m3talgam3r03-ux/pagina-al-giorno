@@ -1,0 +1,37 @@
+{
+  "area": {"id": "salute", "nome": "Salute"},
+  "skills": [{"id": "sonno", "nome": "Sonno", "descrizione": "Dormire abbastanza, a orari sensati, e sapere quando farsi aiutare."}],
+  "pagine": [
+    {
+      "id": "salute-sonno-3",
+      "skill": "sonno",
+      "livello": 3,
+      "titolo": "Insonnia che dura: rieduca il letto",
+      "libro": {"titolo": "Quiet Your Mind and Get to Sleep", "autore": "Colleen E. Carney e Rachel Manber", "anno": 2009},
+      "paragrafi": [
+        "Carney e Manber scrivono un manuale di lavoro per chi dorme male anche in presenza di ansia, umore basso o dolore cronico. La base è la terapia cognitivo-comportamentale per l'insonnia, spesso abbreviata CBT-I. Il punto di partenza: l'insonnia può avere mille inneschi, ma a mantenerla sono spesso i rimedi che metti in campo. Vai a letto prestissimo, resti sdraiato a sforzarti, recuperi al mattino, controlli l'ora e fai i conti.",
+        "Così il letto smette di significare sonno e diventa il posto in cui ti agiti. La prima contromossa si chiama controllo dello stimolo e va nella direzione opposta all'istinto. Vai a letto solo quando hai sonno, non quando è ora. Usa il letto per dormire e per il sesso, non per lavorare, scorrere il telefono o discutere. Se non dormi e senti crescere la tensione, dopo circa un quarto d'ora a occhio, senza guardare l'orologio, alzati, fai qualcosa di calmo con luce bassa e torna quando le palpebre pesano. Alzati alla stessa ora ogni mattina, qualunque notte tu abbia avuto.",
+        "La seconda mossa è regolare il tempo passato a letto. Se dormi sei ore ma resti sdraiato nove, il sonno si sfilaccia. Con un diario di una o due settimane si definisce una finestra più stretta, vicina al sonno reale, che poi si allarga man mano che il sonno si compatta. È la parte più potente e anche la più faticosa: all'inizio aumenta la sonnolenza. Va fatta con un professionista, e non va improvvisata se guidi per lavoro, usi macchinari, hai epilessia, disturbo bipolare, sonnambulismo o sospetta apnea.",
+        "La terza mossa riguarda i pensieri. Non provare a svuotare la testa a comando. Dedica prima di sera un tempo fisso alle preoccupazioni: scrivi il problema e il prossimo passo. E metti alla prova le previsioni catastrofiche: quante volte, dopo una brutta notte, la giornata è stata davvero impossibile?",
+        "Le sole regole di igiene del sonno, come camera buia e meno caffè, di solito non bastano quando l'insonnia è consolidata. L'American College of Physicians raccomanda la CBT-I come primo trattamento per l'insonnia cronica negli adulti, anche prima dei farmaci. Se il problema dura da mesi e pesa sulle giornate, chiedila al medico per nome. Non sospendere farmaci di tua iniziativa."
+      ],
+      "azione": "Da stanotte fissa un solo orario di sveglia valido tutti i giorni e togli dal comodino l'orologio visibile.",
+      "approfondimento": {
+        "paragrafi": [
+          "Perché funziona: il cervello impara per associazione. Cento notti passate a rigirarti insegnano che letto uguale allerta. Alzarti quando non dormi interrompe la lezione. La sveglia fissa fa il resto: stare sveglio abbastanza ore costruisce la spinta al sonno per la sera, e dormire fino a tardi la consuma in anticipo.",
+          "Esempio. Paolo va a letto alle 22 per essere sicuro di riposare, si addormenta all'una e si alza alle 8. Smette di coricarsi alle 22, aspetta la sonnolenza, tiene la sveglia alle 7 e prepara una poltrona con un libro leggero per le notti difficili. Le prime sere sono scomode: è previsto. Non giudica il metodo da una singola notte, ma dalla tendenza di due o tre settimane: quanto impiega ad addormentarsi, quante volte si sveglia, come regge la giornata. Se peggiora molto, sente il medico.",
+          "Esercizio di 7 giorni. Ogni mattina compila il diario senza precisione ossessiva: ora a letto, addormentamento stimato, risvegli, ora di alzata. Ogni sera, tre ore prima di dormire, dieci minuti per scrivere preoccupazioni e prossimi passi. Applica ogni notte le regole del controllo dello stimolo. Il settimo giorno calcola quante delle ore passate a letto hai dormito: è il numero da portare al medico."
+        ],
+        "domande": [
+          "Che cosa fai a letto che non è dormire?",
+          "Quale rimedio contro la stanchezza potrebbe alimentare la notte successiva?"
+        ],
+        "limiti": "La CBT-I ha buone prove, ma non funziona per tutti e richiede settimane. Un libro di auto-aiuto non sostituisce la valutazione di dolore, depressione, apnea o altri disturbi. La restrizione del tempo a letto può essere rischiosa nelle condizioni citate sopra. Se compaiono pensieri di farti del male, cerca subito aiuto medico."
+      },
+      "fonti": [
+        {"titolo": "Hachette: Quiet Your Mind and Get to Sleep", "url": "https://www.hachette.co.uk/titles/colleen-e-carney/quiet-your-mind-get-to-sleep-solutions-to-insomnia-for-those-with-depression-anxiety-or-chronic-pain/9781572246270/"},
+        {"titolo": "American College of Physicians: CBT-I come trattamento iniziale", "url": "https://www.acponline.org/acp-newsroom/acp-recommends-cognitive-behavioral-therapy-as-initial-treatment-for-chronic-insomnia"}
+      ]
+    }
+  ]
+}

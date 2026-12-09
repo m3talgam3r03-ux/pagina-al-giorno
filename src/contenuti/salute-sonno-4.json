@@ -1,0 +1,38 @@
+{
+  "area": {"id": "salute", "nome": "Salute"},
+  "skills": [{"id": "sonno", "nome": "Sonno", "descrizione": "Dormire abbastanza, a orari sensati, e sapere quando farsi aiutare."}],
+  "pagine": [
+    {
+      "id": "salute-sonno-4",
+      "skill": "sonno",
+      "livello": 2,
+      "titolo": "Svegliarti di notte non vuol dire che la notte è persa",
+      "libro": {"titolo": "Life Time", "autore": "Russell Foster", "anno": 2022},
+      "paragrafi": [
+        "Russell Foster studia a Oxford gli orologi biologici, i meccanismi che dicono al corpo quando essere attivo e quando riposare. In Life Time li applica alla vita di tutti i giorni e mette in discussione alcune regole che molti ripetono. La prima è quella delle otto ore. Per Foster è una media, non un obbligo: spesso si funziona bene tra sette e otto ore, ma c'è chi sta bene con sei e chi ne chiede dieci.",
+        "La domanda utile allora è un'altra: di giorno riesci a stare sveglio, attento e di umore ragionevole? Se per reggere ti servono caffè continui, se ti irriti per poco o corri rischi che di solito eviteresti, è probabile che il riposo non basti, qualunque numero segni l'orologio.",
+        "La seconda idea da rivedere è il blocco unico di sonno. Brevi risvegli notturni sono normali, e non significano per forza che la notte sia finita. Il guaio spesso nasce dopo: guardi l'ora, calcoli quanto ti resta, ti agiti. Resta calmo, tieni le luci basse e, se serve, fai qualcosa di tranquillo, come leggere o ascoltare musica a basso volume. Non metterti a lavorare e non preparare il caffè.",
+        "La terza riguarda la luce. Quella del mattino tende ad anticipare l'orologio e ti aiuta ad alzarti; quella serale lo ritarda. Conta anche l'intensità: una stanza illuminata dà un segnale molto più debole di quello che trovi all'aperto. Se ti addormenti tardi e vorresti anticipare, esci presto invece di limitarti ad accendere una lampada.",
+        "Infine gli aiuti che si ritorcono contro. La caffeina resta a lungo nel corpo e può rovinare la notte seguente. L'alcol sembra accompagnarti al sonno, ma disturba il lavoro che il cervello fa mentre dormi. Un pisolino, se lo fai, tienilo entro venti minuti e lontano dalla sera.",
+        "Parla con un medico se la stanchezza di giorno persiste, se i risvegli ti tengono sveglio a lungo per settimane, se qualcuno nota che russi forte o smetti di respirare, o se l'umore peggiora. E se rischi di addormentarti al volante, non guidare."
+      ],
+      "azione": "Stasera decidi in anticipo cosa farai se ti svegli: quale luce bassa accenderai e quale libro o audio tranquillo userai, senza controllare l'ora.",
+      "approfondimento": {
+        "paragrafi": [
+          "Perché la luce pesa tanto? L'occhio ha cellule che non servono a vedere le immagini ma a informare l'orologio interno su che momento del giorno è. Per farsi sentire hanno bisogno di luce intensa: Foster ricorda che una stanza arriva di solito a 100-300 lux, l'unità che misura l'illuminazione, mentre il segnale pieno ne richiede alcune migliaia.",
+          "Esempio. Marta si sveglia alle 3 e di solito prende il telefono, legge i messaggi di lavoro e resta tesa fino all'alba. Prova un copione diverso: telefono fuori dalla portata, sveglia girata, una piccola lampada e due pagine di un romanzo. Non cerca di addormentarsi a forza: aspetta che il sonno torni.",
+          "Esercizio di 7 giorni. Ogni mattina passa un po' di tempo all'aperto. Negli ultimi 30 minuti prima di letto abbassa le luci e lascia i dispositivi. Tieni la stanza fresca, buia e silenziosa. Al risveglio dai un voto da 1 a 5 alla tua lucidità e a metà pomeriggio un altro. Alla fine guarda i voti, non il conteggio delle ore."
+        ],
+        "domande": [
+          "Quante delle tue preoccupazioni sul sonno vengono da un numero che ti sei imposto?",
+          "Cosa fai di solito nei primi cinque minuti di un risveglio notturno?"
+        ],
+        "limiti": "La grande variabilità individuale non è una licenza a dormire poco: chi si abitua a notti corte può non accorgersi di quanto rende meno, e molte raccomandazioni ufficiali consigliano agli adulti almeno sette ore. Parte dei legami tra orari sfasati e malattie viene da studi osservazionali, che non dimostrano da soli la causa. Luce e orari non curano da soli un'insonnia che dura o un disturbo del respiro. Chi ha malattie degli occhi o disturbi dell'umore, come il disturbo bipolare, chieda al medico prima di usare lampade per la luce."
+      },
+      "fonti": [
+        {"titolo": "Yale University Press: Life Time, di Russell Foster", "url": "https://yalebooks.yale.edu/9780300274059/life-time"},
+        {"titolo": "Next Big Idea Club: A Circadian Neuroscientist on How to Sleep Effectively", "url": "https://nextbigideaclub.com/magazine/circadian-neuroscientist-sleep-effectively-podcast/38031/russellexcerpt"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "area": {"id": "crescita", "nome": "Crescita personale"},
+  "skills": [{"id": "abitudini", "nome": "Abitudini", "descrizione": "Costruire comportamenti che partono senza doverti convincere ogni volta"}],
+  "pagine": [
+    {
+      "id": "crescita-abitudini-4",
+      "skill": "abitudini",
+      "livello": 2,
+      "titolo": "Decidi chi vuoi essere, poi raccogli le prove",
+      "libro": {"titolo": "Atomic Habits", "autore": "James Clear", "anno": 2018},
+      "paragrafi": [
+        "Di solito un cambiamento parte da un risultato: perdere peso, finire un esame, mettere in ordine i conti. James Clear distingue tre strati. In superficie ci sono i risultati, cioè quello che ottieni. Sotto ci sono i processi, cioè quello che fai con regolarità. Più in fondo c'è l'identità: quello che pensi di essere. Tutti e tre servono, ma secondo Clear conviene partire dal fondo e risalire, perché ti comporti più volentieri in modo coerente con l'immagine che hai di te.",
+        "Il passaggio pratico ha due mosse. Prima scegli il tipo di persona che vuoi diventare, descritta da un comportamento: uno che si allena, una che finisce quello che promette, un genitore presente. Se ti riesce difficile, parti dal risultato che desideri e chiediti chi sarebbe in grado di ottenerlo. Poi dimostralo a te stesso con vittorie piccole. Ogni volta che compi il gesto aggiungi un voto a favore di quella identità. Nessun voto è decisivo, conta la maggioranza che si accumula.",
+        "Per far arrivare i voti, Clear lavora sul sistema più che sull'obiettivo. L'obiettivo dice dove vuoi andare, il sistema è la serie di cose che ripeti per arrivarci. Se un'abitudine non regge, guarda il sistema con quattro domande. Il segnale è evidente? Il gesto ti attira? È facile? Ti lascia subito una piccola soddisfazione? Per un comportamento che vuoi ridurre rovesci le quattro leve: nascondi il segnale, togli attrattiva, aggiungi fatica, rendi meno gradevole il dopo.",
+        "Uno strumento per la quarta leva è il registro: una crocetta sul calendario subito dopo il gesto. Ti ricorda di agire, ti mostra che stai avanzando e ti tiene onesto su quello che fai davvero. Clear suggerisce di segnare a mano solo poche abitudini importanti, perché registrare è a sua volta un impegno.",
+        "Prima o poi salterai un giorno. Il rischio vero non è quel buco ma il ragionamento del tutto o niente che spesso lo segue: ormai ho rotto la serie, tanto vale smettere. La regola utile è non saltare due volte di fila. Il giorno dopo torni, anche in versione ridotta."
+      ],
+      "azione": "Completa la frase «sono una persona che...» con un comportamento concreto, fai oggi la sua prova più piccola e segna una crocetta sul calendario.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il meccanismo che Clear descrive è un giro in quattro tempi: segnale, desiderio, risposta, ricompensa. Le quattro leve toccano un tempo ciascuna, quindi servono anche a fare diagnosi. Se ti dimentichi, il problema è il segnale. Se rimandi, guarda l'attrattiva o la difficoltà. Se inizi e poi molli, forse il dopo non ti restituisce niente.",
+          "Esempio: vuoi diventare una persona che scrive. Il risultato sarebbe un libro, troppo lontano per darti qualcosa oggi. Il voto di oggi è un paragrafo, con il documento già aperto sul computer prima di chiuderlo la sera. Dopo il paragrafo metti la crocetta.",
+          "Esercizio di 7 giorni. Giorno 1: scrivi l'identità e il gesto che la prova. Giorno 2: rispondi alle quattro domande e correggi la leva più debole. Giorni 3-6: esegui, segna sul calendario e, se salti, riparti il giorno dopo. Giorno 7: conta le crocette e chiediti se quella frase ti suona un po' più credibile. Se no, controlla che il gesto la rappresenti davvero e che sia abbastanza piccolo da reggere una settimana storta."
+        ],
+        "domande": [
+          "Quale etichetta su di te ripeti spesso, e quali tuoi gesti la tengono in piedi?",
+          "Nell'ultima abitudine persa, quale delle quattro leve mancava?"
+        ],
+        "limiti": "È una sintesi pratica scritta da un divulgatore, non uno studio sperimentale, e le fonti consultate sono dell'autore stesso: non ci dicono quanto il lavoro sull'identità aggiunga rispetto alla semplice ripetizione. L'immagine del miglioramento dell'uno per cento al giorno è un modo di spiegare l'accumulo, non una legge misurata sulle persone. Un'identità troppo rigida può anche farti vivere ogni giorno saltato come un fallimento. Non sostituisce l'aiuto di un professionista per dipendenze o disturbi."
+      },
+      "fonti": [
+        {"titolo": "James Clear, riassunto di Atomic Habits", "url": "https://jamesclear.com/atomic-habits-summary"},
+        {"titolo": "James Clear, abitudini basate sull'identità", "url": "https://jamesclear.com/identity-based-habits"},
+        {"titolo": "James Clear, guida al registro delle abitudini", "url": "https://jamesclear.com/habit-tracker"}
+      ]
+    }
+  ]
+}

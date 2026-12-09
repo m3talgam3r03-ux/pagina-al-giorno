@@ -1,0 +1,9 @@
+{"schemi": [{
+  "id": "salute-stress-5",
+  "mappa": {"centro": "Il conto dello stress", "rami": [
+    {"nome": "Allostasi", "punti": ["Stabilità tramite cambiamento", "Si accende e si spegne"]},
+    {"nome": "Carico", "punti": ["Usura che si accumula", "Può diventare eccessivo"]},
+    {"nome": "Cosa pesa", "punti": ["Sonno, turni, solitudine", "Conflitti e precarietà"]},
+    {"nome": "Senti il medico", "punti": ["Pressione o glicemia alte", "Umore basso per settimane"]}
+  ]}
+}]}

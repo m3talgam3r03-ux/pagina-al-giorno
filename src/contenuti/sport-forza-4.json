@@ -1,0 +1,37 @@
+{
+  "area": {"id": "sport", "nome": "Sport"},
+  "skills": [{"id": "forza", "nome": "Forza", "descrizione": "Diventare più forte con metodo e progressione."}],
+  "pagine": [
+    {
+      "id": "sport-forza-4",
+      "skill": "forza",
+      "livello": 2,
+      "titolo": "Calcola i carichi su un massimale ridotto",
+      "libro": {"titolo": "5/3/1", "autore": "Jim Wendler", "anno": 2009},
+      "paragrafi": [
+        "Quando i progressi rallentano, la tentazione è provare ogni settimana quanto riesci a sollevare. Wendler, che viene dal powerlifting, propone il contrario: parti leggero, avanza piano e lascia che i mesi facciano il lavoro. Il suo programma ruota attorno a quattro alzate a più articolazioni: squat, stacco da terra, panca e spinta sopra la testa con il bilanciere. In genere ogni seduta ne mette al centro una.",
+        "Il primo strumento è il massimale di allenamento. Non è il carico più alto che sai alzare, ma una quota ridotta, di solito il novanta per cento, talvolta l'ottantacinque. Tutte le percentuali del programma si calcolano su questo numero più basso. Così anche la serie più pesante lascia un margine, e una giornata storta non basta a far saltare il piano. Non serve nemmeno tentare un massimale vero: puoi stimarlo da una serie di poche ripetizioni.",
+        "Il secondo è l'onda di tre settimane. Nella prima fai tre serie da cinque ripetizioni, nella seconda tre serie da tre, nella terza una da cinque, una da tre e una da uno. Il peso sale da una serie all'altra, e l'ultima si può continuare oltre il minimo previsto finché le ripetizioni restano pulite. Non è un invito ad arrivare allo sfinimento: ti fermi quando il bilanciere rallenta in modo netto o la tecnica cambia. Nella versione originale seguiva una quarta settimana di scarico.",
+        "Il terzo è l'aumento fisso e piccolo. A fine ciclo alzi il massimale di allenamento di circa due chili e mezzo per panca e spinta, circa il doppio per squat e stacco, anche se nell'ultima serie hai fatto molte ripetizioni in più. Se il numero è cresciuto troppo e le serie diventano brutte, lo abbassi e riparti. Fa parte del metodo, non è una sconfitta.",
+        "Dopo l'alzata principale c'è il lavoro di supporto: un esercizio di spinta, uno di trazione e uno per una gamba sola o per il tronco, scelti da te. Il valore dell'impianto sta nel togliere decisioni: sai in anticipo cosa fare, e giudichi l'andamento su mesi, non sulla singola sera. Se non hai mai fatto queste alzate, prima impara il gesto con qualcuno che ti guardi."
+      ],
+      "azione": "Scegli un'alzata che conosci bene, prendi un massimale prudente che hai già fatto e calcola il novanta per cento: scrivilo in cima al diario come numero di partenza.",
+      "approfondimento": {
+        "paragrafi": [
+          "Perché un numero più basso può far crescere di più? Con carichi gestibili completi le ripetizioni previste con buona tecnica, accumuli lavoro senza lunghi stop e hai spazio per salire per molti cicli. Se parti al limite, il margine finisce presto e ogni seduta diventa un esame.",
+          "Esempio. Se il tuo massimo recente nello squat è cento chili, il massimale di allenamento è novanta. L'ultima serie della prima settimana usa l'ottantacinque per cento di novanta, quindi circa settantasei chili, non ottantacinque. All'inizio ti sembrerà facile: è voluto.",
+          "Esercizio di 7 giorni: calcola il massimale di allenamento per ciascuna alzata che sai eseguire. In ogni seduta annota carico, ripetizioni dell'ultima serie e un voto alla tecnica da 1 a 5. Fermati con almeno una o due ripetizioni ancora possibili. A fine settimana non cambiare i numeri perché ti senti in forma. Controlla solo se qualche voto è sceso sotto 3: in quel caso abbassa quel massimale prima di continuare. Dolore acuto o che si ripete non è fatica da sopportare: fermati e fallo valutare."
+        ],
+        "domande": [
+          "Quante volte negli ultimi due mesi hai trasformato un allenamento in una prova di forza?",
+          "Quale tua alzata regge davvero una progressione, e quale ha ancora bisogno di tecnica?"
+        ],
+        "limiti": "È il metodo di un allenatore, nato dall'esperienza, e l'autore ne ha pubblicato diverse revisioni: la gestione dello scarico, per esempio, è cambiata. Non va considerato dimostrato superiore ad altri programmi ben fatti. La progressione è lenta, forse troppo per un principiante assoluto che può avanzare più spesso, e quattro alzate non coprono ogni sport. Con problemi di cuore, pressione, schiena o articolazioni, chiedi al medico prima di usare carichi pesanti."
+      },
+      "fonti": [
+        {"titolo": "The Fitness Wiki: 5/3/1 Primer", "url": "https://thefitness.wiki/5-3-1-primer/"},
+        {"titolo": "Physical Culture: On Starting too Light", "url": "https://physicalculture.substack.com/p/on-starting-too-light"}
+      ]
+    }
+  ]
+}

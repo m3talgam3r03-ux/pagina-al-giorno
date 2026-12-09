@@ -1,0 +1,47 @@
+{"schemi": [
+  {
+    "id": "crescita-gestione-emozioni-1",
+    "mappa": {"centro": "Dai un nome", "rami": [
+      {"nome": "Permesso", "punti": ["Puoi provare quello che provi", "Fai domande, non giudicare"]},
+      {"nome": "Due domande", "punti": ["È piacevole o no?", "Quanta energia hai?"]},
+      {"nome": "Parola giusta", "punti": ["Più precisa di bene o male", "Cambia quello che fai"]},
+      {"nome": "Cosa aiuta", "punti": ["Parlarti in modo utile", "Rileggere la situazione", "Chiedere sostegno"]}
+    ]},
+    "grafico": {"tipo": "passi", "titolo": "Le cinque abilità", "voci": [
+      {"etichetta": "Riconosci l'emozione"},
+      {"etichetta": "Capisci la causa"},
+      {"etichetta": "Dalle un nome preciso"},
+      {"etichetta": "Esprimila nel modo adatto"},
+      {"etichetta": "Regolala"}
+    ], "dal_testo": "riconoscere un'emozione, capirne la causa, nominarla con precisione, esprimerla in modo adatto al contesto e regolarla"}
+  },
+  {
+    "id": "crescita-gestione-emozioni-2",
+    "mappa": {"centro": "Le tue leve", "rami": [
+      {"nome": "Sensi", "punti": ["Una canzone", "Una doccia calda"]},
+      {"nome": "Testa", "punti": ["Distrarti per un po'", "Parlarti usando il tuo nome"]},
+      {"nome": "Spazio e persone", "punti": ["Una breve passeggiata", "Chi ti ascolta e ti aiuta"]},
+      {"nome": "Prima", "punti": ["Scegli due o tre leve", "Provale a mente calma"]}
+    ]},
+    "grafico": {"tipo": "passi", "titolo": "Cosa fare quando ti scaldi", "voci": [
+      {"etichetta": "Molto agitato: corpo, spazio, distrazione"},
+      {"etichetta": "Più calmo: cambia punto di vista"},
+      {"etichetta": "Il pensiero torna: affrontalo"}
+    ], "dal_testo": "Se sei a nove su dieci, ragionare serve poco: comincia con corpo, spazio e distrazione. Quando scendi a cinque, passa alla prospettiva. Se dopo qualche ora o giorno il pensiero torna uguale, affrontalo"}
+  },
+  {
+    "id": "crescita-gestione-emozioni-3",
+    "mappa": {"centro": "Emozioni costruite", "rami": [
+      {"nome": "Come nascono", "punti": ["Il cervello prevede", "Usa corpo, passato e contesto"]},
+      {"nome": "Corpo", "punti": ["Hai dormito e mangiato?", "Ti sei mosso?"]},
+      {"nome": "Parole fini", "punti": ["Deluso non è sconfitto", "Ogni parola suggerisce un'azione"]},
+      {"nome": "Nuovo senso", "punti": ["Cuore veloce: il corpo si prepara", "Allenati con piccole agitazioni"]}
+    ]},
+    "grafico": {"tipo": "passi", "titolo": "Quando arriva il malumore", "voci": [
+      {"etichetta": "Controlla sonno e cibo"},
+      {"etichetta": "Controlla movimento e salute"},
+      {"etichetta": "Scegli tre parole"},
+      {"etichetta": "Tieni la più esatta"}
+    ], "dal_testo": "controlla nell'ordine sonno, cibo, movimento e salute, poi scegli tre parole diverse per lo stato e tieni la più esatta"}
+  }
+]}

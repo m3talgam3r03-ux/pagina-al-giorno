@@ -1,0 +1,38 @@
+{
+  "area": {"id": "salute", "nome": "Salute"},
+  "skills": [{"id": "sonno", "nome": "Sonno", "descrizione": "Dormire abbastanza, a orari sensati, e sapere quando farsi aiutare."}],
+  "pagine": [
+    {
+      "id": "salute-sonno-5",
+      "skill": "sonno",
+      "livello": 3,
+      "titolo": "Studiare finisce quando dormi",
+      "libro": {"titolo": "The Secret World of Sleep", "autore": "Penelope A. Lewis", "anno": 2013},
+      "paragrafi": [
+        "Penelope Lewis è una neuroscienziata che studia il rapporto tra sonno e memoria. Il suo libro parte da un'idea scomoda per chi vede il letto come tempo spento: mentre dormi il cervello continua a lavorare su ciò che hai vissuto, e i ricordi non restano fermi come file salvati. Cambiano, si rafforzano, perdono dettagli, si collegano a quello che sapevi già.",
+        "Il primo meccanismo si chiama riattivazione. Schemi di attività cerebrale legati a un'esperienza recente si ripresentano durante il sonno. Se oggi hai provato un passaggio al pianoforte, le aree che muovono le dita possono ripassarlo senza che tu te ne accorga. Negli esperimenti sui topi, quelli che nel sonno profondo ripetevano di più il percorso di un labirinto andavano poi meglio, e disturbando quella ripetizione il vantaggio spariva.",
+        "Il secondo meccanismo va nella direzione opposta: fare pulizia. Durante il giorno molte connessioni tra neuroni si rafforzano, comprese quelle di cose inutili. Lewis descrive l'ipotesi per cui nel sonno profondo, detto a onde lente, quelle connessioni vengono ridimensionate in proporzione. Così resta spazio per imparare domani, e ciò che era più forte emerge sul rumore.",
+        "C'è poi la fase REM, quella dei sogni più vividi, che nel libro è associata ai ricordi carichi di emozione. Qui il quadro è meno chiaro: alcuni studi indicano che il sonno rinforza quei ricordi, altri che ne attenua la carica. Sono risultati difficili da mettere d'accordo, e conviene dirlo.",
+        "Cosa farne? Distribuisci lo studio o l'allenamento di una abilità su più giorni, così ogni sessione ha almeno una notte dopo. Non tagliare il sonno la sera prima di un esame per ripassare tutto: guadagni ore di lettura ma togli al cervello il tempo per sistemarle. Davanti a un problema bloccato, riprendilo il mattino dopo.",
+        "Non è magia: dormire non ti insegna ciò che non hai mai studiato. E se noti vuoti di memoria nuovi, che peggiorano o ti creano difficoltà nella vita quotidiana, parlane con un medico invece di dare la colpa alle notti corte."
+      ],
+      "azione": "Scegli una cosa che vuoi imparare e dividila oggi in tre sessioni brevi su tre giorni diversi, segnandole in agenda.",
+      "approfondimento": {
+        "paragrafi": [
+          "Prova a pensare alla memoria come a due lavori in alternanza. Di giorno raccogli molto materiale, spesso alla rinfusa. Di notte una parte viene ripassata e un'altra sbiadita. Il risultato non è una copia fedele: è una versione più essenziale, che può aiutarti a vedere regole generali e a collegare cose lontane. Lewis, con altri ricercatori, ha poi proposto che sonno non REM e sonno REM contribuiscano alla creatività in modi diversi.",
+          "Esempio. Davide deve preparare una presentazione in una lingua che conosce poco. Invece di provarla dieci volte la sera prima, la prova tre volte il lunedì, la riprende il martedì partendo dai punti incerti e il mercoledì la espone a un collega. Tra una prova e l'altra dorme alla sua solita ora.",
+          "Esercizio di 7 giorni. Giorno 1: impara venti parole o una breve sequenza e segna quante ne ricordi. La mattina del giorno 2 ricontrolla prima di ripassare. Giorni 3 e 5: ripassa solo ciò che sbagli. Giorno 7: verifica tutto. Annota anche com'è andata ogni notte."
+        ],
+        "domande": [
+          "Quale abilità stai cercando di imparare tutta in un colpo solo?",
+          "Dopo quali notti ti sembra di ricordare meglio, e dopo quali peggio?"
+        ],
+        "limiti": "Il libro è del 2013 e il campo si muove. Molte prove dettagliate sulla ripetizione vengono da animali; nelle persone si misura per lo più in modo indiretto e in compiti di laboratorio. Il ridimensionamento delle connessioni è un'ipotesi discussa, non un fatto chiuso, e sulle emozioni gli studi si contraddicono. Idee come ridurre il sonno REM nella depressione sono ipotesi di ricerca: non modificare sonno o farmaci da solo."
+      },
+      "fonti": [
+        {"titolo": "KCUR, Fresh Air: Of Neurons And Memories, intervista a Penelope Lewis", "url": "https://www.kcur.org/2013-08-15/of-neurons-and-memories-inside-the-secret-world-of-sleep"},
+        {"titolo": "Reactor: recensione di The Secret World of Sleep", "url": "https://reactormag.com/book-review-the-secret-world-of-sleep-penelope-lewis/"}
+      ]
+    }
+  ]
+}

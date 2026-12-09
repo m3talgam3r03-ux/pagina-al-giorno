@@ -1,0 +1,56 @@
+{
+  "area": {
+    "id": "crescita",
+    "nome": "Crescita personale"
+  },
+  "skills": [
+    {
+      "id": "comunicazione",
+      "nome": "Comunicazione",
+      "descrizione": "Ascoltare, farsi capire e reggere le conversazioni che contano"
+    }
+  ],
+  "pagine": [
+    {
+      "id": "crescita-comunicazione-1",
+      "skill": "comunicazione",
+      "livello": 1,
+      "titolo": "Smetti di riportare il discorso su di te",
+      "libro": {
+        "titolo": "We Need to Talk",
+        "autore": "Celeste Headlee",
+        "anno": 2017
+      },
+      "paragrafi": [
+        "Celeste Headlee ha fatto per anni la conduttrice radiofonica, cioè un mestiere in cui una conversazione che non funziona si sente subito. La sua idea di partenza è che parlare bene con qualcuno somigli a un gioco di lancio e presa: dovresti ricevere quanto lanci. Quasi nessuno lo fa. Parlare di sé è piacevole, e mentre ti godi il tuo racconto l'altro può sentirsi messo da parte.",
+        "La prima regola è esserci. Non basta appoggiare il telefono: se con la testa stai componendo una risposta o pensando alla cena, l'altro lo avverte. Quando un pensiero estraneo arriva, lascialo passare e torna alle sue parole. Se non sei in condizione di ascoltare, è più onesto dirlo e rimandare. Meglio dieci minuti interi che mezz'ora passata con un occhio allo schermo.",
+        "La seconda è fare domande aperte. Chiedere se la riunione è andata male suggerisce già la risposta e ottiene un sì o un no. Chiedere com'è andata, che cosa è successo, come ti sei sentito, lascia all'altro la scelta di cosa conta. Poi segui quello che emerge, anche se avevi in mente un'altra domanda brillante: quella può aspettare o sparire. Le domande più semplici, quelle che iniziano con cosa e come, di solito bastano.",
+        "La terza riguarda l'empatia fraintesa. Un amico ti dice che ha perso il lavoro e tu rispondi raccontando di quando è capitato a te. Vuoi dire che capisci, ma hai appena spostato i riflettori. La sua esperienza non è la tua: stesso fatto, storia diversa. Prova a riconoscere che sembra dura, ammetti di non sapere come la vive e chiedigli di che cosa ha bisogno.",
+        "Le altre indicazioni tengono pulito lo scambio. Non salire in cattedra: entra nella conversazione disposto a imparare qualcosa. Se non sai una cosa, dillo. Non ripetere lo stesso punto cambiando le parole. Lascia perdere date e dettagli che non ricordi e che all'altro non servono. Sii breve. Nessuna di queste regole richiede carisma. Richiede di spostare l'obiettivo: non fare bella figura, ma uscire sapendo qualcosa in più sulla persona che avevi davanti. Scegline una per volta: provarle tutte insieme ti renderebbe rigido proprio mentre cerchi di essere presente."
+      ],
+      "azione": "Nella prossima conversazione di almeno dieci minuti fai tre domande aperte di seguito sulle risposte dell'altro, senza raccontare un tuo episodio simile.",
+      "approfondimento": {
+        "paragrafi": [
+          "Un trucco utile quando temi di non aver capito è dire che cosa stai sentendo, con parole tue, e chiedere conferma. Obbliga ad ascoltare davvero e corregge gli equivoci prima che diventino discussione. Se ti accorgi di esserti distratto, puoi ammetterlo e chiedere di riprendere da un punto: meglio di annuire a caso.",
+          "Esempio. Tua sorella dice che non ce la fa più con il trasloco. Risposta che sposta: anch'io, il mio è stato un incubo. Risposta che sostiene: sembra pesante, qual è la parte che ti sta schiacciando di più? Dalla seconda scopri magari che il problema non sono gli scatoloni, ma il fatto di fare tutto da sola. A quel punto l'aiuto da offrire è un altro, e molto più concreto.",
+          "Esercizio di 7 giorni. Giorno 1: conta quante volte inizi una frase con un tuo episodio in risposta a quello altrui. Giorni 2-3: allena solo la presenza, con telefono lontano. Giorni 4-5: solo domande aperte. Giorno 6: restituisci con parole tue ciò che hai capito prima di dare un parere. Giorno 7: ripeti il conteggio del primo giorno e scegli la regola da tenere."
+        ],
+        "domande": [
+          "Con chi aspetti il tuo turno invece di ascoltare?",
+          "Quando racconti un episodio simile, lo fai per aiutare l'altro o per essere visto?"
+        ],
+        "limiti": "Sono regole di buon senso tratte soprattutto dall'esperienza professionale dell'autrice, non un protocollo sperimentale validato nel suo insieme. Il contesto conta: tra amici intimi condividere un episodio proprio può far sentire meno soli, se poi restituisci la parola. In alcune situazioni (abusi verbali, manipolazione) ascoltare di più non è la cosa giusta: puoi interrompere e proteggerti."
+      },
+      "fonti": [
+        {
+          "titolo": "TED Ideas, Celeste Headlee sulla conversazione come gioco di lancio",
+          "url": "https://www.ted.com/ideas/how-a-great-conversation-is-like-a-game-of-catch/"
+        },
+        {
+          "titolo": "Listeners Podcast, le dieci regole di Headlee",
+          "url": "https://listenerspodcast.uoregon.edu/?p=54"
+        }
+      ]
+    }
+  ]
+}

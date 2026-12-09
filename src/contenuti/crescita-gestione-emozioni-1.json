@@ -1,0 +1,55 @@
+{
+  "area": {
+    "id": "crescita",
+    "nome": "Crescita personale"
+  },
+  "skills": [
+    {
+      "id": "gestione-emozioni",
+      "nome": "Gestione delle emozioni",
+      "descrizione": "Riconoscere quello che provi e scegliere come rispondere"
+    }
+  ],
+  "pagine": [
+    {
+      "id": "crescita-gestione-emozioni-1",
+      "skill": "gestione-emozioni",
+      "livello": 1,
+      "titolo": "Dai un nome preciso a quello che provi",
+      "libro": {
+        "titolo": "Permission to Feel",
+        "autore": "Marc Brackett",
+        "anno": 2019
+      },
+      "paragrafi": [
+        "Come stai? Bene. Stanco. Un po' stressato. Con tre parole liquidi quasi tutta la tua vita interiore, e con strumenti così grossolani è difficile decidere che cosa fare. Marc Brackett, che dirige il centro di intelligenza emotiva di Yale, sostiene che serva prima di tutto il permesso di provare ciò che provi, e poi un metodo per leggerlo. Il permesso viene prima del metodo: un'emozione che ti vieti di avere non riesci neppure a osservarla.",
+        "Il suo atteggiamento di partenza oppone due figure. Il giudice delle emozioni conclude in fretta: questa è rabbia, è esagerata, non dovrei sentirla. Lo scienziato delle emozioni fa domande: che cosa sto sentendo esattamente, che cosa l'ha acceso, è la prima volta, che cosa mi sta segnalando. La curiosità vale anche verso gli altri: da una faccia chiusa non puoi sapere se c'è ostilità, vergogna o mal di testa.",
+        "Il metodo ha cinque abilità: riconoscere un'emozione, capirne la causa, nominarla con precisione, esprimerla in modo adatto al contesto e regolarla. L'ordine è utile. Se salti subito alla regolazione, rischi di calmare la cosa sbagliata. Le prime tre servono a capire, le ultime due ad agire.",
+        "Per cominciare puoi usare una griglia semplice, che Brackett chiama misuratore dell'umore. Fatti due domande: quanto è piacevole ciò che provo e quanta energia c'è nel corpo. Ottieni quattro zone: energia alta e piacevole, come l'entusiasmo; alta e spiacevole, come ansia o rabbia; bassa e piacevole, come la serenità; bassa e spiacevole, come la tristezza o lo scoraggiamento. Solo dopo aver scelto la zona cerca la parola. Non esiste una zona giusta in assoluto: la calma aiuta a rileggere un contratto, l'energia alta a salire su un palco.",
+        "La parola cambia la risposta. Invidia e gelosia, per esempio, si confondono ma non coincidono: nella prima vuoi quello che ha un altro, nella seconda temi di perdere qualcuno. Lo stesso vale per delusione e rabbia. Nessuna emozione va cacciata perché è sgradevole. Reprimere, negare, urlare o anestetizzarti sono modi di gestire, ma di solito non aiutano. Funzionano meglio strategie che si imparano con la pratica, come parlarti in modo utile, rileggere la situazione o chiedere sostegno a qualcuno. Il criterio per giudicare una strategia è semplice: dopo averla usata sei più vicino a quello che ti interessa o più lontano?"
+      ],
+      "azione": "Tre volte oggi fermati, segna piacevolezza ed energia da -5 a +5, poi scegli una parola più precisa di bene, male o stressato e scrivi che cosa l'ha causata.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il passaggio dalla parola all'azione si vede in un esempio. Un collega presenta come sua un'idea di cui avevate parlato. Prima lettura: sono furioso. Con la griglia sei in alta energia spiacevole; guardando meglio la parola è tradito, o forse invisibile. Se è invisibile, la risposta utile non è attaccarlo: è chiedere di chiarire davanti al gruppo da dove nasce l'idea, e presentare tu il prossimo passo. Se invece la parola fosse tradito, il passo sarebbe un confronto a due su che cosa vi aspettate l'uno dall'altro. Stessa scena, due risposte diverse.",
+          "Esercizio di 7 giorni. Giorni 1-3: tre rilevazioni al giorno con zona, parola e causa. Non correggere nulla. Giorno 4: cerca le parole che usi sempre e trovane per ciascuna due più precise. Giorno 5: per l'emozione più frequente, scrivi che cosa di solito la precede. Giorno 6: esprimila a una persona di fiducia in una frase, senza accusare. Giorno 7: scegli una strategia da provare la prossima volta e mettila per iscritto. Bastano due minuti a rilevazione: la costanza conta più della lunghezza degli appunti. Se la parola non arriva, scrivi la sensazione nel corpo e riprova più tardi."
+        ],
+        "domande": [
+          "Quale emozione non ti sei mai dato il permesso di ammettere?",
+          "Quando fai il giudice con te stesso, che frase ti ripeti?"
+        ],
+        "limiti": "Il metodo dell'autore è nato e studiato soprattutto nelle scuole: le prove per l'uso individuale da adulti, solo con un libro, sono meno dirette. Quale strategia funzioni varia con persona, cultura e situazione. Nominare un'emozione non basta quando tristezza, ansia o rabbia durano settimane, ti impediscono di dormire o lavorare, o compaiono pensieri di farti del male: in questi casi rivolgiti subito a un medico o a uno psicologo, e al numero di emergenza se c'è pericolo."
+      },
+      "fonti": [
+        {
+          "titolo": "Greater Good, intervista a Marc Brackett",
+          "url": "https://greatergood.berkeley.edu/article/item/how_to_become_a_scientist_of_your_own_emotions"
+        },
+        {
+          "titolo": "Wikipedia, Marc Brackett",
+          "url": "https://en.wikipedia.org/wiki/Marc_Brackett"
+        }
+      ]
+    }
+  ]
+}

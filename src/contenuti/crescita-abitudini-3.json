@@ -1,0 +1,57 @@
+{
+  "area": {
+    "id": "crescita",
+    "nome": "Crescita personale"
+  },
+  "skills": [
+    {
+      "id": "abitudini",
+      "nome": "Abitudini",
+      "descrizione": "Costruire comportamenti che partono senza doverti convincere ogni volta"
+    }
+  ],
+  "pagine": [
+    {
+      "id": "crescita-abitudini-3",
+      "skill": "abitudini",
+      "livello": 3,
+      "titolo": "Diagnostica l'ostacolo prima di scegliere la tecnica",
+      "libro": {
+        "titolo": "How to Change",
+        "autore": "Katy Milkman",
+        "anno": 2021
+      },
+      "paragrafi": [
+        "Se applichi la stessa tecnica a ogni abitudine, prima o poi ti blocchi. Katy Milkman, che studia il cambiamento di comportamento alla Wharton, propone di ragionare come davanti a un guasto: prima capisci che cosa ti ferma, poi scegli lo strumento adatto. Dimenticare, rimandare perché l'attività è noiosa, cedere a un impulso e non credersi capaci sono problemi diversi. Un promemoria risolve il primo e non fa quasi nulla contro il terzo.",
+        "Per dimenticanze e rinvii vaghi serve un piano che leghi un segnale preciso a un'azione precisa: martedì alle 8, appena lasciati i figli, chiamo lo studio medico. Hai già deciso quando, dove e come, e al momento giusto non devi rinegoziare. Raccontare il piano a qualcuno aggiunge un controllo esterno.",
+        "Quando l'ostacolo è che il compito è sgradevole, prova ad accoppiarlo a un piacere. Milkman ascoltava certi audiolibri soltanto in palestra, così la voglia di sapere come andava avanti la storia la portava ad allenarsi. Tu puoi riservare una serie alla stiratura o il tuo caffè preferito alla contabilità. La regola è che il piacere resti disponibile solo lì.",
+        "Quando invece sai che l'impulso del momento vincerà, legati le mani in anticipo con un vincolo: soldi che perdi se salti, con un arbitro che verifica, oppure risparmi bloccati fino a una data. Pochi lo fanno perché sembra strano punirsi da soli, ma il principio è sensato: usi la lucidità di oggi per proteggere la persona stanca di domani.",
+        "Se il problema è la fiducia, c'è una mossa controintuitiva: dai tu un consiglio a chi ha la stessa difficoltà. Ricerche richiamate da Milkman suggeriscono che aiutare qualcun altro può sostenere la tua motivazione più che ricevere indicazioni. E puoi copiare con metodo: cerca chi è già riuscito dove vuoi arrivare, chiedigli come fa in concreto e adotta ciò che si adatta alla tua vita.",
+        "Infine scegli il momento. Un lunedì, un compleanno, il primo del mese o un rientro dalle ferie ti fanno sentire che comincia un capitolo nuovo, e questo spinge a iniziare. Non basta però a continuare: per quello servono gli strumenti di prima, tenuti attivi nel tempo, come una cura di mantenimento."
+      ],
+      "azione": "Prendi un obiettivo fermo da settimane, scrivi in una frase quale ostacolo lo blocca (dimenticanza, noia, impulso o sfiducia) e applica solo lo strumento corrispondente.",
+      "approfondimento": {
+        "paragrafi": [
+          "Gli effetti reali sono utili ma non magici. In uno studio di circa nove settimane su 226 tra studenti e dipendenti universitari, chi poteva ascoltare certi audiolibri solo in palestra all'inizio ci andò il 51 per cento più spesso del gruppo di controllo. Il vantaggio però calò con il tempo, soprattutto dopo la pausa del Ringraziamento. La lezione pratica: una tecnica va rinnovata (storia nuova, vincolo nuovo) e va prevista la ripartenza dopo le interruzioni. Anche il ritorno dalle ferie va messo in agenda.",
+          "Esempio: vuoi studiare inglese. Se ti scordi, fissa l'ora e l'aggancio. Se ti annoia, studia con una serie che guardi solo così. Se la sera crolli e rimandi, sposta la sessione e prendi un impegno con un compagno. Cambiando ostacolo cambi strumento, anche se l'obiettivo resta identico.",
+          "Esercizio di 7 giorni. Giorno 1: scegli l'obiettivo e fai la diagnosi. Giorno 2: scrivi il piano con giorno, ora e luogo. Giorno 3: aggiungi un accoppiamento piacevole o un vincolo. Giorni 4-6: esegui e annota cosa ti ha quasi fermato. Giorno 7: spiega il tuo metodo a un amico che vuole la stessa cosa e correggi un punto."
+        ],
+        "domande": [
+          "Stai combattendo la noia con la disciplina, o una dimenticanza con la motivazione?",
+          "Quale interruzione prevedibile rischia di azzerare i tuoi progressi, e come riparti?"
+        ],
+        "limiti": "Molte prove riguardano comportamenti facili da misurare (palestra, vaccini, fumo) e periodi limitati, spesso con effetti che si attenuano. I vincoli con penali possono costarti denaro e alimentare l'autocritica: usa cifre che puoi permetterti di perdere ed evitali se hai un rapporto difficile con cibo, esercizio o soldi."
+      },
+      "fonti": [
+        {
+          "titolo": "Knowledge at Wharton, intervista a Katy Milkman su How to Change",
+          "url": "https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/want-to-get-unstuck-how-science-can-help/"
+        },
+        {
+          "titolo": "Milkman, Minson, Volpp, studio sul temptation bundling (PMC)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4381662/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "area": {
+    "id": "crescita",
+    "nome": "Crescita personale"
+  },
+  "skills": [
+    {
+      "id": "comunicazione",
+      "nome": "Comunicazione",
+      "descrizione": "Ascoltare, farsi capire e reggere le conversazioni che contano"
+    }
+  ],
+  "pagine": [
+    {
+      "id": "crescita-comunicazione-2",
+      "skill": "comunicazione",
+      "livello": 2,
+      "titolo": "Capisci che conversazione state facendo",
+      "libro": {
+        "titolo": "Supercommunicators",
+        "autore": "Charles Duhigg",
+        "anno": 2024
+      },
+      "paragrafi": [
+        "Torni a casa e racconti una giornata orribile. L'altra persona, con le migliori intenzioni, ti propone tre soluzioni. Ti irriti, lei non capisce perché. Per il giornalista Charles Duhigg è l'esempio tipico di due persone che stanno facendo conversazioni diverse nello stesso momento. Nessuno dei due ha torto: chiedono e offrono cose diverse.",
+        "Lui ne distingue tre. In quella pratica si decide o si risolve qualcosa: che fare, quando, come. In quella emotiva si condivide uno stato d'animo e si cerca comprensione, non una riparazione. In quella sociale c'entrano le identità: come ti vedi, come pensi che ti vedano, a quali gruppi appartieni. Una stessa discussione può passare da una all'altra in pochi minuti. Un confronto sui turni al lavoro parte pratico e diventa sociale appena qualcuno sente che lo trattano come l'ultimo arrivato.",
+        "La mossa chiave è riconoscere il tipo in corso e rispondere sullo stesso piano, per poi spostarsi insieme se serve. Se non è chiaro, chiedilo senza cerimonie: vuoi un parere o ti serve solo sfogarti? Ascolta anche i segnali indiretti: il tono, ciò su cui l'altro insiste, il momento in cui cambia registro. Rispondere sullo stesso piano non vuol dire imitare l'umore: se l'altro è agitato, ti serve restare calmo mentre mostri di prendere sul serio ciò che sente.",
+        "Per andare oltre la superficie, usa domande che toccano valori, convinzioni ed esperienze. Invece di chiedere che lavoro fai, puoi chiedere che cosa ti ha portato lì o che cosa ti piace davvero di quello che fai. Poi fai domande di seguito: mostrano che la risposta è arrivata e che ti interessa il seguito. Funzionano meglio se sei disposto a rispondere anche tu, con la stessa sincerità, quando la domanda ti torna indietro.",
+        "Quando l'argomento scotta, applica il ciclo di comprensione. Primo, fai una domanda. Secondo, ripeti con parole tue ciò che hai capito. Terzo, chiedi se hai capito bene, e se la risposta è no ricomincia. Non stai concedendo ragione. Stai dimostrando di aver ricevuto il messaggio, e questo abbassa il bisogno di ripeterlo più forte. Solo dopo la conferma porta il tuo punto: arriva a qualcuno che non deve più lottare per essere ascoltato. Tieni la riformulazione corta e senza interpretazioni aggiunte."
+      ],
+      "azione": "Oggi, prima di dare un consiglio a qualcuno, chiedigli se vuole soluzioni o ascolto e rispetta la risposta.",
+      "approfondimento": {
+        "paragrafi": [
+          "Nei conflitti Duhigg osserva che spesso, oltre al non sentirsi ascoltati, c'è una lotta per il controllo. Invece di controllare l'altro, controllate insieme qualcosa: te stesso (fai una pausa prima di rispondere), il contesto (non discutere a mezzanotte) e i confini del tema (un problema per volta, senza rovesciare sul tavolo anni di arretrati). Prepararsi aiuta: l'autore cita ricerche secondo cui annotare qualche argomento prima di parlare con uno sconosciuto riduce l'ansia.",
+          "Esempio. Il tuo socio dice: non mi avvisi mai delle modifiche. Tu: se capisco bene, ti sei trovato davanti al cliente senza sapere del cambio, e ti ha messo in imbarazzo. È così? Lui precisa che il peggio è sembrare escluso. La conversazione era sociale, non organizzativa. La soluzione ora è diversa: coinvolgerlo prima delle decisioni, non solo avvisarlo dopo.",
+          "Esercizio di 7 giorni. Giorni 1-2: dopo ogni scambio importante annota di che tipo era per te e per l'altro. Giorni 3-4: fai una domanda profonda al giorno. Giorni 5-6: usa il ciclo di comprensione in un disaccordo piccolo. Giorno 7: scegli la conversazione andata peggio e riscrivi la tua prima risposta."
+        ],
+        "domande": [
+          "Qual è il tuo tipo predefinito quando qualcuno ti porta un problema?",
+          "In quale discussione ricorrente stai trattando come pratico qualcosa che riguarda l'identità?"
+        ],
+        "limiti": "Il libro è un lavoro giornalistico che mette insieme studi diversi e storie esemplari: la divisione in tre conversazioni è una mappa utile, non una classificazione dimostrata del cervello. I confini tra i tipi sono sfumati. Ripetere le parole altrui in modo meccanico suona come una tecnica da manuale e può irritare: usalo quando c'è davvero qualcosa da chiarire."
+      },
+      "fonti": [
+        {
+          "titolo": "Stanford GSB, intervista a Duhigg sui supercomunicatori",
+          "url": "https://gsb.stanford.edu/insights/good-great-what-makes-supercommunicator"
+        }
+      ]
+    }
+  ]
+}

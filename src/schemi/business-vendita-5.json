@@ -1,0 +1,12 @@
+{"schemi": [{
+  "id": "business-vendita-5",
+  "mappa": {
+    "centro": "Valore da dimostrare",
+    "rami": [
+      {"nome": "Tre promesse", "punti": ["Tutti i vantaggi", "Le differenze a favore", "Una o due decisive"]},
+      {"nome": "Confronto", "punti": ["Con l'alternativa migliore", "Parità o differenza"]},
+      {"nome": "Calcolo", "punti": ["Equazione scritta a parole", "Numeri del cliente"]},
+      {"nome": "Prove", "punti": ["Casi di clienti serviti", "Misura dopo la vendita"]}
+    ]
+  }
+}]}

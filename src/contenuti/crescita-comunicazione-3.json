@@ -1,0 +1,52 @@
+{
+  "area": {
+    "id": "crescita",
+    "nome": "Crescita personale"
+  },
+  "skills": [
+    {
+      "id": "comunicazione",
+      "nome": "Comunicazione",
+      "descrizione": "Ascoltare, farsi capire e reggere le conversazioni che contano"
+    }
+  ],
+  "pagine": [
+    {
+      "id": "crescita-comunicazione-3",
+      "skill": "comunicazione",
+      "livello": 3,
+      "titolo": "Nelle conversazioni difficili cerca il contributo, non il colpevole",
+      "libro": {
+        "titolo": "Difficult Conversations",
+        "autore": "Douglas Stone, Bruce Patton, Sheila Heen",
+        "anno": 1999
+      },
+      "paragrafi": [
+        "Chiedere un aumento, dire a un genitore che certe battute ti feriscono, affrontare un socio che consegna in ritardo. Per gli autori, legati al progetto di negoziazione di Harvard, in ciascuno di questi casi si svolgono tre conversazioni insieme. Una riguarda che cosa è successo e di chi è la responsabilità. Una riguarda le emozioni. La terza è silenziosa e riguarda te: che cosa dice questa faccenda sul tuo valore, sulla tua competenza, sul tuo essere una brava persona. Se prepari solo la prima, le altre due ti colgono alla sprovvista.",
+        "Nella prima, l'errore più comune è dedurre l'intenzione dall'effetto: mi ha ferito, quindi voleva ferirmi. Tu conosci l'effetto, non l'intenzione. Separali: descrivi che cosa ti ha causato quel gesto e chiedi che cosa aveva in mente. Vale al contrario: aver avuto buone intenzioni non cancella il danno, e conviene riconoscerlo prima di spiegarti. La stessa frase può essere stata distratta, goffa o difensiva senza essere cattiva.",
+        "Il secondo passaggio è sostituire la colpa con il contributo. La colpa chiede chi ha sbagliato e produce difesa. Il contributo chiede che cosa ha fatto ciascuno perché si arrivasse qui, te compreso: una scadenza mai ripetuta, un silenzio, un messaggio ambiguo. Ammettere la tua parte non significa dire che sia tutto colpa tua. Guardare l'insieme dei contributi serve a decidere che cosa cambiare la prossima volta, che è l'unica parte su cui potete ancora agire.",
+        "Le emozioni non dette non spariscono: escono nel tono, nel sarcasmo, nella freddezza. Nominale con precisione e in prima persona. Sono preoccupato e un po' deluso è diverso da sei un irresponsabile, che è un giudizio travestito. Quanto all'identità, il pericolo è il tutto o niente: o sono competente o sono un disastro. Puoi reggere due cose insieme: hai lavorato bene e hai commesso quell'errore.",
+        "Per aprire, non partire dalla tua versione. Descrivi la situazione come farebbe un osservatore neutrale: vediamo in modo diverso come gestire le scadenze, vorrei capire come la vivi e dirti come la vivo io. Poi ascolta con curiosità, riformula, e porta la tua storia. Finché l'altro non si sente compreso, difficilmente si muove. Se la discussione torna sulle accuse, riportala con calma su ciò che ognuno ha visto, provato e potrebbe fare diversamente."
+      ],
+      "azione": "Scegli una conversazione che rimandi e scrivi la frase di apertura come la direbbe un osservatore neutrale, senza colpe né aggettivi sulle persone.",
+      "approfondimento": {
+        "paragrafi": [
+          "Prima di parlare chiediti se è il caso. Parte del problema può stare dentro di te, e allora la conversazione non lo risolve. Chiarisci lo scopo: cambiare l'altro di solito non è realistico, mentre capire la sua versione, esprimere la tua e cercare insieme una soluzione lo sono. Se decidi di lasciar perdere, fallo sapendo perché. Anche rinunciare è una scelta legittima, se non continui poi a farla pesare con il silenzio o le frecciate.",
+          "Esempio. Invece di dire consegni sempre tardi e mi metti nei guai, prova: sulle ultime due consegne ci siamo trovati stretti; credo di avere contribuito non fissando date intermedie, e vorrei capire che cosa è successo dal tuo lato. La seconda versione non nasconde il problema: lo rende discutibile.",
+          "Esercizio di 7 giorni. Giorno 1: scegli il caso. Giorno 2: scrivi le tre conversazioni su tre colonne. Giorno 3: elenca il contributo di entrambi. Giorno 4: separa ciò che sai da ciò che supponi sulle intenzioni. Giorno 5: individua che cosa temi che questo dica di te. Giorno 6: prova l'apertura ad alta voce. Giorno 7: fissa il momento e parla, con l'obiettivo di imparare qualcosa prima di convincere."
+        ],
+        "domande": [
+          "Quale intenzione stai attribuendo all'altro senza averla verificata?",
+          "Che cosa temi che questa conversazione riveli su di te?"
+        ],
+        "limiti": "Il metodo presuppone che entrambi possano parlare senza pericolo. Con violenza, minacce, molestie o forti squilibri di potere, cercare il contributo reciproco può far ricadere responsabilità su chi subisce: lì servono tutele, persone competenti e a volte vie formali. Il libro nasce dall'esperienza di consulenza e negoziazione più che da esperimenti controllati sull'intero metodo."
+      },
+      "fonti": [
+        {
+          "titolo": "Beyond Intractability, sintesi di Difficult Conversations",
+          "url": "https://www.beyondintractability.org/bksum/stone-difficult"
+        }
+      ]
+    }
+  ]
+}

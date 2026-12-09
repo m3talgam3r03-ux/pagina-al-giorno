@@ -1,0 +1,38 @@
+{
+  "area": {"id": "business", "nome": "Business e soldi"},
+  "skills": [{"id": "negoziazione", "nome": "Negoziazione", "descrizione": "Arrivare ad accordi buoni senza svendere né rompere i rapporti"}],
+  "pagine": [
+    {
+      "id": "business-negoziazione-2",
+      "skill": "negoziazione",
+      "livello": 2,
+      "titolo": "Parla per primo, con tre offerte equivalenti",
+      "libro": {"titolo": "Negotiate Without Fear", "autore": "Victoria Medvec", "anno": 2021},
+      "paragrafi": [
+        "Molti trattano al ribasso prima ancora di sedersi, per due paure: perdere l'affare e rovinare il rapporto. Victoria Medvec, docente alla Kellogg School e consulente, sostiene che quella paura si riduce con la preparazione. Il suo percorso va dalla scelta dei temi fino al modo di concedere, e ha una mossa caratteristica: fare tu la prima offerta, e farne più di una insieme.",
+        "Si comincia allargando il tavolo. Se si discute solo il prezzo, ogni euro guadagnato da uno è perso dall'altro. Elenca invece tutte le questioni possibili in una matrice dei temi: scadenze, durata, volumi, pagamenti, assistenza, esclusiva, formazione. Chiediti quali servono ai tuoi obiettivi, quali risolvono un problema della controparte e quali ti distinguono dai concorrenti. Più temi significano più scambi.",
+        "Poi fissa tre punti. La tua alternativa se non si chiude, da costruire prima. Il punto di riserva, cioè la soglia oltre la quale è meglio rinunciare. L'obiettivo, che deve essere ambizioso ma difendibile. Studia anche le debolezze dell'alternativa altrui: se il cliente può comprare altrove ma con tre mesi di attesa, il tuo messaggio deve parlare di tempi.",
+        "A questo punto presenta contemporaneamente due o tre pacchetti che per te valgono lo stesso ma sono composti diversamente. Per esempio: canone più basso con contratto di due anni; canone medio con un anno e pagamento anticipato; canone più alto con disdetta libera e assistenza rapida. La ricerca di Medvec e Galinsky su queste offerte multiple indica tre vantaggi: si crea più valore, chi propone riesce a ottenerne di più e viene percepito come più flessibile. In più, le reazioni ti rivelano le priorità dell'altro senza interrogarlo.",
+        "Contano anche canale e margine. Il consiglio è presentare le proposte a voce, di persona o in videochiamata, così vedi le reazioni e correggi il tiro, invece di spedire un documento e aspettare. E lascia spazio per concedere: se apri esattamente alla tua soglia, non ti resta nulla da dare. Concedi sui temi che per te pesano poco e per l'altro molto, chiedendo ogni volta qualcosa in cambio.",
+        "La prima offerta ancora la discussione, quindi va accompagnata da una motivazione legata a un bisogno della controparte, non ai tuoi costi."
+      ],
+      "azione": "Per la prossima proposta crea tre versioni che accetteresti con uguale soddisfazione, variando almeno tre temi oltre al prezzo.",
+      "approfondimento": {
+        "paragrafi": [
+          "Per controllare che le offerte siano davvero equivalenti, dai un punteggio a ogni opzione di ogni tema, per esempio in euro di valore per te: anticipo del pagamento più 300, consegna urgente meno 500. La somma dei tre pacchetti deve coincidere e superare la soglia di riserva. Se uno dei tre è chiaramente peggiore per te, qualcuno sceglierà proprio quello.",
+          "Attenzione alla scelta selettiva: l'altro può prendere il prezzo del primo pacchetto e le condizioni del terzo. Rispondi che le voci sono collegate e che puoi modificarne una solo riequilibrando le altre.",
+          "Esercizio di 7 giorni. Giorno 1: elenca almeno otto temi di una trattativa reale. Giorno 2: ordinali per importanza, tua e presunta altrui. Giorno 3: scrivi alternativa, soglia e obiettivo. Giorno 4: assegna i punteggi. Giorno 5: componi tre pacchetti. Giorno 6: prova ad alta voce la motivazione con qualcuno. Giorno 7: presentali, ascolta quale commentano di più e annota che cosa ti dice delle priorità. Se li rifiutano tutti, non abbassare subito il prezzo: chiedi quale si avvicina di più e che cosa manca, poi componi una seconda terna con lo stesso valore complessivo per te."
+        ],
+        "domande": [
+          "Su quale tema, diverso dal prezzo, potresti concedere quasi senza costo?",
+          "Hai una soglia scritta, o la decidi sotto pressione?"
+        ],
+        "limiti": "Partire per primi è rischioso se non conosci il mercato: puoi chiedere molto meno di quanto avresti ottenuto, o sparare così alto da chiudere il dialogo. Le offerte multiple richiedono più temi trattabili e troppe opzioni confondono. Il contenuto del libro è stato verificato su descrizione, indice e ricerca collegata, non sul testo completo."
+      },
+      "fonti": [
+        {"titolo": "Wiley, scheda e indice di Negotiate Without Fear", "url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/negotiate-without-fear-978-1-119-71909-0"},
+        {"titolo": "Harvard PON, vantaggi delle offerte multiple", "url": "https://www.pon.harvard.edu/daily/dealmaking-daily/the-benefits-of-multiple-offers/"}
+      ]
+    }
+  ]
+}

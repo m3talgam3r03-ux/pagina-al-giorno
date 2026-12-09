@@ -1,0 +1,101 @@
+{
+ "citazioni": [],
+ "video": [
+  {
+   "id": "2tM1LFFxeKg",
+   "titolo": "What makes muscles grow? - Jeffrey Siegel",
+   "area": "sport",
+   "skill": "forza"
+  },
+  {
+   "id": "dJIw-hljICY",
+   "titolo": "The Wonder of Weightlifting | Jaime Seeman | TED",
+   "area": "sport",
+   "skill": "forza"
+  },
+  {
+   "id": "LkXwfTsqQgQ",
+   "titolo": "Muscle matters: Dr Brendan Egan at TEDxUCD",
+   "area": "sport",
+   "skill": "forza"
+  },
+  {
+   "id": "VVL-8zr2hk4",
+   "titolo": "How your muscular system works - Emma Bryce",
+   "area": "sport",
+   "skill": "forza"
+  },
+  {
+   "id": "1m-QVlZw46w",
+   "titolo": "Il lato oscuro dell’endurance  | Gabriele Ferretti | TEDxBergamo",
+   "area": "sport",
+   "skill": "resistenza"
+  },
+  {
+   "id": "b-iGZPtWXzE",
+   "titolo": "Are we born to run? | Christopher McDougall",
+   "area": "sport",
+   "skill": "resistenza"
+  },
+  {
+   "id": "5CSDIcUsIJk",
+   "titolo": "What I learned when I conquered the world's toughest triathlon | Minda Dentler",
+   "area": "sport",
+   "skill": "resistenza"
+  },
+  {
+   "id": "rLsimrBoYXc",
+   "titolo": "The surprising reason our muscles get tired - Christian Moro",
+   "area": "sport",
+   "skill": "resistenza"
+  },
+  {
+   "id": "S_xRV5AVL1o",
+   "titolo": "Fallimento e successo nello sport | Sofia Goggia | TEDxLUISS",
+   "area": "sport",
+   "skill": "mentalita-atleta"
+  },
+  {
+   "id": "oBdQXxZjAZA",
+   "titolo": "La vittoria che nessuna sconfitta può portarti via | Luca Dotto | TEDxForteDeiMarmi",
+   "area": "sport",
+   "skill": "mentalita-atleta"
+  },
+  {
+   "id": "Vjx0R-YPXS4",
+   "titolo": "Lo sport che ci trasforma | Mauro Berruto | TEDxTorino",
+   "area": "sport",
+   "skill": "mentalita-atleta"
+  },
+  {
+   "id": "iIne-UO7wUo",
+   "titolo": "An Olympic Champion's Mindset for Overcoming Fear | Allyson Felix | TED",
+   "area": "sport",
+   "skill": "mentalita-atleta"
+  },
+  {
+   "id": "g1pb2aK2we4",
+   "titolo": "How stretching actually changes your muscles - Malachy McHugh",
+   "area": "sport",
+   "skill": "recupero"
+  },
+  {
+   "id": "ZGNN4EPJzGk",
+   "titolo": "The real reason why we are tired and what to do about it | Saundra Dalton-Smith | TEDxAtlanta",
+   "area": "sport",
+   "skill": "recupero"
+  },
+  {
+   "id": "pDJKAvstfjg",
+   "titolo": "Recovery from Injury is a Mental Game | Chenhao \"Tiger\" Mou | TEDxSacredHeartSchoolsAtherton",
+   "area": "sport",
+   "skill": "recupero"
+  },
+  {
+   "id": "BN9yqF6Um98",
+   "titolo": "How long should your naps be? - Sara C. Mednick",
+   "area": "sport",
+   "skill": "recupero"
+  }
+ ]
+}

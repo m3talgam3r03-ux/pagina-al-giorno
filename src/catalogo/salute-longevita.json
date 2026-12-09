@@ -1,0 +1,342 @@
+{
+ "area": "salute",
+ "skill": "longevita",
+ "libri": [
+  {
+   "titolo": "Outlive",
+   "autore": "Peter Attia",
+   "anno": 2023,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Come un medico ragiona su prevenzione delle malattie croniche."
+  },
+  {
+   "titolo": "The Blue Zones",
+   "autore": "Dan Buettner",
+   "anno": 2008,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Abitudini osservate in comunità con molti centenari."
+  },
+  {
+   "titolo": "Ageless",
+   "autore": "Andrew Steele",
+   "anno": 2020,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Cosa studia la biologia sull'invecchiamento e come intervenire."
+  },
+  {
+   "titolo": "The Telomere Effect",
+   "autore": "Elizabeth Blackburn",
+   "anno": 2017,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Cosa sono i telomeri e come vengono studiati."
+  },
+  {
+   "titolo": "Successful Aging",
+   "autore": "John W. Rowe",
+   "anno": 1998,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "I risultati di un grande studio sull'invecchiare bene."
+  },
+  {
+   "titolo": "Being Mortal",
+   "autore": "Atul Gawande",
+   "anno": 2014,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Medicina, fragilità e scelte nell'ultima parte della vita."
+  },
+  {
+   "titolo": "How and Why We Age",
+   "autore": "Leonard Hayflick",
+   "anno": 1994,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "I fondamenti biologici dell'invecchiamento cellulare."
+  },
+  {
+   "titolo": "The 100-Year Life",
+   "autore": "Lynda Gratton",
+   "anno": 2016,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Come ripensare lavoro e tappe di vite più lunghe."
+  },
+  {
+   "titolo": "Aging with Grace",
+   "autore": "David Snowdon",
+   "anno": 2001,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Lo studio sulle suore su invecchiamento e demenza."
+  },
+  {
+   "titolo": "Breaking the Age Code",
+   "autore": "Becca Levy",
+   "anno": 2022,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Come i pregiudizi sull'età influenzano chi invecchia."
+  },
+  {
+   "titolo": "Younger Next Year",
+   "autore": "Chris Crowley",
+   "anno": 2004,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Il ruolo del movimento regolare dopo i cinquant'anni."
+  },
+  {
+   "titolo": "Exercised",
+   "autore": "Daniel E. Lieberman",
+   "anno": 2020,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Una visione evolutiva di attività fisica e riposo."
+  },
+  {
+   "titolo": "Keep Sharp",
+   "autore": "Sanjay Gupta",
+   "anno": 2021,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Cosa si sa sul mantenere attivo il cervello."
+  },
+  {
+   "titolo": "Spring Chicken",
+   "autore": "Bill Gifford",
+   "anno": 2015,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Inchiesta tra scienza seria e promesse anti-età."
+  },
+  {
+   "titolo": "Why We Die",
+   "autore": "Venki Ramakrishnan",
+   "anno": 2024,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Un premio Nobel esamina la scienza dell'invecchiare e morire."
+  },
+  {
+   "titolo": "The Longevity Project",
+   "autore": "Howard S. Friedman",
+   "anno": 2011,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Tratti e percorsi di vita seguiti per ottant'anni."
+  },
+  {
+   "titolo": "Super Agers",
+   "autore": "Eric Topol",
+   "anno": 2025,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Le evidenze attuali sull'invecchiare senza malattie croniche."
+  },
+  {
+   "titolo": "Elderhood",
+   "autore": "Louise Aronson",
+   "anno": 2019,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Una geriatra ripensa la vecchiaia e la sua cura."
+  },
+  {
+   "titolo": "The Good Life",
+   "autore": "Robert Waldinger",
+   "anno": 2023,
+   "livello": 1,
+   "famoso": true,
+   "cosa_impari": "Lo studio di Harvard su relazioni e vita adulta."
+  },
+  {
+   "titolo": "La Vieillesse",
+   "autore": "Simone de Beauvoir",
+   "anno": 1970,
+   "livello": 3,
+   "famoso": true,
+   "cosa_impari": "Un'analisi filosofica e sociale della condizione degli anziani."
+  },
+  {
+   "titolo": "Cato Maior de Senectute",
+   "autore": "Marcus Tullius Cicero",
+   "anno": -44,
+   "livello": 2,
+   "famoso": true,
+   "cosa_impari": "Un dialogo classico su come guardare alla vecchiaia."
+  },
+  {
+   "titolo": "Time of Our Lives",
+   "autore": "Tom Kirkwood",
+   "anno": 1999,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "La teoria del soma usa e getta spiegata dall'autore."
+  },
+  {
+   "titolo": "The Biology of Senescence",
+   "autore": "Alex Comfort",
+   "anno": 1956,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Un testo storico che ha ordinato la gerontologia biologica."
+  },
+  {
+   "titolo": "Longevity, Senescence, and the Genome",
+   "autore": "Caleb E. Finch",
+   "anno": 1990,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Confronto tra specie su geni e invecchiamento."
+  },
+  {
+   "titolo": "Biology of Aging",
+   "autore": "Roger B. McDonald",
+   "anno": 2013,
+   "livello": 3,
+   "famoso": false,
+   "cosa_impari": "Manuale universitario sui meccanismi biologici dell'invecchiamento."
+  },
+  {
+   "titolo": "Why We Age",
+   "autore": "Steven N. Austad",
+   "anno": 1997,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Cosa insegna l'evoluzione sulla durata della vita."
+  },
+  {
+   "titolo": "Methuselah's Zoo",
+   "autore": "Steven N. Austad",
+   "anno": 2022,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Cosa mostrano gli animali longevi ai ricercatori."
+  },
+  {
+   "titolo": "The Quest for Immortality",
+   "autore": "S. Jay Olshansky",
+   "anno": 2001,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Distinguere la ricerca sull'invecchiamento dalle promesse commerciali."
+  },
+  {
+   "titolo": "Gopler ældes baglæns",
+   "autore": "Nicklas Brendborg",
+   "anno": 2021,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Curiosità biologiche sulla longevità da un ricercatore danese."
+  },
+  {
+   "titolo": "The Longevity Imperative",
+   "autore": "Andrew J. Scott",
+   "anno": 2024,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Effetti economici e sociali di popolazioni più longeve."
+  },
+  {
+   "titolo": "A Long Bright Future",
+   "autore": "Laura L. Carstensen",
+   "anno": 2009,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Come società e individui possono prepararsi a vite lunghe."
+  },
+  {
+   "titolo": "Extra Life",
+   "autore": "Steven Johnson",
+   "anno": 2021,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Le innovazioni che hanno allungato l'aspettativa di vita."
+  },
+  {
+   "titolo": "Borrowed Time",
+   "autore": "Sue Armstrong",
+   "anno": 2019,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Interviste ai ricercatori che studiano perché invecchiamo."
+  },
+  {
+   "titolo": "Growing Young",
+   "autore": "Marta Zaraska",
+   "anno": 2020,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Studi su relazioni, ottimismo e durata della vita."
+  },
+  {
+   "titolo": "Merchants of Immortality",
+   "autore": "Stephen S. Hall",
+   "anno": 2003,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Storia, scienza e affari della ricerca sull'allungare la vita."
+  },
+  {
+   "titolo": "The Mature Mind",
+   "autore": "Gene D. Cohen",
+   "anno": 2005,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Capacità del cervello che si sviluppano con l'età."
+  },
+  {
+   "titolo": "This Chair Rocks",
+   "autore": "Ashton Applewhite",
+   "anno": 2016,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Riconoscere e contestare la discriminazione basata sull'età."
+  },
+  {
+   "titolo": "Natural Causes",
+   "autore": "Barbara Ehrenreich",
+   "anno": 2018,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Critica all'ossessione di controllare corpo e invecchiamento."
+  },
+  {
+   "titolo": "L'asso nella manica a brandelli",
+   "autore": "Rita Levi-Montalcini",
+   "anno": 1998,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Il cervello anziano e le sue risorse creative."
+  },
+  {
+   "titolo": "De senectute",
+   "autore": "Norberto Bobbio",
+   "anno": 1996,
+   "livello": 2,
+   "famoso": false,
+   "cosa_impari": "Riflessioni autobiografiche di un filosofo sulla vecchiaia."
+  },
+  {
+   "titolo": "Lettera a un bambino che vivrà fino a 100 anni",
+   "autore": "Edoardo Boncinelli",
+   "anno": 2010,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "La scienza spiega come si è allungata la vita."
+  },
+  {
+   "titolo": "La chaleur du cœur empêche nos corps de rouiller",
+   "autore": "Marie de Hennezel",
+   "anno": 2008,
+   "livello": 1,
+   "famoso": false,
+   "cosa_impari": "Uno sguardo psicologico francese sul vivere la vecchiaia."
+  }
+ ]
+}

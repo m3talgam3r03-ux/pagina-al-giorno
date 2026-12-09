@@ -1,0 +1,24 @@
+{"schemi": [{
+  "id": "business-vendita-4",
+  "mappa": {
+    "centro": "Vendere insegnando",
+    "rami": [
+      {"nome": "Insegna", "punti": ["Un costo che non vede", "Prove ed esempi concreti"]},
+      {"nome": "Adatta", "punti": ["Il titolare guarda il margine", "L'operativo guarda i tempi"]},
+      {"nome": "Guida", "punti": ["Parla di soldi", "Chiedi un passo preciso"]},
+      {"nome": "Attenzione", "punti": ["Fermezza non è aggressività", "Serve conoscere il settore"]}
+    ]
+  },
+  "grafico": {
+    "tipo": "passi",
+    "titolo": "Ordine della conversazione",
+    "voci": [
+      {"etichetta": "Osservazione sorprendente"},
+      {"etichetta": "Dati o esempi"},
+      {"etichetta": "Conseguenze per la sua attività"},
+      {"etichetta": "Modo di intervenire"},
+      {"etichetta": "Il tuo ruolo"}
+    ],
+    "dal_testo": "osservazione sorprendente, dati o esempi che la sostengono, conseguenze per la sua attività, modo di intervenire, e solo alla fine il tuo ruolo"
+  }
+}]}

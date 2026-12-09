@@ -1,0 +1,9 @@
+{"schemi": [{
+  "id": "salute-alimentazione-5",
+  "mappa": {"centro": "Bilancio di energia", "rami": [
+    {"nome": "Scoperta", "punti": ["Hadza molto attivi", "Consumo simile ai sedentari"]},
+    {"nome": "Compensazione", "punti": ["Il corpo risparmia altrove", "Il totale cresce meno"]},
+    {"nome": "Due strumenti", "punti": ["Cibo: leva principale sul peso", "Movimento: salute e umore"]},
+    {"nome": "Cautele", "punti": ["Modello ancora discusso", "Medico prima di diete drastiche"]}
+  ]}
+}]}

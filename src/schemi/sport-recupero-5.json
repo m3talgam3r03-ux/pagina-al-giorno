@@ -1,0 +1,12 @@
+{"schemi": [{
+  "id": "sport-recupero-5",
+  "mappa": {
+    "centro": "Bilancio stress-recupero",
+    "rami": [
+      {"nome": "Stress totale", "punti": ["Allenamento e gara", "Lavoro, studio, famiglia"]},
+      {"nome": "Recupero", "punti": ["Sonno e pasti", "Pause e svago"]},
+      {"nome": "Monitorare", "punti": ["Pochi voti, sempre uguali", "Conta la tendenza"]},
+      {"nome": "Dal medico", "punti": ["Stanchezza che non passa", "Umore basso o infezioni ripetute"]}
+    ]
+  }
+}]}

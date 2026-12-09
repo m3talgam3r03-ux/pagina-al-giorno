@@ -1,0 +1,178 @@
+{
+ "schemi": [
+  {
+   "id": "sport-resistenza-1",
+   "mappa": {
+    "centro": "Corri piano",
+    "rami": [
+     {
+      "nome": "Perché",
+      "punti": [
+       "Ti stanchi di meno",
+       "Fai meglio le sedute dure"
+      ]
+     },
+     {
+      "nome": "Quanto piano",
+      "punti": [
+       "Riesci a dire frasi intere",
+       "Se serve, cammina"
+      ]
+     },
+     {
+      "nome": "Limiti",
+      "punti": [
+       "80 e 20 non è magico",
+       "Giudica su un mese"
+      ]
+     },
+     {
+      "nome": "Dal medico",
+      "punti": [
+       "Malattie o rischi per il cuore",
+       "Dolore al petto o svenimenti",
+       "Fiato corto in modo insolito"
+      ]
+     }
+    ]
+   },
+   "grafico": {
+    "tipo": "ciambella",
+    "titolo": "Come dividere il tempo di corsa",
+    "unita": "%",
+    "voci": [
+     {
+      "etichetta": "Facile",
+      "valore": 80
+     },
+     {
+      "etichetta": "Medio o forte",
+      "valore": 20
+     }
+    ],
+    "dal_testo": "circa l'ottanta per cento del tempo di corsa a bassa intensità e circa il venti per cento a intensità media o alta"
+   }
+  },
+  {
+   "id": "sport-resistenza-2",
+   "mappa": {
+    "centro": "Ogni corsa, uno scopo",
+    "rami": [
+     {
+      "nome": "Base",
+      "punti": [
+       "Tanta corsa facile",
+       "Una o due sedute mirate"
+      ]
+     },
+     {
+      "nome": "Il tuo ritmo",
+      "punti": [
+       "Parti da una gara recente",
+       "Con caldo o salite rallenta",
+       "È una stima, non una misura"
+      ]
+     },
+     {
+      "nome": "Non esagerare",
+      "punti": [
+       "Più forte non è meglio",
+       "Prima mesi di corsa regolare"
+      ]
+     },
+     {
+      "nome": "Dal medico",
+      "punti": [
+       "Dolori che tornano",
+       "Problemi di cuore",
+       "Ripresa dopo una malattia"
+      ]
+     }
+    ]
+   },
+   "grafico": {
+    "tipo": "passi",
+    "titolo": "Cinque ritmi, dal lento al veloce",
+    "voci": [
+     {
+      "etichetta": "Facile: riesci a parlare"
+     },
+     {
+      "etichetta": "Maratona: passo da gara lunga"
+     },
+     {
+      "etichetta": "Soglia: duro ma controllato"
+     },
+     {
+      "etichetta": "Intervallo: tratti di 3-5 minuti"
+     },
+     {
+      "etichetta": "Ripetizione: tratti brevi e veloci"
+     }
+    ],
+    "dal_testo": "organizza il lavoro in cinque ritmi, ciascuno con un compito"
+   }
+  },
+  {
+   "id": "sport-resistenza-3",
+   "mappa": {
+    "centro": "Leggi la fatica",
+    "rami": [
+     {
+      "nome": "L'idea",
+      "punti": [
+       "Il corpo ha limiti veri",
+       "La testa pesa sullo sforzo",
+       "Le teorie sono ancora discusse"
+      ]
+     },
+     {
+      "nome": "Aiuti",
+      "punti": [
+       "Frasi brevi e credibili",
+       "Sapere quanto manca",
+       "Parti con un passo sostenibile"
+      ]
+     },
+     {
+      "nome": "Fermati subito",
+      "punti": [
+       "Dolore al petto o dolore acuto",
+       "Confusione o quasi svenimento",
+       "Segni di colpo di calore"
+      ]
+     },
+     {
+      "nome": "Chiedi aiuto",
+      "punti": [
+       "Dopo lo stop, chiedi aiuto",
+       "Malattie: decidi lo sforzo col medico"
+      ]
+     }
+    ]
+   },
+   "grafico": {
+    "tipo": "passi",
+    "titolo": "Quando pensi di mollare",
+    "voci": [
+     {
+      "etichetta": "Controlla i segnali di allarme"
+     },
+     {
+      "etichetta": "Controlla respiro, passo, tecnica"
+     },
+     {
+      "etichetta": "Ripeti la tua frase"
+     },
+     {
+      "etichetta": "Vai per un tratto breve"
+     },
+     {
+      "etichetta": "Poi valuta di nuovo"
+     }
+    ],
+    "dal_testo": "controlla respiro, passo e tecnica, poi decidi di continuare per un tratto breve e definito"
+   }
+  }
+ ]
+}

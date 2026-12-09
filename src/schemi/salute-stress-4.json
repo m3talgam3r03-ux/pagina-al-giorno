@@ -1,0 +1,9 @@
+{"schemi": [{
+  "id": "salute-stress-4",
+  "mappa": {"centro": "Voce che rimugina", "rami": [
+    {"nome": "Distanza", "punti": ["Parlati con il tuo nome", "Consigliati come un amico"]},
+    {"nome": "Tempo", "punti": ["Come lo vedrai tra un anno", "Scrivi per mettere ordine"]},
+    {"nome": "Ambiente", "punti": ["Cammina nel verde", "Cerca qualcosa di vasto"]},
+    {"nome": "Chiedi aiuto", "punti": ["Se dura per settimane", "Pensieri di farti male: subito"]}
+  ]}
+}]}

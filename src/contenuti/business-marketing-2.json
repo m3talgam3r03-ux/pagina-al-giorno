@@ -1,0 +1,38 @@
+{
+  "area": {"id": "business", "nome": "Business e soldi"},
+  "skills": [{"id": "marketing", "nome": "Marketing", "descrizione": "Farti scegliere: posizionamento, crescita e verifiche"}],
+  "pagine": [
+    {
+      "id": "business-marketing-2",
+      "skill": "marketing",
+      "livello": 2,
+      "titolo": "Si cresce raggiungendo chi compra poco o mai",
+      "libro": {"titolo": "How Brands Grow", "autore": "Byron Sharp", "anno": 2010},
+      "paragrafi": [
+        "L'intuizione comune dice: coccola i clienti fedeli, scegli un segmento preciso, distinguiti, e crescerai. Byron Sharp, dell'istituto di ricerca Ehrenberg-Bass in Australia, guarda i dati di acquisto e arriva a conclusioni scomode. La più nota è la legge della doppia penalità: le marche piccole hanno molti meno clienti di quelle grandi, e quei pochi sono anche un po' meno fedeli. Non esiste, di regola, la piccola marca salvata da una tribù di devoti.",
+        "La conseguenza è che la quota di mercato aumenta soprattutto aumentando il numero di persone che comprano, cioè la penetrazione. La fedeltà tende a seguire. E tra i compratori di una categoria molti sono occasionali: comprano di rado, non ti seguono, non pensano a te. Presi uno per uno valgono poco, tutti insieme contano molto. Una pubblicità rivolta solo ai clienti attuali li ignora.",
+        "Che cosa fare, allora? Lavorare su due disponibilità. La disponibilità mentale è la probabilità che la tua marca venga in mente quando nasce il bisogno. Non basta essere conosciuti: bisogna essere ricordati in quella situazione, per esempio quando si rompe il telefono, quando arrivano ospiti, quando serve un regalo all'ultimo momento. La disponibilità fisica è la facilità di comprare: dove sei, in quali orari, quanto è semplice prenotare, pagare, ricevere.",
+        "Per essere ricordato ti servono elementi distintivi: un colore, un simbolo, una forma, una frase o un suono che permettano di riconoscerti subito, anche senza leggere il nome. Il punto non è convincere che sei radicalmente diverso, ma farti riconoscere senza sforzo. Per questo conviene mantenerli stabili per anni, invece di rifare l'immagine ogni volta che ti annoia: ti stanchi tu molto prima del pubblico.",
+        "Anche la continuità conta. Una copertura ampia verso chiunque compri nella categoria, ripetuta nel tempo, tende a servire più di una campagna intensa e poi il silenzio su un pubblico ristrettissimo. Con un budget piccolo non puoi parlare a una nazione, ma puoi parlare a tutti i possibili clienti del tuo quartiere: ampio significa tutta la categoria nel territorio che puoi servire, non tutto il mondo.",
+        "Prima di spendere in sconti per chi compra già, chiediti quante persone del tuo territorio sanno che esisti e potrebbero acquistare da te senza ostacoli. È lì che di solito resta lo spazio più grande."
+      ],
+      "azione": "Elenca cinque situazioni in cui nasce il bisogno di ciò che vendi e verifica per ognuna se un tuo contenuto la nomina.",
+      "approfondimento": {
+        "paragrafi": [
+          "Esempio. Una gelateria investe tutto in una tessera punti per gli habitué. Li premia per visite che avrebbero fatto comunque. Con lo stesso denaro può diventare visibile a chi passa in zona due volte l'anno: insegna riconoscibile, stesso colore su coppette e consegne, orari corretti sulle mappe, vaschette ordinabili per una cena. La prima mossa lavora sulla frequenza di pochi, la seconda sul numero di compratori.",
+          "Per misurare, conta ogni mese quanti clienti diversi acquistano e quanti sono nuovi, non solo l'incasso totale. Chiedi ai nuovi in quale occasione hanno pensato a te e come ti hanno trovato.",
+          "Esercizio di 7 giorni. Giorno 1: scrivi le occasioni di acquisto. Giorno 2: cerca la tua attività come farebbe uno sconosciuto e annota gli ostacoli. Giorno 3: correggi orari, contatti e pagamento. Giorno 4: scegli due elementi distintivi. Giorno 5: applicali ovunque. Giorno 6: pubblica un contenuto per un'occasione trascurata. Giorno 7: mostra un materiale senza nome a tre persone e chiedi di chi è. Se non lo riconoscono, non cambiare subito colori e simboli: usali con costanza per qualche mese e ripeti la stessa prova con persone diverse."
+        ],
+        "domande": [
+          "Quanti dei tuoi sforzi raggiungono solo chi ti conosce già?",
+          "Che cosa resterebbe riconoscibile se togliessi il logo?"
+        ],
+        "limiti": "Le leggi derivano soprattutto da categorie di acquisto ripetuto e gran parte delle prove viene dallo stesso istituto. Esistono eccezioni, come le marche di nicchia con pochi clienti molto fedeli. Studiosi come Felipe Thomaz e Mark Ritson contestano il rifiuto di differenziazione e segmentazione, soprattutto in lusso e settori specializzati. Per servizi locali o vendite tra aziende va adattato con cautela."
+      },
+      "fonti": [
+        {"titolo": "Wikipedia, Double jeopardy (marketing)", "url": "https://en.wikipedia.org/wiki/Double_jeopardy_(marketing)"},
+        {"titolo": "Dovetail, How Brands Grow", "url": "https://dovetail.com/market-research/how-brands-grow-changed-market-research"}
+      ]
+    }
+  ]
+}

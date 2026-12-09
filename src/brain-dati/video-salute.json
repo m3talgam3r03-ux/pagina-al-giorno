@@ -1,0 +1,107 @@
+{
+ "citazioni": [],
+ "video": [
+  {
+   "id": "PiSJf_XWVgU",
+   "titolo": "Dormi bene, vivi in forma | Gianluca Rossato | TEDxCastelfrancoVeneto",
+   "area": "salute",
+   "skill": "sonno"
+  },
+  {
+   "id": "5MuIMqhT8DM",
+   "titolo": "Sleep Is Your Superpower | Matt Walker | TED",
+   "area": "salute",
+   "skill": "sonno"
+  },
+  {
+   "id": "t0kACis_dJE",
+   "titolo": "6 tips for better sleep | Sleeping with Science, a TED series",
+   "area": "salute",
+   "skill": "sonno"
+  },
+  {
+   "id": "gedoSfZvBgE",
+   "titolo": "The benefits of a good night's sleep - Shai Marcu",
+   "area": "salute",
+   "skill": "sonno"
+  },
+  {
+   "id": "xyQY8a-ng6g",
+   "titolo": "How the food you eat affects your brain - Mia Nacamulli",
+   "area": "salute",
+   "skill": "alimentazione"
+  },
+  {
+   "id": "1sISguPDlhY",
+   "titolo": "How the food you eat affects your gut - Shilpa Ravella",
+   "area": "salute",
+   "skill": "alimentazione"
+  },
+  {
+   "id": "8V15Z-yyiVg",
+   "titolo": "How to spot a fad diet - Mia Nacamulli",
+   "area": "salute",
+   "skill": "alimentazione"
+  },
+  {
+   "id": "OxyLbgSsdCA",
+   "titolo": "What makes food ultra-processed? A Harvard Chan School nutrition professor explains.",
+   "area": "salute",
+   "skill": "alimentazione"
+  },
+  {
+   "id": "XMcab1MFaLc",
+   "titolo": "A healthy diet, a healthier world",
+   "area": "salute",
+   "skill": "alimentazione"
+  },
+  {
+   "id": "0vCt4dxAODQ",
+   "titolo": "Capire e gestire l'ansia in un mondo digitale | Michele Mattia | TEDxBellinzona",
+   "area": "salute",
+   "skill": "stress"
+  },
+  {
+   "id": "RcGyVTAoXEU",
+   "titolo": "How to Make Stress Your Friend | Kelly McGonigal | TED",
+   "area": "salute",
+   "skill": "stress"
+  },
+  {
+   "id": "v-t1Z5-oPtU",
+   "titolo": "How stress affects your body - Sharon Horesh Bergquist",
+   "area": "salute",
+   "skill": "stress"
+  },
+  {
+   "id": "awhOrqGb-TU",
+   "titolo": "How to make your stress work for you - Shannon Odell",
+   "area": "salute",
+   "skill": "stress"
+  },
+  {
+   "id": "YrJ57R-bDyY",
+   "titolo": "Ci vuole equilibrio per essere longevi | Filippo Ongaro | TEDxBellinzona",
+   "area": "salute",
+   "skill": "longevita"
+  },
+  {
+   "id": "vGyGtsOHIkw",
+   "titolo": "Cosa succede se non faccio mai attività fisica? Fare sport previene tumori e altre malattie",
+   "area": "salute",
+   "skill": "longevita"
+  },
+  {
+   "id": "8KkKuTCFvzI",
+   "titolo": "What Makes a Good Life? Lessons from the Longest Study on Happiness | Robert Waldinger | TED",
+   "area": "salute",
+   "skill": "longevita"
+  },
+  {
+   "id": "UQdtUaeZWLo",
+   "titolo": "The 3 best predictors of how well you’ll age - Juulia Jylhävä",
+   "area": "salute",
+   "skill": "longevita"
+  }
+ ]
+}

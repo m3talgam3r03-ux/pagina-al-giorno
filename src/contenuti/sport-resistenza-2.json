@@ -1,0 +1,34 @@
+{
+  "area": {"id": "sport", "nome": "Sport"},
+  "skills": [{"id": "resistenza", "nome": "Resistenza", "descrizione": "Durare di più dosando intensità, ritmi e percezione dello sforzo."}],
+  "pagine": [
+    {
+      "id": "sport-resistenza-2",
+      "skill": "resistenza",
+      "livello": 2,
+      "titolo": "Dai a ogni seduta un ritmo e uno scopo",
+      "libro": {"titolo": "Daniels' Running Formula", "autore": "Jack Daniels", "anno": 1998},
+      "paragrafi": [
+        "Il secondo salto nella corsa arriva quando smetti di chiederti quanto forte puoi andare oggi e ti chiedi che cosa vuoi allenare. Jack Daniels, allenatore e fisiologo, organizza il lavoro in cinque ritmi, ciascuno con un compito. Li ricavi da una prestazione recente, per esempio una gara sui cinque o dieci chilometri, convertita in un indice chiamato VDOT che rappresenta il tuo livello attuale.",
+        "Il ritmo facile, indicativamente tra il 59 e il 74 per cento del massimo consumo di ossigeno, è conversazione: costruisce la base e occupa la maggior parte dei chilometri. Il ritmo maratona è vicino a quello che terresti sui 42 chilometri e serve nei lunghi specifici, o come marcia intermedia per chi corre distanze più brevi.",
+        "Il ritmo soglia, intorno all'83-88 per cento, è quello che potresti sostenere per circa un'ora in gara: impegnativo ma controllato. Si usa in corse continue sostenute o in tratti lunghi con recuperi brevi. Il ritmo intervallo, vicino al massimo consumo di ossigeno, è simile allo sforzo di gara tra tre e cinque chilometri, in ripetute di tre-cinque minuti con recuperi che ti permettano di ripeterle.",
+        "Il ritmo ripetizione è ancora più veloce, in tratti brevi di circa trenta-novanta secondi con recupero abbondante. Serve a migliorare velocità ed economia del gesto, cioè quanta energia spendi per andare a un dato passo. Non è uno sprint a tutta: se la forma si sfalda, hai superato lo scopo.",
+        "La conseguenza pratica è che andare più forte del ritmo previsto non vale un voto più alto. Una soglia corsa come una gara diventa un altro allenamento, più faticoso, che ti ruba la seduta successiva. E il VDOT si aggiorna quando lo dimostri in gara, non quando una ripetuta ti è riuscita particolarmente bene. In una settimana tipo di un amatore bastano molta corsa facile e una o due sedute mirate, scelte secondo la gara che prepari. Se non hai ancora una base di qualche mese di corsa regolare, rimanda intervalli e ripetizioni: prima abitua tendini, articolazioni e testa a uscire con continuità senza fermarti per dolore. I ritmi calcolati restano una guida: in giornate molto calde, ventose o in salita regolati sullo sforzo e accetta un passo più lento."
+      ],
+      "azione": "Prendi il tuo ultimo tempo di gara recente, calcola i ritmi con un calcolatore VDOT e scrivi accanto alla prossima seduta quale userai e perché.",
+      "approfondimento": {
+        "paragrafi": [
+          "Il vantaggio di avere ritmi separati è che ogni seduta ha un criterio di successo. Nella soglia conta tenere il passo costante e finire con margine; negli intervalli accumulare minuti ad alta richiesta aerobica mantenendo la qualità; nelle ripetizioni correre sciolto e veloce. Senza criterio, tutto scivola verso lo stesso sforzo medio.",
+          "Esempio di soglia: 15 minuti facili, poi tre tratti da 8 minuti a ritmo soglia con 2 minuti blandi tra l'uno e l'altro, e 10 minuti facili. Se il terzo tratto è molto più lento del primo, il ritmo scelto era troppo ambizioso oppure oggi non è giornata.",
+          "Esercizio di 7 giorni: fai una sola seduta di qualità e registra il passo di ogni tratto, preferibilmente su pista o percorso misurato, perché il GPS istantaneo oscilla. Annota anche caldo, vento e fatica percepita da 1 a 10. Nelle altre uscite controlla di non superare il ritmo facile. A fine settimana scrivi una frase per seduta: che cosa doveva allenare e se l'ha fatto. Se la risposta è no, cambia una sola variabile la volta successiva, il ritmo, la durata dei tratti o il recupero, così capisci quale conta."
+        ],
+        "domande": [
+          "Quante delle tue ultime dieci uscite avevano uno scopo dichiarato prima di partire?",
+          "Il tempo che usi per calcolare i ritmi rappresenta chi sei oggi o chi eri?"
+        ],
+        "limiti": "Il VDOT è una stima ricavata dalle prestazioni, non una misura di laboratorio del consumo di ossigeno. Richiede una gara recente, tirata e ben distribuita, su percorso e clima ragionevoli. Due corridori con lo stesso indice possono avere punti forti diversi, resistenza o velocità, e lo stesso ritmo può risultare facile per uno e duro per l'altro. Non ho trovato studi di validazione specifici sugli amatori. Se hai dolori ricorrenti, problemi cardiaci o riprendi dopo una malattia, parla con un medico prima di fare lavori intensi."
+      },
+      "fonti": [{"titolo": "AthleteData: VDOT running paces", "url": "https://www.athletedata.health/guides/vdot-running-paces"}]
+    }
+  ]
+}

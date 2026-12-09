@@ -1,0 +1,34 @@
+{
+  "area": {"id": "sport", "nome": "Sport"},
+  "skills": [{"id": "mentalita-atleta", "nome": "Mentalità da atleta", "descrizione": "Attenzione, gestione degli errori e tenuta sotto pressione."}],
+  "pagine": [
+    {
+      "id": "sport-mentalita-atleta-3",
+      "skill": "mentalita-atleta",
+      "livello": 3,
+      "titolo": "Allenati alla pressione per non bloccarti quando conta",
+      "libro": {"titolo": "Choke", "autore": "Sian Beilock", "anno": 2010},
+      "paragrafi": [
+        "In allenamento ti riesce, poi arriva il rigore decisivo e il piede sembra di un altro. Beilock, scienziata cognitiva, studia questo fenomeno: rendere sotto il proprio livello proprio quando la posta è alta. Una parte della sua spiegazione riguarda l'eccesso di controllo, che chiama in sostanza paralisi da analisi.",
+        "Un gesto che hai ripetuto migliaia di volte scorre in gran parte senza che tu ne diriga i dettagli. Sotto pressione ti preoccupi di non sbagliare e cominci a sorvegliare ogni passaggio: dove metto il gomito, quando piego il polso. Quella sorveglianza spezza un movimento che funzionava tutto intero. In altri compiti, che richiedono ragionamento, il meccanismo è diverso: le preoccupazioni occupano la memoria di lavoro e lasciano meno risorse per decidere. Capire quale dei due ti capita è il primo passo.",
+        "La prima contromisura è allenarsi in condizioni che assomigliano a quelle vere. Se tiri sempre da solo, senza conseguenze e senza pubblico, la gara è un ambiente sconosciuto. Aggiungi una pressione piccola ma reale: un solo tentativo che decide l'esercizio, compagni che guardano, una videocamera accesa, un punteggio annotato. L'obiettivo non è soffrire, è rendere familiare la sensazione di essere osservato e valutato.",
+        "La seconda riguarda il momento dell'esecuzione. Per un gesto già automatico può aiutare togliere spazio all'analisi con qualcosa di semplice: canticchiare, contare, guardare un bersaglio preciso, usare una parola che riassuma il movimento intero. Meglio decidere prima la routine, breve e sempre uguale, e partire senza aggiungere controlli all'ultimo secondo.",
+        "La terza è occuparsi delle preoccupazioni prima, non durante. Beilock suggerisce di metterle per iscritto poco prima di una prova importante, così da scaricarle. È una proposta a basso costo, ma con prove incerte, come leggi sotto: provala e giudica. Per tutte e tre vale la stessa regola: mai sperimentare per la prima volta il giorno che conta. Costruisci la routine in settimane tranquille, mettila alla prova con pressione crescente e annota che cosa succede al gesto. Se si rompe, riduci la pressione di un gradino, consolida e risali. Chi sta ancora imparando la tecnica ha esigenze diverse: lì prestare attenzione ai passaggi serve, e la routine globale arriva dopo."
+      ],
+      "azione": "Scegli un gesto che sai fare e provalo oggi con un solo tentativo annunciato davanti a qualcuno, usando una parola chiave decisa prima.",
+      "approfondimento": {
+        "paragrafi": [
+          "La distinzione utile è tra fase di apprendimento e fase di esecuzione. Mentre correggi la tecnica puoi scomporre il movimento; quando devi produrlo in gara conviene un'indicazione unica e globale. Mescolare le due fasi porta a fare lezione a se stessi nel momento in cui bisognerebbe soltanto giocare.",
+          "Esempio per un tiro libero: stesso numero di palleggi, un respiro, sguardo sul punto di mira, una parola come morbido, tiro. In allenamento chiudi la seduta con due tiri che contano: se ne sbagli uno, annoti il punteggio davanti ai compagni, senza altre punizioni.",
+          "Esercizio di 7 giorni: i primi due giorni definisci la routine, in meno di dieci secondi. Il terzo e il quarto eseguila venti volte senza pressione. Il quinto aggiungi la videocamera, il sesto uno spettatore, il settimo un tentativo unico con risultato registrato. Dopo ogni giorno segna tensione da 1 a 10 ed esito. Cerca a quale gradino cambia il gesto. La settimana successiva riparti dal gradino precedente, ripeti finché l'esecuzione torna stabile e solo allora risali: la pressione va dosata come un carico, un poco alla volta, senza trasformare ogni seduta in un esame."
+        ],
+        "domande": [
+          "Sotto pressione controlli troppo il movimento oppure la testa si riempie di conseguenze?",
+          "Quale versione ridotta della gara puoi ricreare ogni settimana?"
+        ],
+        "limiti": "La scrittura delle preoccupazioni è il punto fragile: lo studio di Ramirez e Beilock del 2011 sugli esami non si è replicato nel grande progetto di Camerer e colleghi (2018); gli autori originali hanno contestato che la replica non creasse abbastanza pressione. Riguardava comunque test scolastici, non gesti sportivi. Gli studi di laboratorio sulla pressione usano poste modeste rispetto a una gara vera. Se l'ansia porta ad attacchi di panico, evitamento o disturbi del sonno persistenti, rivolgiti a un medico o a uno psicologo."
+      },
+      "fonti": [{"titolo": "TED Ideas: How not to choke under pressure (Sian Beilock)", "url": "https://www.ted.com/ideas/how-not-to-choke-under-pressure/"}]
+    }
+  ]
+}

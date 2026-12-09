@@ -1,0 +1,19 @@
+{"schemi": [{
+  "id": "sport-resistenza-5",
+  "mappa": {
+    "centro": "Prima la base",
+    "rami": [
+      {"nome": "Due lavori", "punti": ["Capacità: allarga il potenziale", "Utilizzo: prepara la gara"]},
+      {"nome": "Motore aerobico", "punti": ["Intensità facile tenuta a lungo", "Continuità per molti mesi"]},
+      {"nome": "Anche gambe", "punti": ["Forza generale", "Resistenza dei muscoli in salita"]},
+      {"nome": "Prudenza", "punti": ["Guarda la tendenza dei battiti", "Dolore al petto: dal medico"]}
+    ]
+  },
+  "grafico": {
+    "tipo": "ciambella",
+    "titolo": "Tempo aerobico nella fase di base (facile: almeno 90)",
+    "unita": "%",
+    "voci": [{"etichetta": "Facile", "valore": 90}, {"etichetta": "Più forte", "valore": 10}],
+    "dal_testo": "almeno il novanta per cento del tempo di allenamento aerobico a intensità facile"
+  }
+}]}

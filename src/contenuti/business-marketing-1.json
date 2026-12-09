@@ -1,0 +1,38 @@
+{
+  "area": {"id": "business", "nome": "Business e soldi"},
+  "skills": [{"id": "marketing", "nome": "Marketing", "descrizione": "Farti scegliere: posizionamento, crescita e verifiche"}],
+  "pagine": [
+    {
+      "id": "business-marketing-1",
+      "skill": "marketing",
+      "livello": 1,
+      "titolo": "Fai capire in un attimo cosa sei e per chi",
+      "libro": {"titolo": "Obviously Awesome", "autore": "April Dunford", "anno": 2019},
+      "paragrafi": [
+        "Puoi avere un buon prodotto e sentirti chiedere ogni volta: quindi che cos'è? Per April Dunford il problema è il posizionamento, cioè il contesto in cui metti ciò che vendi. La stessa torta presentata come dolce da colazione o come regalo di pasticceria viene confrontata con cose diverse, a prezzi diversi. Se non scegli tu il contesto, lo sceglie il cliente, spesso male. E uno slogan brillante non rimedia.",
+        "Il metodo ha cinque componenti, da affrontare in un ordine preciso. Primo, le alternative reali: che cosa farebbe il cliente se tu non esistessi? La risposta può essere un concorrente, ma anche un foglio di calcolo, un parente che dà una mano o semplicemente niente. Secondo, le caratteristiche che tu hai e quelle alternative no, dimostrabili con fatti.",
+        "Terzo, il valore: che cosa permette di ottenere ciascuna di quelle caratteristiche. Risposta in due ore è una caratteristica; il cliente non perde la giornata di lavoro è il valore. Raggruppa i valori in due o tre temi e porta una prova per ognuno. Quarto, i clienti che tengono moltissimo a quel valore, descritti con tratti riconoscibili dall'esterno: non chiunque abbia un sito, ma per esempio studi con una sola persona in segreteria. Quinto, la categoria di mercato, quella che rende il tuo valore evidente a quelle persone.",
+        "L'ordine conta. Di solito si parte dalla categoria (siamo un'agenzia, un gestionale, una palestra) e poi si cerca di spiegare perché si è diversi. Qui fai il contrario: la categoria è l'ultima decisione, ricavata da alternative, differenze e valore. E il punto di partenza sono i clienti già entusiasti, quelli che hanno capito subito, comprano senza trattare e ti consigliano. Chiedi a loro che cosa usavano prima e che cosa perderebbero senza di te.",
+        "Per la categoria hai tre strade: competere frontalmente con i leader di una categoria nota, dominare una nicchia dentro quella categoria, oppure crearne una nuova. La terza è la più costosa, perché devi prima insegnare al mercato che il problema esiste. Per una piccola attività la nicchia è spesso il punto di partenza più ragionevole. Si può aggiungere un richiamo a una tendenza del momento, ma solo se il legame è vero: altrimenti confonde.",
+        "Il risultato finale non è un testo creativo, è un accordo scritto che guida sito, preventivi e conversazioni."
+      ],
+      "azione": "Chiedi a tre clienti soddisfatti che cosa farebbero se la tua attività chiudesse domani. Scrivi le risposte senza correggerle.",
+      "approfondimento": {
+        "paragrafi": [
+          "Esempio. Una personal trainer si presenta come allenatrice per tutti e viene paragonata alla palestra da trenta euro. Intervistando le clienti migliori scopre che l'alternativa reale era non fare nulla per paura di farsi male dopo il parto. Le sue differenze sono una formazione specifica, sedute a domicilio e orari flessibili. Il valore è ricominciare senza organizzare una babysitter. La categoria diventa ritorno al movimento dopo la gravidanza, e il confronto con la palestra economica perde senso.",
+          "Prova di controllo: leggi la nuova descrizione a una persona del gruppo scelto e chiedile di ripeterla con parole sue. Se non sa dire per chi è e al posto di che cosa si usa, il contesto non è chiaro.",
+          "Esercizio di 7 giorni. Giorno 1: elenca i cinque clienti migliori. Giorni 2-3: intervistali. Giorno 4: scrivi alternative e differenze. Giorno 5: trasforma le differenze in due o tre valori con prove. Giorno 6: scegli gruppo e categoria. Giorno 7: riscrivi il titolo del sito e provalo su due persone. Dopo un mese controlla se le richieste in arrivo somigliano di più al cliente scelto: è un segnale più utile di qualsiasi giudizio estetico sul testo."
+        ],
+        "domande": [
+          "Con che cosa ti paragona oggi chi ti vede per la prima volta?",
+          "Quali tue differenze non interessano a nessuno?"
+        ],
+        "limiti": "Il metodo nasce dall'esperienza dell'autrice soprattutto con aziende tecnologiche che vendono ad altre aziende; non è convalidato da studi controllati. Presuppone clienti già soddisfatti: chi deve ancora lanciare lavora su ipotesi. Una nicchia troppo stretta può non bastare a vivere."
+      },
+      "fonti": [
+        {"titolo": "Lenny's Newsletter, guida al posizionamento di April Dunford", "url": "https://www.lennysnewsletter.com/p/positioning"},
+        {"titolo": "Commoncog, Obviously Awesome", "url": "https://commoncog.com/obviously-awesome/"}
+      ]
+    }
+  ]
+}
