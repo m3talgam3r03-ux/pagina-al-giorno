@@ -1,0 +1,50 @@
+name: Raccolta mattina e sera
+
+on:
+  schedule:
+    - cron: "0 6 * * *"   # 7:00 in Italia d'inverno, 8:00 d'estate
+    - cron: "0 18 * * *"  # 19:00 / 20:00
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: raccolta
+
+jobs:
+  raccolta:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pubblica.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Cerca video, citazioni e libri
+        if: github.event_name != 'push'
+        run: python raccogli.py
+      - name: Salva in memoria
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "raccolta"
+          git config user.email "raccolta@users.noreply.github.com"
+          git add dati src/nuovi.js
+          git diff --cached --quiet || git commit -m "Raccolta automatica"
+          git push
+      - name: Prepara il sito
+        run: |
+          mkdir sito
+          cp -r src/. sito/
+          rm -rf sito/contenuti sito/schemi sito/catalogo sito/brain-dati sito/copertine.json
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: sito
+      - id: pubblica
+        uses: actions/deploy-pages@v4
