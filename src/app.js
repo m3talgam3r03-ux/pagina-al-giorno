@@ -45,8 +45,8 @@
       if (!p) return { nome: 'oggi' };
       return { nome: nome, pagina: p };
     }
-    if (['avvio', 'oggi', 'brain', 'salvati', 'crescita', 'libri', 'impostazioni'].indexOf(nome) === -1) nome = 'oggi';
-    if (!P.skillScelte().length && nome !== 'impostazioni') nome = 'avvio';
+    if (['avvio', 'questionario', 'oggi', 'brain', 'salvati', 'crescita', 'libri', 'impostazioni'].indexOf(nome) === -1) nome = 'oggi';
+    if (!P.skillScelte().length && nome !== 'impostazioni') nome = 'questionario';
     return { nome: nome };
   }
 
@@ -55,6 +55,7 @@
     var leggo = !!r.pagina;
     document.body.classList.toggle('pg-primo', primo);
     document.body.classList.toggle('pg-su-brain', r.nome === 'brain');
+    document.body.classList.toggle('pg-quest', r.nome === 'questionario');
     var destra;
     if (leggo) {
       destra = [

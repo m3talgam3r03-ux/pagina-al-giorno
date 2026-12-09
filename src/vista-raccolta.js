@@ -74,6 +74,7 @@
     return h('section', { class: 'pg-vista' },
       h('h1', null, 'Crescita'),
       h('div', { class: 'pg-fila-giorni' }, h('b', null, String(n)), h('span', null, n === 1 ? 'giorno di fila' : 'giorni di fila')),
+      P.stato.obiettivo ? h('div', { class: 'pg-blocco pg-obiettivo' }, h('h2', null, 'Il tuo obiettivo'), h('p', null, P.stato.obiettivo)) : null,
       P.skillScelte().map(function (id) {
         var s = P.skillMap.get(id);
         var tutte = P.pagineDi(id);
@@ -97,6 +98,9 @@
   U.viste.impostazioni = function () {
     return h('section', { class: 'pg-vista' },
       h('h1', null, 'Impostazioni'),
+      h('div', { class: 'pg-blocco' }, h('h2', null, 'Cosa vuoi migliorare'),
+        h('p', null, 'Poche domande per scegliere cosa ti proponiamo. Le risposte restano sul tuo telefono.'),
+        h('button', { class: 'pg-btn', type: 'button', 'data-fk': 'rifai-q', onclick: function () { P.rifaiQuestionario(); location.hash = '#/questionario'; } }, 'Rifai il questionario')),
       h('div', { class: 'pg-blocco' }, h('h2', null, 'Cosa leggi'),
         h('p', null, 'Skill e numero di pagine al giorno.'),
         h('a', { class: 'pg-btn', href: '#/avvio' }, 'Cambia skill e ritmo')),

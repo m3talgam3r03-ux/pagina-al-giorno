@@ -1,13 +1,13 @@
 /* Rete prima, copia salvata se sei senza connessione: così le pagine nuove arrivano. */
 'use strict';
-var CACHE = 'pagina-v4';
+var CACHE = 'pagina-v5';
 var FILE = [
   './', 'index.html', 'stile-base.css', 'stile-viste.css', 'stile-sezioni.css',
   'contenuti.js', 'logica.js', 'ui.js', 'libri.js', 'vista-oggi.js', 'vista-lettura.js',
   'vista-raccolta.js', 'app.js', 'voce.js', 'schemi.js', 'vista-biblioteca.js',
   'schemi.css', 'biblioteca.css', 'facile.css', 'libro-cover.js', 'libro-cover.css',
   'voci.js', 'vista-brain.js', 'brain.css', 'brain-scene.css', 'ripasso.css',
-  'ripasso.js', 'calendario.js', 'vista-ripasso.js', 'vista-impostazioni.js',
+  'ripasso.js', 'calendario.js', 'questionario.js', 'questionario.css', 'vista-questionario.js', 'vista-ripasso.js', 'vista-impostazioni.js',
   'brain-fondi.js', 'brain-video.js', 'brain-ritratto.js', 'brain-slide.js', 'brain-moto.js', 'unisci.js', 'feed.js', 'manifest.webmanifest',
   'icone/icona.svg', 'icone/icona-192.png', 'icone/icona-512.png'
 ];

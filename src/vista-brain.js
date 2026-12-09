@@ -58,7 +58,7 @@
     return window.Feed.alterna({
       elementi: modo === 'tutto' ? altri.concat(video) : altri.filter(mio).concat(mieiVideo()),
       visti: P.stato.visti, esclusi: P.stato.esclusi, interessi: P.stato.interessi,
-      seme: P.stato.seme, giorno: P.oggiStr(), adesso: Date.now()
+      seme: P.stato.seme, giorno: P.oggiStr(), adesso: Date.now(), preferenza: P.stato.preferenza
     });
   }
 

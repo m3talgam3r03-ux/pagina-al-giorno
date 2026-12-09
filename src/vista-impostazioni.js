@@ -14,6 +14,15 @@
     setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
   }
 
+  /* Prepara il file .ics (ogni giorno a quell'ora) e lo scarica. */
+  function scaricaPromemoria(ora) {
+    var web = /^https?:$/.test(location.protocol);
+    P.stato.promemoria = ora;
+    P.salva();
+    scarica(window.Calendario.ics(ora, web ? location.origin + location.pathname : '', new Date()), 'text/calendar', 'pagina-promemoria.ics');
+    U.avviso('Evento preparato: aprilo con il calendario');
+  }
+
   function promemoria() {
     var web = /^https?:$/.test(location.protocol);
     var ora = h('input', { type: 'time', id: 'pg-ora', required: true, onchange: function (e) {
@@ -27,10 +36,7 @@
         h('button', { class: 'pg-btn', type: 'button', 'data-fk': 'promemoria', onclick: function () {
           var v = window.Calendario.eOra(ora.value) ? ora.value : '';
           if (!v) { U.avviso('Scegli un\'ora valida.'); return; }
-          P.stato.promemoria = v;
-          P.salva();
-          scarica(window.Calendario.ics(v, web ? location.origin + location.pathname : '', new Date()), 'text/calendar', 'pagina-promemoria.ics');
-          U.avviso('Evento preparato: aprilo con il calendario');
+          scaricaPromemoria(v);
         } }, 'Scarica l\'evento per il calendario')),
       web ? null : h('p', { class: 'pg-tenue' }, 'Qui l\'app è aperta da un file, quindi nell\'evento non c\'è il link.'));
   }
@@ -65,5 +71,6 @@
       file);
   }
 
+  U.scaricaPromemoria = scaricaPromemoria;
   U.impostazioniExtra = function () { return [promemoria(), copia()]; };
 })();

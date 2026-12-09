@@ -88,7 +88,12 @@
   /* Un video una scheda sì e una no, a partire dalla prima; nelle altre due citazioni e un'idea.
      Ogni tipo ha il suo mazzo (mai visti prima). I video visti tornano, i più vecchi, quando quelli
      nuovi finiscono, perché il ritmo resti; l'avviso esce quando è finito tutto. */
-  var RITMO = ['video', 'citazione', 'video', 'idea', 'video', 'citazione'];
+  var RITMI = {
+    misto: ['video', 'citazione', 'video', 'idea', 'video', 'citazione'],
+    video: ['video', 'citazione', 'video', 'citazione', 'video', 'idea', 'video', 'citazione'],
+    leggere: ['video', 'idea', 'citazione', 'idea', 'video', 'idea', 'idea', 'citazione']
+  };
+  RITMI.ascoltare = RITMI.leggere;
   function alterna(o) {
     var gia = new Set((o.visti || []).concat(o.esclusi || []));
     var mazzi = ['video', 'citazione', 'idea'].map(function (tipo) {
@@ -106,7 +111,8 @@
     }
     return function prossimo() {
       if (!detto && o.elementi.length && mazzi.every(function (m) { return !m.restano; })) { detto = true; return { fine: true }; }
-      var tipo = RITMO[turno % RITMO.length];
+      var ritmo = RITMI[o.preferenza] || RITMI.misto;
+      var tipo = ritmo[turno % ritmo.length];
       turno += 1;
       // fuori dai video si ripete solo quando non resta nulla di mai visto
       function vicino(m) {

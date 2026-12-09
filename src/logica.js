@@ -18,7 +18,8 @@
       v: 1, skills: [], perGiorno: 1, livelli: {}, salite: {}, lette: {}, feedback: {}, giorni: [],
       oggi: null, salvati: [], risposte: {}, daLeggere: [], testo: 1, tema: 'carta',
       facile: true, concentrazione: false, velocita: 1, mappaChiusa: false, voce: '', preferiti: [], seme: '', visti: [], esclusi: [], interessi: {},
-      ripasso: [], pratica: {}, imparate: 0, promemoria: ''
+      ripasso: [], pratica: {}, imparate: 0, promemoria: '',
+      questionario: window.Questionario.pulisci(null), obiettivo: '', preferenza: 'misto', blocchi: [], primaPagina: ''
     };
   }
 
@@ -99,6 +100,11 @@
     s.pratica = window.Ripasso.pulisciPratica(grezzo.pratica);
     s.imparate = intero(grezzo.imparate, 0, 100000, 0);
     s.promemoria = window.Calendario.eOra(grezzo.promemoria) ? grezzo.promemoria : '';
+    s.questionario = window.Questionario.pulisci(grezzo.questionario);
+    s.obiettivo = window.Questionario.frase(grezzo.obiettivo);
+    s.preferenza = window.Questionario.MODI.indexOf(grezzo.preferenza) !== -1 ? grezzo.preferenza : 'misto';
+    s.blocchi = lista(grezzo.blocchi, 5).filter(function (b, i, a) { return window.Questionario.BLOCCHI.indexOf(b) !== -1 && a.indexOf(b) === i; });
+    s.primaPagina = perId.has(grezzo.primaPagina) ? grezzo.primaPagina : '';
     return s;
   }
 
@@ -223,6 +229,52 @@
     }
     salva();
   }
+
+  /* Il questionario: le risposte restano qui, sul dispositivo. Alla fine diventano le impostazioni. */
+  function applicaQuestionario() {
+    var Q = window.Questionario;
+    var q = stato.questionario;
+    // chi rifà il questionario e salta le aree tiene le skill, i livelli e il ritmo che ha già
+    var tengo = skillScelte().length > 0 && !q.risposte.aree.length;
+    var livelliPrima = Object.assign({}, stato.livelli);
+    if (tengo) {
+      var rr = q.risposte;
+      skillScelte().forEach(function (s) {
+        var area = skillMap.get(s).area;
+        if (rr.aree.indexOf(area) === -1) rr.aree.push(area);
+        rr.obiettivi[area] = (rr.obiettivi[area] || []).concat(s);
+        rr.partenza[area] = livello(s);
+      });
+      if (!rr.tempo) rr.tempo = { 1: 3, 3: 5, 5: 10 }[stato.perGiorno] || 0;
+      if (!rr.modo) rr.modo = stato.preferenza;
+    }
+    var x = Q.applica(q.risposte, dati);
+    impostaScelta(x.skills, x.perGiorno);
+    Object.keys(x.livelli).forEach(function (s) { stato.livelli[s] = tengo && livelliPrima[s] ? livelliPrima[s] : x.livelli[s]; });
+    stato.preferenza = x.preferenza;
+    stato.blocchi = x.blocchi;
+    stato.obiettivo = x.obiettivo;
+    if (x.facile) stato.facile = true;
+    if (x.concentrazione) stato.concentrazione = true;
+    if (x.testoMinimo && stato.testo < x.testoMinimo) stato.testo = x.testoMinimo;
+    if (x.promemoria) stato.promemoria = x.promemoria;
+    stato.primaPagina = Q.primaPagina(q.risposte, dati, stato.lette);
+    // la prima pagina consigliata apre l'elenco di oggi
+    var o = stato.oggi && stato.oggi.data === oggiStr() ? stato.oggi : (stato.oggi = { data: oggiStr(), ids: [], ripasso: [], extra: 0 });
+    if (stato.primaPagina && o.ids.indexOf(stato.primaPagina) === -1 && o.ids.length < stato.perGiorno) o.ids.unshift(stato.primaPagina);
+    q.fatto = true;
+    q.passo = 'fine';
+    q.proposto = true;
+    salva();
+    return x;
+  }
+  function rifaiQuestionario() {
+    stato.questionario = window.Questionario.pulisci(null);
+    stato.questionario.proposto = true;
+    salva();
+  }
+  function questionarioDaProporre() { return skillScelte().length > 0 && !stato.questionario.fatto && !stato.questionario.proposto; }
+  function questionarioProposto() { stato.questionario.proposto = true; salva(); }
 
   /* Ritorna il nuovo livello se la lettura lo ha fatto salire. */
   function segnaLetta(p) {
@@ -352,7 +404,9 @@
     rimuoviSalvato: rimuoviSalvato, ripristinaSalvato: ripristinaSalvato, giorniDiFila: giorniDiFila,
     esporta: esporta, importa: importa, esaminaCopia: esaminaCopia, applicaCopia: applicaCopia,
     ripassoDovuto: ripassoDovuto, ripassoRicordo: ripassoRicordo, ripassoScordato: ripassoScordato,
-    praticaDaChiedere: praticaDaChiedere, praticaRispondi: praticaRispondi
+    praticaDaChiedere: praticaDaChiedere, praticaRispondi: praticaRispondi,
+    applicaQuestionario: applicaQuestionario, rifaiQuestionario: rifaiQuestionario,
+    questionarioDaProporre: questionarioDaProporre, questionarioProposto: questionarioProposto
   };
   semina();
 })();

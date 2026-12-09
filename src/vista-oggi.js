@@ -119,6 +119,7 @@
     return h('section', { class: 'pg-vista pg-larga' },
       h('h1', null, 'Oggi'),
       h('p', { class: 'pg-intro' }, U.dataLunga() + '. ' + (voci.length ? lette + ' di ' + voci.length + ' lette.' : '')),
+      U.questionarioOfferta ? U.questionarioOfferta() : null,
       ripassi ? h('p', { class: 'pg-intro' }, 'Le pagine nuove delle tue skill sono finite: quelle segnate "Ripasso" le hai già lette.') : null,
       voci.length ? mazzo : h('div', { class: 'pg-vuoto' },
         h('p', null, 'Per le skill scelte non ci sono ancora pagine.'),
